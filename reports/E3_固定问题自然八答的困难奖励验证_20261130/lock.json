@@ -1,0 +1,37 @@
+{
+  "query": "Describe the visible features of this remote sensing image.",
+  "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+  "sources": {
+    "98": {
+      "inputs/rows.json": "4a0ed564d6c950edc0d38c1f262ad80782316352cfce93718029e3d1987008bd",
+      "inputs/vectors.pt": "9d0024f2f1b47f8a3e42c109173ffc9e6ec2c92af5136f49e23fc8de9624ef31",
+      "inputs/manifest.json": "18c46e1e979eacbaf4f1adb945b6505465b6cf81fc294dab6df51dd35efc86cd",
+      "feedback_verified.json": "5f8d3e572e85868fcd22de41576ef333d8658700dd0c3418cea7c58735a997f6"
+    },
+    "118": {
+      "inputs/rows.json": "4957503e905dd80a89c9c4e3627ec6369b00f7d570814a1dfb77f405df615554",
+      "inputs/vectors.pt": "b51bfc774a6fff34a628d38e8a97444baf606049ac2d64750e5dadb51293e953",
+      "inputs/manifest.json": "1e8884015af159c27da0edaab06c0ef0695b8317ac126f2330b5f00cea072183",
+      "feedback_verified.json": "5175276388db7ca04353949054c8091e4ca184690110fa5a3b6a7b9aeb88b488"
+    }
+  },
+  "files": {
+    "code/aggregate.py": "f41496ff856effb3ffd37354c3d7f962344d83d41f5b6b1fe92d159b40b73dc5",
+    "code/layout.py": "9c13139bb2e2fb4717567197f0ec38e84c377082f59ee40fb4e2244daa56059e",
+    "code/sample.py": "a3be03ffd7c7810e1aa28c736dcb7ddcc6bf25cf113367dcbc836a3e605c2393",
+    "code/score.py": "3c61f14af491e09cc0ed631820dec0b8b3fe870609f9a491019a94840d79a342",
+    "code/seal.py": "b38122c531366e34439dd45a4098dd76f9beed3a98910d57c2c435db17de16a6",
+    "code/run.sh": "6bbcc078cd4d0956659a459bd192f6071975bf7476953b4e7df38f0e02ff0d73",
+    "事前口径.md": "1295880b0008229b1694c129178f2910d378918d9878b36ddee26d3c584dab27"
+  },
+  "input_exclusions": {
+    "E3_仅据图像的单次检索与双向困难奖励_20261128/image_only/inputs/roster.json": "d262bcd5298e5cbe2399b4a7d2f5558505200bd9d734b699c6ee6576e0b9f84a",
+    "E3_仅据图像的单次检索与双向困难奖励_20261128/first_round/inputs/roster.json": "c39c5144d5ee86255714258ecc718244fb54f2948b6f6ad6b9535ea7bdd5d2b0"
+  },
+  "adapter": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+  "sampler": "c050bc939660e92ea595392ed25ec0a50de3f5f7dbea2723f4710787d5702f8b",
+  "redistribution": "15fec79a7235585cbd0060ab2f1333694a8bb56f75ebf8873dd86bed4dfd9b2c",
+  "batch": "ef89f42b0d7aa220f746d239d18b78886672b4fbf7dec1ab2d7b67e14292467c",
+  "common": "3420fc57baf83ffb4b9e313cf8564863799e7effd6886a2e0930a7d356ca8b65",
+  "reader": "d4e9798ecc9a20ea94def69267aa23e8a535c806ffe8c9e0eacb31098039b551"
+}

@@ -1,0 +1,167 @@
+{
+  "protocol": "9ee04d11845e4f2a1a961eb93aa2caf9c458178c3b329036a1855b8ddad41fb4",
+  "implementation": "65b96116c9d3d4ef7f5742180626d80f11ecf0eeb22842ef87d29ccc540cdfdf",
+  "roster": "04d75443718fdd9577af8be4ca8192d72953e3d34036e0094134235b2a7048af",
+  "scene_head": "275f041920aa5747e9d90d6e14c79fb341882948bcf17cf02ae159d35cc9540b",
+  "image_calibration": "c206d046a509b12a9a8cadc7238b322798a44628cf789c3d5f0dccd1d04a6988",
+  "classes": [
+    "agricultural",
+    "airplane",
+    "baseball diamond",
+    "beach",
+    "buildings",
+    "chaparral",
+    "dense residential",
+    "forest",
+    "freeway",
+    "golf course",
+    "harbor",
+    "intersection",
+    "medium residential",
+    "mobile home park",
+    "overpass",
+    "parking lot",
+    "river",
+    "runway",
+    "sparse residential",
+    "storage tanks",
+    "tennis court"
+  ],
+  "n_train": 1071,
+  "n_validation": 123,
+  "retained": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "supported_images": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "image_cutoff": 0.3,
+  "train_by_class": {
+    "agricultural": {
+      "seen": 0,
+      "correct": 0
+    },
+    "airplane": {
+      "seen": 139,
+      "correct": 139
+    },
+    "baseball diamond": {
+      "seen": 7,
+      "correct": 7
+    },
+    "beach": {
+      "seen": 29,
+      "correct": 29
+    },
+    "buildings": {
+      "seen": 133,
+      "correct": 132
+    },
+    "chaparral": {
+      "seen": 0,
+      "correct": 0
+    },
+    "dense residential": {
+      "seen": 8,
+      "correct": 8
+    },
+    "forest": {
+      "seen": 16,
+      "correct": 16
+    },
+    "freeway": {
+      "seen": 33,
+      "correct": 33
+    },
+    "golf course": {
+      "seen": 16,
+      "correct": 16
+    },
+    "harbor": {
+      "seen": 19,
+      "correct": 19
+    },
+    "intersection": {
+      "seen": 37,
+      "correct": 37
+    },
+    "medium residential": {
+      "seen": 24,
+      "correct": 24
+    },
+    "mobile home park": {
+      "seen": 16,
+      "correct": 16
+    },
+    "overpass": {
+      "seen": 30,
+      "correct": 30
+    },
+    "parking lot": {
+      "seen": 21,
+      "correct": 21
+    },
+    "river": {
+      "seen": 37,
+      "correct": 37
+    },
+    "runway": {
+      "seen": 9,
+      "correct": 9
+    },
+    "sparse residential": {
+      "seen": 44,
+      "correct": 44
+    },
+    "storage tanks": {
+      "seen": 133,
+      "correct": 133
+    },
+    "tennis court": {
+      "seen": 95,
+      "correct": 95
+    }
+  },
+  "validation": {
+    "triggered": 95,
+    "correct": 95,
+    "lower95": 0.9689579881320451,
+    "passed": true
+  }
+}

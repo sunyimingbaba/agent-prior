@@ -1,0 +1,57 @@
+{
+  "scenes": {
+    "agricultural": {
+      "val_images": 10,
+      "caption_slots": 50,
+      "distinct_tokens": 5,
+      "present_in_disjoint_text_calibration": 0,
+      "assigned_supported_class": 50,
+      "text_confidence_pass": 50,
+      "assigned_labels": {
+        "buildings": 50
+      },
+      "all_gallery_comparisons": 10500,
+      "all_gallery_demotions": 5550,
+      "true_image_pairs_demoted": 0,
+      "actual_image_predicted_unsupported": 10
+    },
+    "chaparral": {
+      "val_images": 10,
+      "caption_slots": 50,
+      "distinct_tokens": 5,
+      "present_in_disjoint_text_calibration": 0,
+      "assigned_supported_class": 50,
+      "text_confidence_pass": 50,
+      "assigned_labels": {
+        "buildings": 20,
+        "storage tanks": 10,
+        "river": 20
+      },
+      "all_gallery_comparisons": 10500,
+      "all_gallery_demotions": 5490,
+      "true_image_pairs_demoted": 0,
+      "actual_image_predicted_unsupported": 10
+    }
+  },
+  "calibration_text_scene_counts": {
+    "baseball diamond": 4,
+    "tennis court": 10,
+    "harbor": 5,
+    "overpass": 10,
+    "beach": 6,
+    "dense residential": 12,
+    "river": 6,
+    "sparse residential": 9,
+    "mobile home park": 4,
+    "airplane": 9,
+    "forest": 10,
+    "buildings": 8,
+    "runway": 1,
+    "golf course": 1,
+    "medium residential": 7,
+    "storage tanks": 9,
+    "freeway": 8,
+    "intersection": 3,
+    "parking lot": 1
+  }
+}
