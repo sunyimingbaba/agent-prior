@@ -1,0 +1,74 @@
+{
+  "gallery_images": 240,
+  "trainable_groups": 24,
+  "visible_captions": 270,
+  "background": "frozen R0 A, first candidate for 216 training images",
+  "arms": {
+    "a": {
+      "before": [
+        0.6645833333333334,
+        0.4375,
+        0.3111111111111111
+      ],
+      "after": [
+        0.6659722222222222,
+        0.44166666666666665,
+        0.3111111111111111
+      ],
+      "changes": [
+        {
+          "image": "1248.tif",
+          "step": 15,
+          "strict": 0,
+          "winner": 1,
+          "winner_advantage_gain": 1.5359564569883652,
+          "max_advantage_delta": 1.5359564569883652,
+          "mR_gain": 0.000694444444444331
+        },
+        {
+          "image": "453.tif",
+          "step": 24,
+          "strict": 3,
+          "winner": 1,
+          "winner_advantage_gain": 2.5749620778415183,
+          "max_advantage_delta": 2.5749620778415183,
+          "mR_gain": 0.000694444444444442
+        }
+      ],
+      "changed_advantage_groups": 2
+    },
+    "b": {
+      "before": [
+        0.6647376543209876,
+        0.44583333333333336,
+        0.3037037037037037
+      ],
+      "after": [
+        0.6661265432098765,
+        0.45,
+        0.3037037037037037
+      ],
+      "changes": [
+        {
+          "image": "1248.tif",
+          "step": 15,
+          "strict": 0,
+          "winner": 1,
+          "winner_advantage_gain": 1.165381066250824,
+          "max_advantage_delta": 1.165381066250824,
+          "mR_gain": 0.000694444444444553
+        },
+        {
+          "image": "453.tif",
+          "step": 24,
+          "strict": 2,
+          "winner": 1,
+          "winner_advantage_gain": 0.03394712818993928,
+          "max_advantage_delta": 0.03394712818993928,
+          "mR_gain": 0.000694444444444331
+        }
+      ],
+      "changed_advantage_groups": 2
+    }
+  }
+}
