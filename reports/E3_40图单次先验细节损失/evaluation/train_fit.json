@@ -1,0 +1,61 @@
+{
+  "batches": {
+    "a": {
+      "baseline_success": 45,
+      "margin_success": 46,
+      "flips_up": 1,
+      "flips_down": 0,
+      "mean_margin_change": 8.48562800583593e-05,
+      "baseline_loss": 0.7596506575636882,
+      "margin_loss": 0.7608697008801479
+    },
+    "b": {
+      "baseline_success": 45,
+      "margin_success": 44,
+      "flips_up": 0,
+      "flips_down": 1,
+      "mean_margin_change": 9.833227950222477e-05,
+      "baseline_loss": 0.7627826602331296,
+      "margin_loss": 0.7577833467266368
+    },
+    "c": {
+      "baseline_success": 46,
+      "margin_success": 45,
+      "flips_up": 0,
+      "flips_down": 1,
+      "mean_margin_change": -1.872734494910086e-05,
+      "baseline_loss": 0.7646537564275555,
+      "margin_loss": 0.7556145231465168
+    }
+  },
+  "pooled": {
+    "loss": {
+      "mean": -0.004273167823690539,
+      "ci": [
+        -0.007534766009916441,
+        -0.001221688994953002
+      ]
+    },
+    "margin": {
+      "mean": 5.4820404870494397e-05,
+      "ci": [
+        -4.5405790903087546e-05,
+        0.0001636263917645145
+      ]
+    },
+    "accuracy": {
+      "mean": -0.004166666666666667,
+      "ci": [
+        -0.025,
+        0.0125
+      ]
+    }
+  },
+  "temperature": 0.02,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261125,
+  "images": 40,
+  "questions": 80,
+  "pairs": 20,
+  "scorer": "55f5e71988c0645b5df6b4a6ad16b25c1428b5c75547cef36ce1318d3ae16e82"
+}

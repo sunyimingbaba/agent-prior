@@ -1,0 +1,250 @@
+{
+  "scale": {
+    "image": "1733.tif",
+    "train": "6cf8949caf0755c02096bc6fb2bcbab21ae6ae83ec1ffc5bf19d81947120c4f5",
+    "before_weights": "8937d58db8b0939d18d592fd3a69c3af02476c4720191625011ce00a35e338c7",
+    "rf_norm": 50.73217010498047,
+    "fine_norm": 7.626031875610352,
+    "coefficient": 1.6631247722433662
+  },
+  "batches": {
+    "a": {
+      "sha256": "9c8474a686860d1b5e937d1487dab2437908ebd4541ae7e68e8ffc070c96e983",
+      "stats": {
+        "steps": 40,
+        "rfpo_nonzero": 37,
+        "only_aux_nonzero": 3,
+        "aux_to_rfpo_norm": {
+          "min": 0.015208490785867763,
+          "q25": 0.0690746878651137,
+          "median": 0.14884277013864222,
+          "q75": 0.25,
+          "max": 0.9298901638610683
+        },
+        "cosine_before_clipping": {
+          "min": -0.5844993884668852,
+          "q25": -0.07372373795377313,
+          "median": 0.08962615368063051,
+          "q75": 0.29444333516148236,
+          "max": 0.7202195364816
+        },
+        "opposed_cosine_below_minus_0_0001": 13,
+        "first_order_rfpo_opposed_to_combined": 0,
+        "first_order_aux_opposed_to_combined": 7,
+        "cosine_of_terminal_replay": {
+          "min": 0.9999998211860657,
+          "q25": 0.9999999403953552,
+          "median": 1.0,
+          "q75": 1.0,
+          "max": 1.000000238418579
+        },
+        "terminal_relative_error": {
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.0,
+          "max": 0.0
+        },
+        "gradient_at_prior": {
+          "min": 0.004234733060002327,
+          "q25": 0.016725093126296997,
+          "median": 0.022847379557788372,
+          "q75": 0.03559425380080938,
+          "max": 0.07644633203744888
+        },
+        "weighted_aux_gradient": {
+          "min": 0.789233397010988,
+          "q25": 3.7458555679730887,
+          "median": 6.036523947834873,
+          "q75": 10.409906866112731,
+          "max": 39.42013459503857
+        },
+        "combined_gradient": {
+          "min": 5.694358825683594,
+          "q25": 28.70788335800171,
+          "median": 39.372182846069336,
+          "q75": 51.52630615234375,
+          "max": 164.45504760742188
+        }
+      }
+    },
+    "b": {
+      "sha256": "0b877185d99aa9f0eeb8ca9d43a29296de1e1e431e992ffd3fbe3238816fd331",
+      "stats": {
+        "steps": 40,
+        "rfpo_nonzero": 38,
+        "only_aux_nonzero": 2,
+        "aux_to_rfpo_norm": {
+          "min": 0.008846971981865624,
+          "q25": 0.05811951847939279,
+          "median": 0.1817297577984865,
+          "q75": 0.2865675118938604,
+          "max": 7.384703482056713
+        },
+        "cosine_before_clipping": {
+          "min": -0.6450713188275233,
+          "q25": -0.17884662165401777,
+          "median": 0.042052429542702996,
+          "q75": 0.1791196106147448,
+          "max": 0.8572412529979655
+        },
+        "opposed_cosine_below_minus_0_0001": 15,
+        "first_order_rfpo_opposed_to_combined": 1,
+        "first_order_aux_opposed_to_combined": 11,
+        "cosine_of_terminal_replay": {
+          "min": 0.9999997615814209,
+          "q25": 0.9999999403953552,
+          "median": 1.0,
+          "q75": 1.0000001192092896,
+          "max": 1.000000238418579
+        },
+        "terminal_relative_error": {
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.0,
+          "max": 0.0
+        },
+        "gradient_at_prior": {
+          "min": 0.0042947279289364815,
+          "q25": 0.016167508903890848,
+          "median": 0.022618948481976986,
+          "q75": 0.0358134601265192,
+          "max": 0.07613690197467804
+        },
+        "weighted_aux_gradient": {
+          "min": 0.7107970134186198,
+          "q25": 3.615387156401317,
+          "median": 5.749568087237808,
+          "q75": 8.18546701511332,
+          "max": 19.997575906780373
+        },
+        "combined_gradient": {
+          "min": 3.0505247116088867,
+          "q25": 23.767446994781494,
+          "median": 33.494686126708984,
+          "q75": 55.8502779006958,
+          "max": 203.14859008789062
+        }
+      }
+    },
+    "c": {
+      "sha256": "c40b2be3ebbcf14965f30144cff5eff866b3c876935b81ad4414f0d8a180c5f7",
+      "stats": {
+        "steps": 40,
+        "rfpo_nonzero": 35,
+        "only_aux_nonzero": 5,
+        "aux_to_rfpo_norm": {
+          "min": 0.017831613555731478,
+          "q25": 0.0893047948321411,
+          "median": 0.13922399770098717,
+          "q75": 0.26039349900580355,
+          "max": 1.987567597876607
+        },
+        "cosine_before_clipping": {
+          "min": -0.9818758996894495,
+          "q25": -0.14574352353572143,
+          "median": 0.03543252687741859,
+          "q75": 0.17232914517189207,
+          "max": 0.7531143528348125
+        },
+        "opposed_cosine_below_minus_0_0001": 15,
+        "first_order_rfpo_opposed_to_combined": 0,
+        "first_order_aux_opposed_to_combined": 7,
+        "cosine_of_terminal_replay": {
+          "min": 0.9999998211860657,
+          "q25": 0.9999999403953552,
+          "median": 1.0,
+          "q75": 1.0,
+          "max": 1.000000238418579
+        },
+        "terminal_relative_error": {
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.0,
+          "max": 0.0
+        },
+        "gradient_at_prior": {
+          "min": 0.004375010263174772,
+          "q25": 0.016093386337161064,
+          "median": 0.022169824689626694,
+          "q75": 0.03632132522761822,
+          "max": 0.07457302510738373
+        },
+        "weighted_aux_gradient": {
+          "min": 0.6922620897808138,
+          "q25": 3.2774991643100826,
+          "median": 6.10626821990353,
+          "q75": 9.592862657598328,
+          "max": 51.098373628772904
+        },
+        "combined_gradient": {
+          "min": 4.635913372039795,
+          "q25": 21.072030544281006,
+          "median": 32.705589294433594,
+          "q75": 48.99416637420654,
+          "max": 526.1646728515625
+        }
+      }
+    }
+  },
+  "pooled": {
+    "steps": 120,
+    "rfpo_nonzero": 110,
+    "only_aux_nonzero": 10,
+    "aux_to_rfpo_norm": {
+      "min": 0.008846971981865624,
+      "q25": 0.07440156814027214,
+      "median": 0.1558500743665754,
+      "q75": 0.27851533964883585,
+      "max": 7.384703482056713
+    },
+    "cosine_before_clipping": {
+      "min": -0.9818758996894495,
+      "q25": -0.11680350839515855,
+      "median": 0.049199444128434786,
+      "q75": 0.21379387871936734,
+      "max": 0.8572412529979655
+    },
+    "opposed_cosine_below_minus_0_0001": 43,
+    "first_order_rfpo_opposed_to_combined": 1,
+    "first_order_aux_opposed_to_combined": 25,
+    "cosine_of_terminal_replay": {
+      "min": 0.9999997615814209,
+      "q25": 0.9999999403953552,
+      "median": 1.0,
+      "q75": 1.0,
+      "max": 1.000000238418579
+    },
+    "terminal_relative_error": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.0
+    },
+    "gradient_at_prior": {
+      "min": 0.004234733060002327,
+      "q25": 0.016093386337161064,
+      "median": 0.022664152085781097,
+      "q75": 0.03619665838778019,
+      "max": 0.07644633203744888
+    },
+    "weighted_aux_gradient": {
+      "min": 0.6922620897808138,
+      "q25": 3.406323158519382,
+      "median": 5.812745990672157,
+      "q75": 9.49690525161199,
+      "max": 51.098373628772904
+    },
+    "combined_gradient": {
+      "min": 3.0505247116088867,
+      "q25": 24.84267568588257,
+      "median": 34.49689483642578,
+      "q75": 52.32951259613037,
+      "max": 526.1646728515625
+    }
+  },
+  "method": "Before clipping, 2 times the dot product equals the squared combined norm minus the two squared component norms. RFPO-zero steps are analyzed separately."
+}
