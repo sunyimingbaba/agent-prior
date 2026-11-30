@@ -1,0 +1,758 @@
+{
+  "scope": "Frozen training candidates only; same-draw roster comparison.",
+  "inputs": {
+    "98": "4a0ed564d6c950edc0d38c1f262ad80782316352cfce93718029e3d1987008bd",
+    "118": "4957503e905dd80a89c9c4e3627ec6369b00f7d570814a1dfb77f405df615554"
+  },
+  "prior_roster": "a9611af89663d62074d117ec24be8d6793c8f773112c0e77926f09a6d06a41ae",
+  "protocol": "55297bfa9f4e4ef4d3635a003013409f1ea65bd9a4d09f2e58f31d7d28a9fbb1",
+  "script": "25354d2308dd8104f859796757c0c31c31b5e24127810fdb691073957aeae028",
+  "images": 216,
+  "gallery_visible_phrases": 260,
+  "attributes": {
+    "berths": {
+      "pairs": 5,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 3
+    },
+    "bridge_axis": {
+      "pairs": 5,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 1
+    },
+    "court_surround": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "crosswalk": {
+      "pairs": 4,
+      "initial_joint_groups": 1,
+      "strict_detail_groups": 0
+    },
+    "field_axis": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "field_color": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 1
+    },
+    "freeway_axis": {
+      "pairs": 7,
+      "initial_joint_groups": 2,
+      "strict_detail_groups": 3
+    },
+    "freeway_color": {
+      "pairs": 7,
+      "initial_joint_groups": 1,
+      "strict_detail_groups": 0
+    },
+    "harbor_rows": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 1
+    },
+    "house_light": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "infield": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 2
+    },
+    "mobile_axis": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "parking_fill": {
+      "pairs": 5,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 4
+    },
+    "parking_ground": {
+      "pairs": 5,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "river_axis": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 1
+    },
+    "river_bank": {
+      "pairs": 5,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 1
+    },
+    "rooftops": {
+      "pairs": 6,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "runway_bars": {
+      "pairs": 7,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 0
+    },
+    "runway_number": {
+      "pairs": 4,
+      "initial_joint_groups": 0,
+      "strict_detail_groups": 4
+    },
+    "street_axis": {
+      "pairs": 6,
+      "initial_joint_groups": 1,
+      "strict_detail_groups": 3
+    },
+    "surf": {
+      "pairs": 7,
+      "initial_joint_groups": 1,
+      "strict_detail_groups": 4
+    },
+    "water_side": {
+      "pairs": 3,
+      "initial_joint_groups": 2,
+      "strict_detail_groups": 0
+    }
+  },
+  "initial_visible": {
+    "text_queries": 260,
+    "metrics": [
+      "mR",
+      "I2T_R1",
+      "T2I_R1"
+    ],
+    "before": [
+      0.7255104463437797,
+      0.5046296296296297,
+      0.38846153846153847
+    ],
+    "after": [
+      0.7364197530864197,
+      0.5185185185185185,
+      0.4
+    ]
+  },
+  "rosters": {
+    "original": {
+      "attributes": 8,
+      "images": 24,
+      "pairs": 12,
+      "strict_detail_groups": 1,
+      "new_effective_groups": 8,
+      "visible_before": [
+        0.7255104463437797,
+        0.5046296296296297,
+        0.38846153846153847
+      ],
+      "visible_after": [
+        0.7350071225071225,
+        0.5138888888888888,
+        0.4
+      ],
+      "selected_images": [
+        {
+          "image": "1733.tif",
+          "pair": "1719-1733",
+          "rgb": "00d2dca67fe101d234924f51d3991ceda24b4c0690d8d5dd64c40dab8fa02cfa",
+          "attribute": "runway_number",
+          "r2": 2,
+          "strict": 2,
+          "new": 2,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1767.tif",
+          "pair": "1767-1734",
+          "rgb": "01418f48df97c553e8d71953ccfaaa814d794c024c45ba145484fa00018667db",
+          "attribute": "runway_number",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "863.tif",
+          "pair": "851-863",
+          "rgb": "016b0e6708b739f4a3e2cc688c39c3c5002c4acafff478e537cc17902a7af960",
+          "attribute": "freeway_axis",
+          "r2": 3,
+          "strict": 3,
+          "new": 3,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1239.tif",
+          "pair": "1239-1262",
+          "rgb": "025bdafe1a58c2beffc09b27f674ffa744d534b25f87848036969643f5df92b9",
+          "attribute": "rooftops",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "324.tif",
+          "pair": "310-324",
+          "rgb": "0a6aecb91bd8bbdad5eb0211853aea5de57d7b8e48f9cab253c68cb5c9c16404",
+          "attribute": "water_side",
+          "r2": 2,
+          "strict": 2,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0012820512820512775
+        },
+        {
+          "image": "654.tif",
+          "pair": "654-606",
+          "rgb": "26382f1f94df099f7c5e6651fd0532823e1aa05f8f4627fec05b5cc10a49e623",
+          "attribute": "street_axis",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1137.tif",
+          "pair": "1137-1146",
+          "rgb": "288204e6e21f59c6cadb00fc4c01a0748c955f940bf8b2747ec585916eb3afac",
+          "attribute": "crosswalk",
+          "r2": 0,
+          "strict": 0,
+          "new": 5,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "878.tif",
+          "pair": "878-814",
+          "rgb": "36ad380eb49f7087d42f80d9fa440df41999f6a8ea040a6ea5e2401fda200db9",
+          "attribute": "freeway_axis",
+          "r2": 4,
+          "strict": 4,
+          "new": 4,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "332.tif",
+          "pair": "345-332",
+          "rgb": "4b509ebd201f248c10f743725848329cd776ab598be4bd8be2b42e1dfec8ae81",
+          "attribute": "surf",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1262.tif",
+          "pair": "1239-1262",
+          "rgb": "55358c1cc6e2ec4bae655332fae0982f7075396136e7f211a09cb3d5f427d578",
+          "attribute": "rooftops",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1734.tif",
+          "pair": "1767-1734",
+          "rgb": "572d48bffe996a01e82702d740ddfa323abaf66f1a3b1b0aa3ad6b6084ef320f",
+          "attribute": "runway_number",
+          "r2": 3,
+          "strict": 3,
+          "new": 3,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "874.tif",
+          "pair": "874-833",
+          "rgb": "59c642a649d9ddd08f391c8a1522af236c2285ddbea5338fa04e3d796ec92ecb",
+          "attribute": "freeway_axis",
+          "r2": 4,
+          "strict": 4,
+          "new": 7,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "310.tif",
+          "pair": "310-324",
+          "rgb": "6b273555820c806f7bbe59e6525a732f7e2c2a1c8d770bb3afa437f1f53f56a8",
+          "attribute": "water_side",
+          "r2": 2,
+          "strict": 2,
+          "new": 2,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "345.tif",
+          "pair": "345-332",
+          "rgb": "818f6ed92f3819786fb5b32ac4023fd9a9e3140232fa71c0406604eec1baa0b8",
+          "attribute": "surf",
+          "r2": 0,
+          "strict": 0,
+          "new": 1,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0021842355175689665
+        },
+        {
+          "image": "1146.tif",
+          "pair": "1137-1146",
+          "rgb": "81f816fdcf4619cf9f9698131562bdc02335a3e1f19997650649b4be44ae51e3",
+          "attribute": "crosswalk",
+          "r2": 3,
+          "strict": 3,
+          "new": 3,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "851.tif",
+          "pair": "851-863",
+          "rgb": "93fba11230e9ee13a01257b9097aeb27679ca770e9c5d3a746739cd47eb6e1ab",
+          "attribute": "freeway_axis",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "606.tif",
+          "pair": "654-606",
+          "rgb": "9c0e0091dcf48892595a20a851d6d492832ea42cd3fc4730a4235cdb75a336f0",
+          "attribute": "street_axis",
+          "r2": 3,
+          "strict": 3,
+          "new": 2,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "833.tif",
+          "pair": "874-833",
+          "rgb": "b9e921857e28be756f5a3f8cc5db5a8b3e180f028965294db5d80de3f86dfde8",
+          "attribute": "freeway_axis",
+          "r2": 6,
+          "strict": 6,
+          "new": 6,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1719.tif",
+          "pair": "1719-1733",
+          "rgb": "ce56ff98c677ae7ac735078accb58f1f3178f374127567d9d9a030e3bc599004",
+          "attribute": "runway_number",
+          "r2": 7,
+          "strict": 2,
+          "new": 2,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "301.tif",
+          "pair": "301-321",
+          "rgb": "d922e2a0f2a649010e90e239c28097eb6b1888ca7d2a71b0eda3452ad868dab7",
+          "attribute": "water_side",
+          "r2": 5,
+          "strict": 5,
+          "new": 1,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0014126305792970806
+        },
+        {
+          "image": "868.tif",
+          "pair": "805-868",
+          "rgb": "e2b34a05d177b38e5312b1e845af3de5b72220c0088b5bffb3f814599e1e045e",
+          "attribute": "freeway_color",
+          "r2": 1,
+          "strict": 1,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0012820512820512775
+        },
+        {
+          "image": "321.tif",
+          "pair": "301-321",
+          "rgb": "eb196f20fd3458f35e5b85b16ec16ea9546b93a5fb2e83c4a2092c77e42818b2",
+          "attribute": "water_side",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "805.tif",
+          "pair": "805-868",
+          "rgb": "eda6c9bcd39eb72b14a749c5f4b32151e2f6bd574f26fbb714066b625aa60135",
+          "attribute": "freeway_color",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "814.tif",
+          "pair": "878-814",
+          "rgb": "face54c229120cd27697ddef388159b2cac6ff8b78d9511c4a4627504a222abf",
+          "attribute": "freeway_axis",
+          "r2": 5,
+          "strict": 5,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0014126305792973026
+        }
+      ]
+    },
+    "distinct_attributes": {
+      "attributes": 12,
+      "images": 24,
+      "pairs": 12,
+      "strict_detail_groups": 8,
+      "new_effective_groups": 6,
+      "visible_before": [
+        0.7255104463437797,
+        0.5046296296296297,
+        0.38846153846153847
+      ],
+      "visible_after": [
+        0.732312440645774,
+        0.5092592592592593,
+        0.3923076923076923
+      ],
+      "selected_images": [
+        {
+          "image": "324.tif",
+          "pair": "310-324",
+          "rgb": "0a6aecb91bd8bbdad5eb0211853aea5de57d7b8e48f9cab253c68cb5c9c16404",
+          "attribute": "water_side",
+          "r2": 2,
+          "strict": 2,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0012820512820512775
+        },
+        {
+          "image": "234.tif",
+          "pair": "222-234",
+          "rgb": "0b6e85a9ed22f9c542b33897ca979e59c6cb2baadf95230ec898788eb3fc59a2",
+          "attribute": "infield",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1054.tif",
+          "pair": "1054-1012",
+          "rgb": "0e360cab018dc413ee1144f95fb730956be416e3966182081742651cb66ffd3b",
+          "attribute": "harbor_rows",
+          "r2": 6,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1501.tif",
+          "pair": "1532-1501",
+          "rgb": "22209bf2d1b804e0afefbe8c9879faa1967ecbf628ba80b7e5802ace11cc03a3",
+          "attribute": "parking_fill",
+          "r2": 5,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "654.tif",
+          "pair": "654-606",
+          "rgb": "26382f1f94df099f7c5e6651fd0532823e1aa05f8f4627fec05b5cc10a49e623",
+          "attribute": "street_axis",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1137.tif",
+          "pair": "1137-1146",
+          "rgb": "288204e6e21f59c6cadb00fc4c01a0748c955f940bf8b2747ec585916eb3afac",
+          "attribute": "crosswalk",
+          "r2": 0,
+          "strict": 0,
+          "new": 5,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "18.tif",
+          "pair": "18-45",
+          "rgb": "2e016ed1908ae3e978b85bb6ff61c106bbb19b41483b77056fa04c11dd54bea5",
+          "attribute": "field_color",
+          "r2": 4,
+          "strict": 4,
+          "new": 4,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "878.tif",
+          "pair": "878-814",
+          "rgb": "36ad380eb49f7087d42f80d9fa440df41999f6a8ea040a6ea5e2401fda200db9",
+          "attribute": "freeway_axis",
+          "r2": 4,
+          "strict": 4,
+          "new": 4,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "332.tif",
+          "pair": "345-332",
+          "rgb": "4b509ebd201f248c10f743725848329cd776ab598be4bd8be2b42e1dfec8ae81",
+          "attribute": "surf",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1745.tif",
+          "pair": "1745-1738",
+          "rgb": "6205c63dec1ca503b43c6ed331246e665e6164e6e5599020cbe574b5e72e439d",
+          "attribute": "runway_number",
+          "r2": 0,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "310.tif",
+          "pair": "310-324",
+          "rgb": "6b273555820c806f7bbe59e6525a732f7e2c2a1c8d770bb3afa437f1f53f56a8",
+          "attribute": "water_side",
+          "r2": 2,
+          "strict": 2,
+          "new": 2,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1012.tif",
+          "pair": "1054-1012",
+          "rgb": "6fd51a219bb20d720a9f651d13c7f987726365a3d97ab2448f4846b12d8da0e2",
+          "attribute": "harbor_rows",
+          "r2": 0,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "345.tif",
+          "pair": "345-332",
+          "rgb": "818f6ed92f3819786fb5b32ac4023fd9a9e3140232fa71c0406604eec1baa0b8",
+          "attribute": "surf",
+          "r2": 0,
+          "strict": 0,
+          "new": 1,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0021842355175689665
+        },
+        {
+          "image": "1146.tif",
+          "pair": "1137-1146",
+          "rgb": "81f816fdcf4619cf9f9698131562bdc02335a3e1f19997650649b4be44ae51e3",
+          "attribute": "crosswalk",
+          "r2": 3,
+          "strict": 3,
+          "new": 3,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1069.tif",
+          "pair": "1069-1038",
+          "rgb": "978f5329e577d6b331d681fab6923232a7e39ab2274c376f3484dbbf8f2f7411",
+          "attribute": "berths",
+          "r2": 1,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "45.tif",
+          "pair": "18-45",
+          "rgb": "9b49f83aee3ec1d144547066523594d51c8c093e1ca69895ab2aa09fe0327470",
+          "attribute": "field_color",
+          "r2": 1,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "606.tif",
+          "pair": "654-606",
+          "rgb": "9c0e0091dcf48892595a20a851d6d492832ea42cd3fc4730a4235cdb75a336f0",
+          "attribute": "street_axis",
+          "r2": 3,
+          "strict": 3,
+          "new": 2,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "1532.tif",
+          "pair": "1532-1501",
+          "rgb": "c5c9bf8b027d575be53dc072bcffa6663e8ae13363f9b1eb3500edc89180ff01",
+          "attribute": "parking_fill",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "868.tif",
+          "pair": "805-868",
+          "rgb": "e2b34a05d177b38e5312b1e845af3de5b72220c0088b5bffb3f814599e1e045e",
+          "attribute": "freeway_color",
+          "r2": 1,
+          "strict": 1,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0006410256410256387
+        },
+        {
+          "image": "1038.tif",
+          "pair": "1069-1038",
+          "rgb": "e9d65acdfe21b87fe718bc7a2d9a77bde92b354b54f0c027b1fde34b6cbd38ae",
+          "attribute": "berths",
+          "r2": 6,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "1738.tif",
+          "pair": "1745-1738",
+          "rgb": "ed649e7632e1bf48aa9ff5281a2f7cdcf8f80c10851ac462b664c221c1d104e9",
+          "attribute": "runway_number",
+          "r2": 1,
+          "strict": 0,
+          "new": 0,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "805.tif",
+          "pair": "805-868",
+          "rgb": "eda6c9bcd39eb72b14a749c5f4b32151e2f6bd574f26fbb714066b625aa60135",
+          "attribute": "freeway_color",
+          "r2": 1,
+          "strict": 1,
+          "new": 1,
+          "new_effective": false,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0
+        },
+        {
+          "image": "814.tif",
+          "pair": "878-814",
+          "rgb": "face54c229120cd27697ddef388159b2cac6ff8b78d9511c4a4627504a222abf",
+          "attribute": "freeway_axis",
+          "r2": 5,
+          "strict": 5,
+          "new": 0,
+          "new_effective": true,
+          "strict_detail": false,
+          "visible_mR_gain": 0.0014126305792971916
+        },
+        {
+          "image": "222.tif",
+          "pair": "222-234",
+          "rgb": "fb6c5506c1fae239863c63b2376fc5f3a294ad7364ef4ad5e1f2054187458c93",
+          "attribute": "infield",
+          "r2": 5,
+          "strict": 4,
+          "new": 4,
+          "new_effective": false,
+          "strict_detail": true,
+          "visible_mR_gain": 0.0
+        }
+      ]
+    }
+  }
+}
