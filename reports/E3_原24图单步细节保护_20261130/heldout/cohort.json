@@ -1,0 +1,1627 @@
+{
+  "source_pool_images": 270,
+  "source_pool_pairs": 135,
+  "images": 24,
+  "pairs": 12,
+  "rule": "All whole natural pairs remaining after all listed RGB exclusions, ordered by their sorted RGB hashes and then side.",
+  "query": "Describe the visible features of this remote sensing image.",
+  "training_arrow_sha256": "4dd3c7eed39d309ffba1e77066a7fffae7912768c0a01f18fb578f3e6e5f967f",
+  "attribute_images": {
+    "bridge_slope": 2,
+    "field_curve": 2,
+    "house_pool": 10,
+    "parking_axis": 6,
+    "roof_hue": 4
+  },
+  "files": {
+    "E3_双收益回答对的偏好训练_20261127/validation98/fresh98/inputs/rows.json": "4a0ed564d6c950edc0d38c1f262ad80782316352cfce93718029e3d1987008bd",
+    "E3_困难奖励跨图跨措辞校准_20261127/followup_pool/inputs/rows.json": "4957503e905dd80a89c9c4e3627ec6369b00f7d570814a1dfb77f405df615554",
+    "E3_仅据图像的单次检索与双向困难奖励_20261128/first_round/inputs/roster.json": "c39c5144d5ee86255714258ecc718244fb54f2948b6f6ad6b9535ea7bdd5d2b0",
+    "E3_双收益回答对的偏好训练_20261127/inputs/train_pairs.json": "e995b61fdda6edb119c416f22b297b64283eba202c7c89ade3e2e0907efd7bfa",
+    "E3_视觉细节复核与RFPO_20261127/training_signal/third/inputs/roster.json": "edf7c819c2aa5459cc647a2433b08a143c5fb6d022643e3e2ee3f9c7c2a5acb6",
+    "E3-2_UCM与RSITMD独立复验_20261124/inputs/ucm.json": "31e4052b7e612bfd4e3c44edc8a41fa3308d960c52d62c6dae0b3aac65ea613c",
+    "E3_视觉细节复核与RFPO_20261127/extra164/inputs/rows.json": "939b67447d0de4cc6871cb4c7d6a51d1db7a3d4f02d8d0b613bcc087fd7620cc",
+    "E3_UCM多描述奖励同预算RFPO_20261124/inputs/panel.json": "17be4144ceee6a28fb3b1a4c80884ce467d016d6e0b8fe8ee45bacb8ae437989",
+    "E3_先验选答的双向召回对照_20261130/independent/cohort.json": "4e48cc7708a7e7733f9a13d3be6e6f952ec2301505a53946fa1279dc0898421a",
+    "E3_先验选答的双向召回对照_20261130/independent_remaining/cohort.json": "fdefd9266fe6d8f8347ba2970870c29d01fbc7891dc7c14c3a5f5b2259d576a8",
+    "E3_双收益24图同起点单次生成_20261130/inputs/roster.json": "5f8ae39c28c2c0174af7487c819ea5ca1b70d5aa052e419e0d24d30d8c36d83b",
+    "E3_双收益24图同起点单次生成_20261130/inputs/rows.json": "e59254baf89c0693850dd80458e64d3a703a126151332fcd74845da5dd70d866",
+    "E3_训练侧细节覆盖与双收益核查_20261130/balanced/roster.json": "c82d0d2702962c6e0cf1a83b79cac630f50af8be9f63bab9c52cf329681e0c47",
+    "E3_回填后双收益训练图筛选_20261127/scoring/inputs/rows.json": "5bfd2ca7ef99b39659593d5130dc85d23dd080e6c7db62e8849d55ecec854657",
+    "E3_回填后双收益训练图筛选_20261127/scoring/inputs/manifest.json": "0ba06fa0dff1501d8e4e827ec0323a2893f64ca9793f8c9789db80e9ab527f11",
+    "E3_回填后双收益训练图筛选_20261127/scoring/inputs/vectors.pt": "d65e990961fa30bfcbfbe6240cf8bd03dbf34b46641465388cd96e37af03f153",
+    "E3_困难奖励跨图跨措辞校准_20261127/collection/inputs/catalog.json": "27b3fb29c5de0744ad30e70dde47b5152f1611d8e5600bb9b2d9a24f70964466",
+    "E3_回填后双收益训练图筛选_20261127/sampling/feedback_verified.json": "ac458fb7b2d3f33e26674d7639a5741e559e4f332e877e767aca6aaaa2c167c8"
+  },
+  "excluded_images": {
+    "development98": 98,
+    "followup118": 118,
+    "first_round24": 24,
+    "dpo24": 24,
+    "training_signal24": 24,
+    "official210": 210,
+    "extended164": 164,
+    "detail126": 126,
+    "panel110": 110,
+    "panel66": 66,
+    "screened24": 24,
+    "entire_reward_gallery216": 216,
+    "balanced24": 24
+  },
+  "rgb_intersections": {
+    "development98": 0,
+    "followup118": 0,
+    "first_round24": 0,
+    "dpo24": 0,
+    "training_signal24": 0,
+    "official210": 0,
+    "extended164": 0,
+    "detail126": 0,
+    "panel110": 0,
+    "panel66": 0,
+    "screened24": 0,
+    "entire_reward_gallery216": 0,
+    "balanced24": 0
+  },
+  "historical_use": "UCM train images with labels previously made in caption-conditioned research. Distinct from current reward, policy training, and 176 validation images.",
+  "rows": [
+    {
+      "image": "1801.tif",
+      "row": 1440,
+      "rgb_sha256": "cdeab3eb7a238e1f051975fd8ee509732e4a036cfd1954d134e560fc864d5791",
+      "split": "train",
+      "pair": "1801-1878",
+      "side": 0,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A villa with orange roofs is surrounded by trees and lawn in the sparse residential area .",
+      "captions": [
+        "A villa with orange roofs is surrounded by trees and lawn in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by trees and lawn .",
+        "A villa with orange roofs has a swimming pool in the middle is in the sparse residential area .",
+        "A villa with plants surrounded is in the sparse residential area .",
+        "A villa with plants surrounded has a swimming pool in the middle ."
+      ],
+      "C": [
+        "A pool is visible in the grounds of the house.",
+        "The grounds of the house show no pool."
+      ],
+      "D": [
+        "A swimming pool is visible on the residential property.",
+        "No swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "There is a swimming pool on the grounds around this home.",
+        "The grounds around this home have no visible swimming pool."
+      ],
+      "A": [
+        "The house has a visible swimming pool beside it.",
+        "The house has no visible swimming pool beside it."
+      ],
+      "B": [
+        "A swimming pool can be seen next to the house.",
+        "No swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.44), tennis court (0.07), medium residential (0.07)",
+      "rng_a": 112440000,
+      "rng_b": 122440000,
+      "native_ids": [
+        1086,
+        1087,
+        1088,
+        1089,
+        1090
+      ],
+      "alt_ids": [
+        1087,
+        1088,
+        1089,
+        1090
+      ],
+      "F": [
+        "A swimming pool can be seen next to the house in this photograph.",
+        "No swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house includes a visible swimming pool.",
+        "The ground beside the house shows no visible swimming pool."
+      ]
+    },
+    {
+      "image": "1878.tif",
+      "row": 1517,
+      "rgb_sha256": "03d0f5756d2f4d3ac44585730a17bd922be98c560989d2a5b36477897887945d",
+      "split": "train",
+      "pair": "1801-1878",
+      "side": 1,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A house with orange roofs is surrounded by lawn and withered trees in the sparse residential area .",
+      "captions": [
+        "A house with orange roofs is surrounded by lawn and withered trees in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by lawn and withered trees .",
+        "A house with lawn and withered trees surrounded is in the sparse residential area .",
+        "A house with plants surrounded and a road beside in the sparse residential area .",
+        "A house with plants surrounded and a road beside ."
+      ],
+      "C": [
+        "The grounds of the house show no pool.",
+        "A pool is visible in the grounds of the house."
+      ],
+      "D": [
+        "No swimming pool is visible on the residential property.",
+        "A swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "The grounds around this home have no visible swimming pool.",
+        "There is a swimming pool on the grounds around this home."
+      ],
+      "A": [
+        "The house has no visible swimming pool beside it.",
+        "The house has a visible swimming pool beside it."
+      ],
+      "B": [
+        "No swimming pool can be seen next to the house.",
+        "A swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.23), storage tanks (0.08), baseball diamond (0.08)",
+      "rng_a": 112517000,
+      "rng_b": 122517000,
+      "native_ids": [
+        1194,
+        1195,
+        1196,
+        1197,
+        1198
+      ],
+      "alt_ids": [
+        1195,
+        1196,
+        1197,
+        1198
+      ],
+      "F": [
+        "No swimming pool can be seen next to the house in this photograph.",
+        "A swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house shows no visible swimming pool.",
+        "The ground beside the house includes a visible swimming pool."
+      ]
+    },
+    {
+      "image": "1538.tif",
+      "row": 1237,
+      "rgb_sha256": "6dad15c424cc5015f98f9dee697d3de761ca1eb5e8a46a28be7ecf39f686b9af",
+      "split": "train",
+      "pair": "1538-1573",
+      "side": 0,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars parked in the parking lot .",
+      "captions": [
+        "Lots of cars parked in the parking lot .",
+        "Lots of cars parked scatteredly in the parking lot .",
+        "Many cars parked scatteredly with some empty parking spaces in the parking lot .",
+        "It is a parking lot with many cars parked scatteredly and some parking spots are free .",
+        "Many cars parked scatteredly with some free parking spots in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the width of the view.",
+        "Cars are lined up in rows spanning the height of the view."
+      ],
+      "D": [
+        "The parking rows follow a left-right alignment.",
+        "The parking rows follow a top-bottom alignment."
+      ],
+      "E": [
+        "The lines of cars extend sideways across the lot.",
+        "The lines of cars extend vertically across the lot."
+      ],
+      "A": [
+        "The long parking rows run horizontally.",
+        "The long parking rows run vertically."
+      ],
+      "B": [
+        "The rows of parked cars extend left to right.",
+        "The rows of parked cars extend top to bottom."
+      ],
+      "cohort": "v122",
+      "feedback": "parking lot (0.49), buildings (0.05), storage tanks (0.04)",
+      "rng_a": 112237000,
+      "rng_b": 122237000,
+      "native_ids": [
+        959,
+        960,
+        961,
+        962,
+        963
+      ],
+      "alt_ids": [
+        960,
+        961,
+        962,
+        963
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the left-to-right direction.",
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the width of the photograph.",
+        "The direction of the long rows of parking spaces follows the height of the photograph."
+      ]
+    },
+    {
+      "image": "1573.tif",
+      "row": 1272,
+      "rgb_sha256": "20cf768ed6035d9d3fa53b76a1f45c142055434215c13d2f76e59c51d8d54a58",
+      "split": "train",
+      "pair": "1538-1573",
+      "side": 1,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars are very closed to each other in the parking lot .",
+      "captions": [
+        "Lots of cars are very closed to each other in the parking lot .",
+        "Lots of cars parked neatly in the parking lot .",
+        "Many cars are very closed to each other in the parking lot .",
+        "It is a parking lot with many cars densely arranged .",
+        "Many cars densely arranged in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the height of the view.",
+        "Cars are lined up in rows spanning the width of the view."
+      ],
+      "D": [
+        "The parking rows follow a top-bottom alignment.",
+        "The parking rows follow a left-right alignment."
+      ],
+      "E": [
+        "The lines of cars extend vertically across the lot.",
+        "The lines of cars extend sideways across the lot."
+      ],
+      "A": [
+        "The long parking rows run vertically.",
+        "The long parking rows run horizontally."
+      ],
+      "B": [
+        "The rows of parked cars extend top to bottom.",
+        "The rows of parked cars extend left to right."
+      ],
+      "cohort": "v122",
+      "feedback": "parking lot (0.37), freeway (0.06), harbor (0.05)",
+      "rng_a": 112272000,
+      "rng_b": 122272000,
+      "native_ids": [
+        1003,
+        964,
+        1004,
+        980,
+        981
+      ],
+      "alt_ids": [
+        964,
+        980,
+        981,
+        1004
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction.",
+        "In this view, the long rows of parking spaces extend in the left-to-right direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the height of the photograph.",
+        "The direction of the long rows of parking spaces follows the width of the photograph."
+      ]
+    },
+    {
+      "image": "1460.tif",
+      "row": 1179,
+      "rgb_sha256": "f838ff5e6b5c8a00ac63ea96bfee9a72e6a28414b4eacc73993c324ecea1db4d",
+      "split": "train",
+      "pair": "1460-1430",
+      "side": 0,
+      "scene_id": 14,
+      "scene": "overpass",
+      "attribute": "bridge_slope",
+      "scene_query": "Scene: an overpass.",
+      "orig_query": "An overpass with a road go across another roads diagonally .",
+      "captions": [
+        "An overpass with a road go across another roads diagonally .",
+        "An overpass with a road go across another roads diagonally with some cars on the roads .",
+        "An overpass with a road go across another roads diagonally with some plants surounded .",
+        "A road go across another roads diagonally with some cars on the roads .",
+        "A road go across another roads with some plants surounded ."
+      ],
+      "C": [
+        "The elevated road rises toward the right edge of the picture.",
+        "The elevated road descends toward the right edge of the picture."
+      ],
+      "D": [
+        "The left end of the upper road is lower in the frame than its right end.",
+        "The left end of the upper road is higher in the frame than its right end."
+      ],
+      "E": [
+        "The overpass points from bottom left to top right.",
+        "The overpass points from top left to bottom right."
+      ],
+      "A": [
+        "From left to right the upper roadway slopes upward.",
+        "From left to right the upper roadway slopes downward."
+      ],
+      "B": [
+        "The overpass runs from lower left toward upper right.",
+        "The overpass runs from upper left toward lower right."
+      ],
+      "cohort": "v148",
+      "feedback": "overpass (0.32), freeway (0.25), intersection (0.06)",
+      "rng_a": 112179000,
+      "rng_b": 122179000,
+      "native_ids": [
+        858,
+        859,
+        860,
+        881,
+        928
+      ],
+      "alt_ids": [
+        859,
+        860,
+        881,
+        928
+      ],
+      "F": [
+        "The right-hand portion of the upper road appears higher in the frame than the left-hand portion.",
+        "The right-hand portion of the upper road appears lower in the frame than the left-hand portion."
+      ],
+      "G": [
+        "Viewed from the left edge toward the right, the top roadway rises across the photograph.",
+        "Viewed from the left edge toward the right, the top roadway descends across the photograph."
+      ]
+    },
+    {
+      "image": "1430.tif",
+      "row": 1149,
+      "rgb_sha256": "29424e1f914a7a1f98ea8afcc0716b133ddd884d1cf613dfca680c1fcbfd152a",
+      "split": "train",
+      "pair": "1460-1430",
+      "side": 1,
+      "scene_id": 14,
+      "scene": "overpass",
+      "attribute": "bridge_slope",
+      "scene_query": "Scene: an overpass.",
+      "orig_query": "An overpass with a road go across another two roads diagonally .",
+      "captions": [
+        "An overpass with a road go across another two roads diagonally .",
+        "An overpass with a road go across another two roads diagonally with some cars on the roads .",
+        "An overpass with a road go across another two roads diagonally with some plants surounded the roads .",
+        "A road go across another two diagonally with some cars on the roads .",
+        "A road go across another two with some cars on the roads ."
+      ],
+      "C": [
+        "The elevated road descends toward the right edge of the picture.",
+        "The elevated road rises toward the right edge of the picture."
+      ],
+      "D": [
+        "The left end of the upper road is higher in the frame than its right end.",
+        "The left end of the upper road is lower in the frame than its right end."
+      ],
+      "E": [
+        "The overpass points from top left to bottom right.",
+        "The overpass points from bottom left to top right."
+      ],
+      "A": [
+        "From left to right the upper roadway slopes downward.",
+        "From left to right the upper roadway slopes upward."
+      ],
+      "B": [
+        "The overpass runs from upper left toward lower right.",
+        "The overpass runs from lower left toward upper right."
+      ],
+      "cohort": "v148",
+      "feedback": "freeway (0.26), overpass (0.23), intersection (0.12)",
+      "rng_a": 112149000,
+      "rng_b": 122149000,
+      "native_ids": [
+        883,
+        884,
+        885,
+        897,
+        895
+      ],
+      "alt_ids": [
+        884,
+        885,
+        895,
+        897
+      ],
+      "F": [
+        "The right-hand portion of the upper road appears lower in the frame than the left-hand portion.",
+        "The right-hand portion of the upper road appears higher in the frame than the left-hand portion."
+      ],
+      "G": [
+        "Viewed from the left edge toward the right, the top roadway descends across the photograph.",
+        "Viewed from the left edge toward the right, the top roadway rises across the photograph."
+      ]
+    },
+    {
+      "image": "1820.tif",
+      "row": 1459,
+      "rgb_sha256": "9c9a18bb2e89708aa1a5b5deb396dcabb1d917895ea8a0452e812121157b6835",
+      "split": "train",
+      "pair": "1820-1846",
+      "side": 0,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A villa with grey roofs is surrounded by lawn in the sparse residential area .",
+      "captions": [
+        "A villa with grey roofs is surrounded by lawn in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by lawn .",
+        "A villa with grey roofs is in the sparse residential area .",
+        "A villa with lawn surrounded is in the sparse residential area .",
+        "A villa with lawn surrounded and some cars parked beside ."
+      ],
+      "C": [
+        "A pool is visible in the grounds of the house.",
+        "The grounds of the house show no pool."
+      ],
+      "D": [
+        "A swimming pool is visible on the residential property.",
+        "No swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "There is a swimming pool on the grounds around this home.",
+        "The grounds around this home have no visible swimming pool."
+      ],
+      "A": [
+        "The house has a visible swimming pool beside it.",
+        "The house has no visible swimming pool beside it."
+      ],
+      "B": [
+        "A swimming pool can be seen next to the house.",
+        "No swimming pool can be seen next to the house."
+      ],
+      "cohort": "v148",
+      "feedback": "sparse residential (0.64), medium residential (0.04), golf course (0.03)",
+      "rng_a": 112459000,
+      "rng_b": 122459000,
+      "native_ids": [
+        1114,
+        1115,
+        1095,
+        1124,
+        1125
+      ],
+      "alt_ids": [
+        1095,
+        1115,
+        1124,
+        1125
+      ],
+      "F": [
+        "A swimming pool can be seen next to the house in this photograph.",
+        "No swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house includes a visible swimming pool.",
+        "The ground beside the house shows no visible swimming pool."
+      ]
+    },
+    {
+      "image": "1846.tif",
+      "row": 1485,
+      "rgb_sha256": "3b241b20c00f8c5b62f75b74955d4e092b1627b2c017c1f302070db5c0dc10d0",
+      "split": "train",
+      "pair": "1820-1846",
+      "side": 1,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "Two houses are surrounded by verdant lawn in the sparse residential area .",
+      "captions": [
+        "Two houses are surrounded by verdant lawn in the sparse residential area .",
+        "This is a sparse residential area with two houses surrounded by verdant lawn .",
+        "Two houses are surrounded by verdant lawn in the sparse residential area .",
+        "Two houses with verdant lawn surrounded in the sparse residential area .",
+        "Two houses with verdant lawn surrounded ."
+      ],
+      "C": [
+        "The grounds of the house show no pool.",
+        "A pool is visible in the grounds of the house."
+      ],
+      "D": [
+        "No swimming pool is visible on the residential property.",
+        "A swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "The grounds around this home have no visible swimming pool.",
+        "There is a swimming pool on the grounds around this home."
+      ],
+      "A": [
+        "The house has no visible swimming pool beside it.",
+        "The house has a visible swimming pool beside it."
+      ],
+      "B": [
+        "No swimming pool can be seen next to the house.",
+        "A swimming pool can be seen next to the house."
+      ],
+      "cohort": "v148",
+      "feedback": "sparse residential (0.38), medium residential (0.11), dense residential (0.06)",
+      "rng_a": 112485000,
+      "rng_b": 122485000,
+      "native_ids": [
+        1158,
+        1159,
+        1158,
+        1160,
+        1161
+      ],
+      "alt_ids": [
+        1159,
+        1160,
+        1161
+      ],
+      "F": [
+        "No swimming pool can be seen next to the house in this photograph.",
+        "A swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house shows no visible swimming pool.",
+        "The ground beside the house includes a visible swimming pool."
+      ]
+    },
+    {
+      "image": "1824.tif",
+      "row": 1463,
+      "rgb_sha256": "3e1f81ac25cae0cc414ed0bc5d7dc7febb835fc07734a64140d23446b59b4319",
+      "split": "train",
+      "pair": "1824-1859",
+      "side": 0,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A villa with grey roofs is surrounded by trees and lawn in the sparse residential area .",
+      "captions": [
+        "A villa with grey roofs is surrounded by trees and lawn in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by trees and lawn .",
+        "A villa with grey roofs has a swimming pool beside is in the sparse residential area .",
+        "A villa with plants surrounded is in the sparse residential area .",
+        "A villa with plants surrounded has a swimming pool beside ."
+      ],
+      "C": [
+        "A pool is visible in the grounds of the house.",
+        "The grounds of the house show no pool."
+      ],
+      "D": [
+        "A swimming pool is visible on the residential property.",
+        "No swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "There is a swimming pool on the grounds around this home.",
+        "The grounds around this home have no visible swimming pool."
+      ],
+      "A": [
+        "The house has a visible swimming pool beside it.",
+        "The house has no visible swimming pool beside it."
+      ],
+      "B": [
+        "A swimming pool can be seen next to the house.",
+        "No swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.57), medium residential (0.06), golf course (0.04)",
+      "rng_a": 112463000,
+      "rng_b": 122463000,
+      "native_ids": [
+        1091,
+        1087,
+        1116,
+        1089,
+        1126
+      ],
+      "alt_ids": [
+        1087,
+        1089,
+        1116,
+        1126
+      ],
+      "F": [
+        "A swimming pool can be seen next to the house in this photograph.",
+        "No swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house includes a visible swimming pool.",
+        "The ground beside the house shows no visible swimming pool."
+      ]
+    },
+    {
+      "image": "1859.tif",
+      "row": 1498,
+      "rgb_sha256": "f31868c81a4f1f616b0778ae9927883b112b9107e623b409c31edd2b39156403",
+      "split": "train",
+      "pair": "1824-1859",
+      "side": 1,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A house is surrounded by verdant lawn in the sparse residential area .",
+      "captions": [
+        "A house is surrounded by verdant lawn in the sparse residential area .",
+        "This is a sparse residential area with a house surrounded by verdant lawn .",
+        "A house with verdant lawn surrounded is in the sparse residential area .",
+        "A house with verdant plants surrounded and a road beside in the sparse residential area .",
+        "A house with verdant lawn surrounded and a road beside ."
+      ],
+      "C": [
+        "The grounds of the house show no pool.",
+        "A pool is visible in the grounds of the house."
+      ],
+      "D": [
+        "No swimming pool is visible on the residential property.",
+        "A swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "The grounds around this home have no visible swimming pool.",
+        "There is a swimming pool on the grounds around this home."
+      ],
+      "A": [
+        "The house has no visible swimming pool beside it.",
+        "The house has a visible swimming pool beside it."
+      ],
+      "B": [
+        "No swimming pool can be seen next to the house.",
+        "A swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.37), medium residential (0.07), buildings (0.05)",
+      "rng_a": 112498000,
+      "rng_b": 122498000,
+      "native_ids": [
+        1171,
+        1172,
+        1180,
+        1181,
+        1182
+      ],
+      "alt_ids": [
+        1172,
+        1180,
+        1181,
+        1182
+      ],
+      "F": [
+        "No swimming pool can be seen next to the house in this photograph.",
+        "A swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house shows no visible swimming pool.",
+        "The ground beside the house includes a visible swimming pool."
+      ]
+    },
+    {
+      "image": "638.tif",
+      "row": 515,
+      "rgb_sha256": "57719df9e3d4f9a280a9c3d16adec2a649a3ef88180efda95721f46475c0ae49",
+      "split": "train",
+      "pair": "638-665",
+      "side": 0,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "roof_hue",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "This is a dense residential area .",
+      "captions": [
+        "This is a dense residential area .",
+        "It is a dense residential area with lots of houses pressed together .",
+        "There are lots of houses with orange and white roofs pressed together .",
+        "Lots of houses with orange and white roofs pressed together .",
+        "This is a dense residential area with many houses ."
+      ],
+      "C": [
+        "The residential rooftops look red.",
+        "The residential rooftops look gray."
+      ],
+      "D": [
+        "The homes have red-toned roofing.",
+        "The homes have gray-toned roofing."
+      ],
+      "E": [
+        "A reddish color characterizes the residential roofs.",
+        "A gray color characterizes the residential roofs."
+      ],
+      "A": [
+        "The houses have reddish roofs.",
+        "The houses have gray roofs."
+      ],
+      "B": [
+        "Red tones predominate on the roofs of the houses.",
+        "Gray tones predominate on the roofs of the houses."
+      ],
+      "cohort": "v122",
+      "feedback": "dense residential (0.27), medium residential (0.13), mobile home park (0.12)",
+      "rng_a": 111515000,
+      "rng_b": 121515000,
+      "native_ids": [
+        421,
+        428,
+        465,
+        466,
+        467
+      ],
+      "alt_ids": [
+        428,
+        465,
+        466,
+        467
+      ],
+      "F": [
+        "The roofs on the houses have a red tint.",
+        "The roofs on the houses appear gray in this view."
+      ],
+      "G": [
+        "The houses are roofed in a reddish color.",
+        "The houses are roofed in a gray color."
+      ]
+    },
+    {
+      "image": "665.tif",
+      "row": 542,
+      "rgb_sha256": "f3bc0862e855fa49568bf92b5774d287110fe2752c62f5c8a2ddc19c5efd63ae",
+      "split": "train",
+      "pair": "638-665",
+      "side": 1,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "roof_hue",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "This is a dense residential area with many houses .",
+      "captions": [
+        "This is a dense residential area with many houses .",
+        "Many houses arranged in lines in the dense residential area .",
+        "Many houses with grey and black roofs arranged in lines in the dense residential area .",
+        "Many houses arranged in lines with some plants arround them in the dense residential area .",
+        "There are many houses and plants in the residential area ."
+      ],
+      "C": [
+        "The residential rooftops look gray.",
+        "The residential rooftops look red."
+      ],
+      "D": [
+        "The homes have gray-toned roofing.",
+        "The homes have red-toned roofing."
+      ],
+      "E": [
+        "A gray color characterizes the residential roofs.",
+        "A reddish color characterizes the residential roofs."
+      ],
+      "A": [
+        "The houses have gray roofs.",
+        "The houses have reddish roofs."
+      ],
+      "B": [
+        "Gray tones predominate on the roofs of the houses.",
+        "Red tones predominate on the roofs of the houses."
+      ],
+      "cohort": "v122",
+      "feedback": "dense residential (0.27), medium residential (0.12), mobile home park (0.08)",
+      "rng_a": 111542000,
+      "rng_b": 121542000,
+      "native_ids": [
+        467,
+        492,
+        493,
+        494,
+        495
+      ],
+      "alt_ids": [
+        492,
+        493,
+        494,
+        495
+      ],
+      "F": [
+        "The roofs on the houses appear gray in this view.",
+        "The roofs on the houses have a red tint."
+      ],
+      "G": [
+        "The houses are roofed in a gray color.",
+        "The houses are roofed in a reddish color."
+      ]
+    },
+    {
+      "image": "54.tif",
+      "row": 53,
+      "rgb_sha256": "5fc733691e52889d497e474903754262a07897675d2bed4be5f0abab02fc9b4c",
+      "split": "train",
+      "pair": "54-75",
+      "side": 0,
+      "scene_id": 0,
+      "scene": "agricultural field",
+      "attribute": "field_curve",
+      "scene_query": "Scene: an agricultural field.",
+      "orig_query": "There is a piece of farmland .",
+      "captions": [
+        "There is a piece of farmland .",
+        "There is a piece of cropland .",
+        "It is a piece of farmland .",
+        "It is a piece of cropland .",
+        "Here is a piece of farmland ."
+      ],
+      "C": [
+        "The lines in the cultivated plot follow an arc.",
+        "The lines in the cultivated plot have a linear layout."
+      ],
+      "D": [
+        "The furrows change direction as they cross the plot.",
+        "The furrows maintain a straight course across the plot."
+      ],
+      "E": [
+        "A bend is visible in the planted rows.",
+        "The planted rows form straight lines."
+      ],
+      "A": [
+        "The crop rows are curved.",
+        "The crop rows are straight."
+      ],
+      "B": [
+        "The planting lines bend across the field.",
+        "The planting lines follow a straight course."
+      ],
+      "cohort": "v122",
+      "feedback": "agricultural (0.37), forest (0.10), river (0.07)",
+      "rng_a": 111053000,
+      "rng_b": 121053000,
+      "native_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "alt_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "F": [
+        "The planting lines bend as they cross the field.",
+        "The planting lines hold a straight course through the field."
+      ],
+      "G": [
+        "The rows in this field follow curved paths.",
+        "The rows in this field follow straight paths."
+      ]
+    },
+    {
+      "image": "75.tif",
+      "row": 74,
+      "rgb_sha256": "8cfaa74f96c6e407436a364bf0e5aaeb6e8de9d81ee5c0c9dd8d3b3ee42997a4",
+      "split": "train",
+      "pair": "54-75",
+      "side": 1,
+      "scene_id": 0,
+      "scene": "agricultural field",
+      "attribute": "field_curve",
+      "scene_query": "Scene: an agricultural field.",
+      "orig_query": "There is a piece of farmland .",
+      "captions": [
+        "There is a piece of farmland .",
+        "There is a piece of cropland .",
+        "It is a piece of farmland .",
+        "It is a piece of cropland .",
+        "Here is a piece of farmland ."
+      ],
+      "C": [
+        "The lines in the cultivated plot have a linear layout.",
+        "The lines in the cultivated plot follow an arc."
+      ],
+      "D": [
+        "The furrows maintain a straight course across the plot.",
+        "The furrows change direction as they cross the plot."
+      ],
+      "E": [
+        "The planted rows form straight lines.",
+        "A bend is visible in the planted rows."
+      ],
+      "A": [
+        "The crop rows are straight.",
+        "The crop rows are curved."
+      ],
+      "B": [
+        "The planting lines follow a straight course.",
+        "The planting lines bend across the field."
+      ],
+      "cohort": "v122",
+      "feedback": "agricultural (0.27), runway (0.10), beach (0.09)",
+      "rng_a": 111074000,
+      "rng_b": 121074000,
+      "native_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "alt_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "F": [
+        "The planting lines hold a straight course through the field.",
+        "The planting lines bend as they cross the field."
+      ],
+      "G": [
+        "The rows in this field follow straight paths.",
+        "The rows in this field follow curved paths."
+      ]
+    },
+    {
+      "image": "1563.tif",
+      "row": 1262,
+      "rgb_sha256": "70e823e4275a03eb79c5a8c5252dbb4c355c007805e6b1f83c05106493547af6",
+      "split": "train",
+      "pair": "1563-1575",
+      "side": 0,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars parked in lines in the parking lot .",
+      "captions": [
+        "Lots of cars parked in lines in the parking lot .",
+        "Lots of cars closed to each other in the parking lot .",
+        "Many cars closed to each other in the parking lot .",
+        "It is a parking lot with many cars densely arranged .",
+        "Many cars densely arranged in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the width of the view.",
+        "Cars are lined up in rows spanning the height of the view."
+      ],
+      "D": [
+        "The parking rows follow a left-right alignment.",
+        "The parking rows follow a top-bottom alignment."
+      ],
+      "E": [
+        "The lines of cars extend sideways across the lot.",
+        "The lines of cars extend vertically across the lot."
+      ],
+      "A": [
+        "The long parking rows run horizontally.",
+        "The long parking rows run vertically."
+      ],
+      "B": [
+        "The rows of parked cars extend left to right.",
+        "The rows of parked cars extend top to bottom."
+      ],
+      "cohort": "v122",
+      "feedback": "parking lot (0.55), buildings (0.04), harbor (0.03)",
+      "rng_a": 112262000,
+      "rng_b": 122262000,
+      "native_ids": [
+        965,
+        996,
+        997,
+        980,
+        981
+      ],
+      "alt_ids": [
+        980,
+        981,
+        996,
+        997
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the left-to-right direction.",
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the width of the photograph.",
+        "The direction of the long rows of parking spaces follows the height of the photograph."
+      ]
+    },
+    {
+      "image": "1575.tif",
+      "row": 1274,
+      "rgb_sha256": "ac1582485cbdcb4ad17044136227af22cb64789e24cc790c19afe5e80aef497c",
+      "split": "train",
+      "pair": "1563-1575",
+      "side": 1,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars are very closed to each other in the parking lot .",
+      "captions": [
+        "Lots of cars are very closed to each other in the parking lot .",
+        "Lots of cars parked neatly in the parking lot .",
+        "Many cars are very closed to each other in the parking lot .",
+        "It is a parking lot with many cars densely arranged .",
+        "Many cars densely arranged in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the height of the view.",
+        "Cars are lined up in rows spanning the width of the view."
+      ],
+      "D": [
+        "The parking rows follow a top-bottom alignment.",
+        "The parking rows follow a left-right alignment."
+      ],
+      "E": [
+        "The lines of cars extend vertically across the lot.",
+        "The lines of cars extend sideways across the lot."
+      ],
+      "A": [
+        "The long parking rows run vertically.",
+        "The long parking rows run horizontally."
+      ],
+      "B": [
+        "The rows of parked cars extend top to bottom.",
+        "The rows of parked cars extend left to right."
+      ],
+      "cohort": "v122",
+      "feedback": "parking lot (0.26), harbor (0.06), runway (0.06)",
+      "rng_a": 112274000,
+      "rng_b": 122274000,
+      "native_ids": [
+        1003,
+        964,
+        1004,
+        980,
+        981
+      ],
+      "alt_ids": [
+        964,
+        980,
+        981,
+        1004
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction.",
+        "In this view, the long rows of parking spaces extend in the left-to-right direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the height of the photograph.",
+        "The direction of the long rows of parking spaces follows the width of the photograph."
+      ]
+    },
+    {
+      "image": "1866.tif",
+      "row": 1505,
+      "rgb_sha256": "9f7523feb379b8f3ac28f4dab68c48df5f78c73aed8e39bb68edb7b35c234894",
+      "split": "train",
+      "pair": "1866-1849",
+      "side": 0,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A villa with grey roofs is surrounded by lush plants in the sparse residential area .",
+      "captions": [
+        "A villa with grey roofs is surrounded by lush plants in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by lush plants .",
+        "A villa with grey roofs has a swimming pool in the middle is in the sparse residential area .",
+        "A villa with plants surrounded is in the sparse residential area .",
+        "A villa with lush plants surrounded has a swimming pool in the middle ."
+      ],
+      "C": [
+        "A pool is visible in the grounds of the house.",
+        "The grounds of the house show no pool."
+      ],
+      "D": [
+        "A swimming pool is visible on the residential property.",
+        "No swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "There is a swimming pool on the grounds around this home.",
+        "The grounds around this home have no visible swimming pool."
+      ],
+      "A": [
+        "The house has a visible swimming pool beside it.",
+        "The house has no visible swimming pool beside it."
+      ],
+      "B": [
+        "A swimming pool can be seen next to the house.",
+        "No swimming pool can be seen next to the house."
+      ],
+      "cohort": "v148",
+      "feedback": "sparse residential (0.35), tennis court (0.08), dense residential (0.08)",
+      "rng_a": 112505000,
+      "rng_b": 122505000,
+      "native_ids": [
+        1188,
+        1184,
+        1092,
+        1089,
+        1189
+      ],
+      "alt_ids": [
+        1089,
+        1092,
+        1184,
+        1189
+      ],
+      "F": [
+        "A swimming pool can be seen next to the house in this photograph.",
+        "No swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house includes a visible swimming pool.",
+        "The ground beside the house shows no visible swimming pool."
+      ]
+    },
+    {
+      "image": "1849.tif",
+      "row": 1488,
+      "rgb_sha256": "f0707671edc6269612a57d0bd65cb81ff384827023e6fcb4f5fedb24516492d9",
+      "split": "train",
+      "pair": "1866-1849",
+      "side": 1,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A house is surrounded by trees and lawn in the sparse residential area .",
+      "captions": [
+        "A house is surrounded by trees and lawn in the sparse residential area .",
+        "This is a sparse residential area with a house surrounded by trees and lawn .",
+        "A house surrounded by trees and lawn in the sparse residential area .",
+        "A house with plants surrounded is in the sparse residential area .",
+        "A house with trees and lawn surrounded in the sparse residential area ."
+      ],
+      "C": [
+        "The grounds of the house show no pool.",
+        "A pool is visible in the grounds of the house."
+      ],
+      "D": [
+        "No swimming pool is visible on the residential property.",
+        "A swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "The grounds around this home have no visible swimming pool.",
+        "There is a swimming pool on the grounds around this home."
+      ],
+      "A": [
+        "The house has no visible swimming pool beside it.",
+        "The house has a visible swimming pool beside it."
+      ],
+      "B": [
+        "No swimming pool can be seen next to the house.",
+        "A swimming pool can be seen next to the house."
+      ],
+      "cohort": "v148",
+      "feedback": "sparse residential (0.56), medium residential (0.07), baseball diamond (0.03)",
+      "rng_a": 112488000,
+      "rng_b": 122488000,
+      "native_ids": [
+        1166,
+        1167,
+        1168,
+        1169,
+        1170
+      ],
+      "alt_ids": [
+        1167,
+        1168,
+        1169,
+        1170
+      ],
+      "F": [
+        "No swimming pool can be seen next to the house in this photograph.",
+        "A swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house shows no visible swimming pool.",
+        "The ground beside the house includes a visible swimming pool."
+      ]
+    },
+    {
+      "image": "1512.tif",
+      "row": 1211,
+      "rgb_sha256": "b8b6e2a51c84aebf45252ad1c53c35964c7d261f87f8de5530ced52aa5c9fed9",
+      "split": "train",
+      "pair": "1512-1524",
+      "side": 0,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars parked neatly in the parking lot .",
+      "captions": [
+        "Lots of cars parked neatly in the parking lot .",
+        "Lots of cars parked in lines in the parking lot .",
+        "Many cars parked neatly with many empty parking spaces in the parking lot .",
+        "It is a parking lot with many cars parked neatly and many parking spots are free .",
+        "Many cars parked in lines with many free parking spots in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the width of the view.",
+        "Cars are lined up in rows spanning the height of the view."
+      ],
+      "D": [
+        "The parking rows follow a left-right alignment.",
+        "The parking rows follow a top-bottom alignment."
+      ],
+      "E": [
+        "The lines of cars extend sideways across the lot.",
+        "The lines of cars extend vertically across the lot."
+      ],
+      "A": [
+        "The long parking rows run horizontally.",
+        "The long parking rows run vertically."
+      ],
+      "B": [
+        "The rows of parked cars extend left to right.",
+        "The rows of parked cars extend top to bottom."
+      ],
+      "cohort": "v148",
+      "feedback": "parking lot (0.43), buildings (0.06), airplane (0.04)",
+      "rng_a": 112211000,
+      "rng_b": 122211000,
+      "native_ids": [
+        964,
+        965,
+        969,
+        970,
+        971
+      ],
+      "alt_ids": [
+        965,
+        969,
+        970,
+        971
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the left-to-right direction.",
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the width of the photograph.",
+        "The direction of the long rows of parking spaces follows the height of the photograph."
+      ]
+    },
+    {
+      "image": "1524.tif",
+      "row": 1223,
+      "rgb_sha256": "c92f0b8a693b8358ff1f8835177ae00885eb108546e5357ea808fc0ac649073d",
+      "split": "train",
+      "pair": "1512-1524",
+      "side": 1,
+      "scene_id": 15,
+      "scene": "parking lot",
+      "attribute": "parking_axis",
+      "scene_query": "Scene: a parking lot.",
+      "orig_query": "Lots of cars parked neatly in the parking lot .",
+      "captions": [
+        "Lots of cars parked neatly in the parking lot .",
+        "Lots of cars parked in lines in the parking lot .",
+        "Many cars parked neatly with a few empty parking spaces in the parking lot .",
+        "It is a parking lot with many cars parked neatly and only a few parking spots are free .",
+        "Many cars parked in lines with a few free parking spots in the parking lot ."
+      ],
+      "C": [
+        "Cars are lined up in rows spanning the height of the view.",
+        "Cars are lined up in rows spanning the width of the view."
+      ],
+      "D": [
+        "The parking rows follow a top-bottom alignment.",
+        "The parking rows follow a left-right alignment."
+      ],
+      "E": [
+        "The lines of cars extend vertically across the lot.",
+        "The lines of cars extend sideways across the lot."
+      ],
+      "A": [
+        "The long parking rows run vertically.",
+        "The long parking rows run horizontally."
+      ],
+      "B": [
+        "The rows of parked cars extend top to bottom.",
+        "The rows of parked cars extend left to right."
+      ],
+      "cohort": "v148",
+      "feedback": "parking lot (0.55), airplane (0.04), buildings (0.04)",
+      "rng_a": 112223000,
+      "rng_b": 122223000,
+      "native_ids": [
+        964,
+        965,
+        966,
+        967,
+        968
+      ],
+      "alt_ids": [
+        965,
+        966,
+        967,
+        968
+      ],
+      "F": [
+        "In this view, the long rows of parking spaces extend in the top-to-bottom direction.",
+        "In this view, the long rows of parking spaces extend in the left-to-right direction."
+      ],
+      "G": [
+        "The direction of the long rows of parking spaces follows the height of the photograph.",
+        "The direction of the long rows of parking spaces follows the width of the photograph."
+      ]
+    },
+    {
+      "image": "1817.tif",
+      "row": 1456,
+      "rgb_sha256": "de22705b3d1948d17ba566a107860e663f4bc616f8776116d2088e0986b3a725",
+      "split": "train",
+      "pair": "1817-1848",
+      "side": 0,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "A villa with grey roofs is surrounded by lawn in the sparse residential area .",
+      "captions": [
+        "A villa with grey roofs is surrounded by lawn in the sparse residential area .",
+        "This is a sparse residential area with a villa surrounded by lawn .",
+        "A villa with grey roofs has a swimming pool beside is in the sparse residential area .",
+        "A villa with plants surrounded is in the sparse residential area .",
+        "A villa has a swimming pool with lawn surrounded ."
+      ],
+      "C": [
+        "A pool is visible in the grounds of the house.",
+        "The grounds of the house show no pool."
+      ],
+      "D": [
+        "A swimming pool is visible on the residential property.",
+        "No swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "There is a swimming pool on the grounds around this home.",
+        "The grounds around this home have no visible swimming pool."
+      ],
+      "A": [
+        "The house has a visible swimming pool beside it.",
+        "The house has no visible swimming pool beside it."
+      ],
+      "B": [
+        "A swimming pool can be seen next to the house.",
+        "No swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.49), medium residential (0.07), baseball diamond (0.05)",
+      "rng_a": 112456000,
+      "rng_b": 122456000,
+      "native_ids": [
+        1114,
+        1115,
+        1116,
+        1089,
+        1117
+      ],
+      "alt_ids": [
+        1089,
+        1115,
+        1116,
+        1117
+      ],
+      "F": [
+        "A swimming pool can be seen next to the house in this photograph.",
+        "No swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house includes a visible swimming pool.",
+        "The ground beside the house shows no visible swimming pool."
+      ]
+    },
+    {
+      "image": "1848.tif",
+      "row": 1487,
+      "rgb_sha256": "bb1ac3f60d8ade4d311e496ac3adc74544cf1ec7636a6456a00ec1cfe2c1b5a5",
+      "split": "train",
+      "pair": "1817-1848",
+      "side": 1,
+      "scene_id": 18,
+      "scene": "residential area",
+      "attribute": "house_pool",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "Three houses are surrounded by verdant lawn in the sparse residential area .",
+      "captions": [
+        "Three houses are surrounded by verdant lawn in the sparse residential area .",
+        "This is a sparse residential area with three houses surrounded by verdant lawn .",
+        "Three houses are surrounded by verdant lawn in the sparse residential area .",
+        "Three houses with verdant lawn surrounded the sparse residential area .",
+        "Three houses with verdant lawn surrounded and some cars parked beside ."
+      ],
+      "C": [
+        "The grounds of the house show no pool.",
+        "A pool is visible in the grounds of the house."
+      ],
+      "D": [
+        "No swimming pool is visible on the residential property.",
+        "A swimming pool is visible on the residential property."
+      ],
+      "E": [
+        "The grounds around this home have no visible swimming pool.",
+        "There is a swimming pool on the grounds around this home."
+      ],
+      "A": [
+        "The house has no visible swimming pool beside it.",
+        "The house has a visible swimming pool beside it."
+      ],
+      "B": [
+        "No swimming pool can be seen next to the house.",
+        "A swimming pool can be seen next to the house."
+      ],
+      "cohort": "v122",
+      "feedback": "sparse residential (0.39), medium residential (0.09), mobile home park (0.06)",
+      "rng_a": 112487000,
+      "rng_b": 122487000,
+      "native_ids": [
+        1162,
+        1163,
+        1162,
+        1164,
+        1165
+      ],
+      "alt_ids": [
+        1163,
+        1164,
+        1165
+      ],
+      "F": [
+        "No swimming pool can be seen next to the house in this photograph.",
+        "A swimming pool can be seen next to the house in this photograph."
+      ],
+      "G": [
+        "The ground beside the house shows no visible swimming pool.",
+        "The ground beside the house includes a visible swimming pool."
+      ]
+    },
+    {
+      "image": "639.tif",
+      "row": 516,
+      "rgb_sha256": "c5e8d0645903728fa0e40bcb6b889d9986eecb50873eddbb9d6424485526b210",
+      "split": "train",
+      "pair": "639-678",
+      "side": 0,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "roof_hue",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "This is a dense residential area with houses and a swimming pool with a swimming pool in the middle of them .",
+      "captions": [
+        "This is a dense residential area with houses and a swimming pool with a swimming pool in the middle of them .",
+        "It is a dense residential area with lots of houses pressed together .",
+        "There are lots of houses with orange and white roofs pressed together .",
+        "Lots of houses pressed together with a swimming pool in the middle of them .",
+        "This is a dense residential with a swimming pool in the middle of them ."
+      ],
+      "C": [
+        "The residential rooftops look red.",
+        "The residential rooftops look gray."
+      ],
+      "D": [
+        "The homes have red-toned roofing.",
+        "The homes have gray-toned roofing."
+      ],
+      "E": [
+        "A reddish color characterizes the residential roofs.",
+        "A gray color characterizes the residential roofs."
+      ],
+      "A": [
+        "The houses have reddish roofs.",
+        "The houses have gray roofs."
+      ],
+      "B": [
+        "Red tones predominate on the roofs of the houses.",
+        "Gray tones predominate on the roofs of the houses."
+      ],
+      "cohort": "v122",
+      "feedback": "dense residential (0.29), medium residential (0.11), mobile home park (0.10)",
+      "rng_a": 111516000,
+      "rng_b": 121516000,
+      "native_ids": [
+        468,
+        428,
+        465,
+        469,
+        470
+      ],
+      "alt_ids": [
+        428,
+        465,
+        469,
+        470
+      ],
+      "F": [
+        "The roofs on the houses have a red tint.",
+        "The roofs on the houses appear gray in this view."
+      ],
+      "G": [
+        "The houses are roofed in a reddish color.",
+        "The houses are roofed in a gray color."
+      ]
+    },
+    {
+      "image": "678.tif",
+      "row": 555,
+      "rgb_sha256": "d0d902d9407e038038f68b5fddcac54c5b68a91727addab911a63edf5b290d34",
+      "split": "train",
+      "pair": "639-678",
+      "side": 1,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "roof_hue",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "This is a dense residential area .",
+      "captions": [
+        "This is a dense residential area .",
+        "It is a dense residential area with many houses arranged in lines .",
+        "There are lots of houses arranged in lines .",
+        "Lots of houses arranged in lines with some roads fo through them .",
+        "There are some houses arranged in lines in the dense residential area ."
+      ],
+      "C": [
+        "The residential rooftops look gray.",
+        "The residential rooftops look red."
+      ],
+      "D": [
+        "The homes have gray-toned roofing.",
+        "The homes have red-toned roofing."
+      ],
+      "E": [
+        "A gray color characterizes the residential roofs.",
+        "A reddish color characterizes the residential roofs."
+      ],
+      "A": [
+        "The houses have gray roofs.",
+        "The houses have reddish roofs."
+      ],
+      "B": [
+        "Gray tones predominate on the roofs of the houses.",
+        "Red tones predominate on the roofs of the houses."
+      ],
+      "cohort": "v122",
+      "feedback": "dense residential (0.28), medium residential (0.11), mobile home park (0.08)",
+      "rng_a": 111555000,
+      "rng_b": 121555000,
+      "native_ids": [
+        421,
+        503,
+        504,
+        505,
+        506
+      ],
+      "alt_ids": [
+        503,
+        504,
+        505,
+        506
+      ],
+      "F": [
+        "The roofs on the houses appear gray in this view.",
+        "The roofs on the houses have a red tint."
+      ],
+      "G": [
+        "The houses are roofed in a gray color.",
+        "The houses are roofed in a reddish color."
+      ]
+    }
+  ]
+}

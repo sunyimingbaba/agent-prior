@@ -1,0 +1,109 @@
+{
+  "old24": {
+    "strict": {
+      "detail_train_groups": [
+        {
+          "step": 11,
+          "image": "1734.tif",
+          "r2_correct": 0,
+          "strict_correct": 2
+        }
+      ],
+      "non_tied_extra_ranking_groups": [],
+      "nonzero_updates": 22
+    },
+    "new": {
+      "detail_train_groups": [],
+      "non_tied_extra_ranking_groups": [
+        {
+          "step": 5,
+          "image": "324.tif",
+          "visible_mR_gain": 0.0012820512820512775
+        },
+        {
+          "step": 14,
+          "image": "345.tif",
+          "visible_mR_gain": 0.0021842355175688555
+        },
+        {
+          "step": 21,
+          "image": "868.tif",
+          "visible_mR_gain": 0.0007716049382716639
+        }
+      ],
+      "nonzero_updates": 22
+    }
+  },
+  "balanced24": {
+    "strict": {
+      "detail_train_groups": [
+        {
+          "step": 4,
+          "image": "1501.tif",
+          "r2_correct": 1,
+          "strict_correct": 2
+        },
+        {
+          "step": 10,
+          "image": "1745.tif",
+          "r2_correct": 0,
+          "strict_correct": 1
+        },
+        {
+          "step": 15,
+          "image": "1069.tif",
+          "r2_correct": 1,
+          "strict_correct": 2
+        },
+        {
+          "step": 16,
+          "image": "45.tif",
+          "r2_correct": 0,
+          "strict_correct": 2
+        }
+      ],
+      "non_tied_extra_ranking_groups": [],
+      "nonzero_updates": 22
+    },
+    "new": {
+      "detail_train_groups": [
+        {
+          "step": 4,
+          "image": "1501.tif",
+          "r2_correct": 1,
+          "strict_correct": 2
+        },
+        {
+          "step": 15,
+          "image": "1069.tif",
+          "r2_correct": 1,
+          "strict_correct": 2
+        },
+        {
+          "step": 16,
+          "image": "45.tif",
+          "r2_correct": 0,
+          "strict_correct": 2
+        }
+      ],
+      "non_tied_extra_ranking_groups": [
+        {
+          "step": 1,
+          "image": "324.tif",
+          "visible_mR_gain": 0.0012820512820512775
+        },
+        {
+          "step": 9,
+          "image": "332.tif",
+          "visible_mR_gain": 0.0011514719848052524
+        },
+        {
+          "step": 13,
+          "image": "345.tif",
+          "visible_mR_gain": 0.0021842355175689665
+        }
+      ],
+      "nonzero_updates": 22
+    }
+  }
+}
