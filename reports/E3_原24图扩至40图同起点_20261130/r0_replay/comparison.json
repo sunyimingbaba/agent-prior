@@ -1,0 +1,1487 @@
+{
+  "counts": {
+    "frozen": {
+      "original": {
+        "images": 24,
+        "strict_extra_correct_groups": 1,
+        "eligible_nontied_joint": 8
+      },
+      "added": {
+        "images": 16,
+        "strict_extra_correct_groups": 9,
+        "eligible_nontied_joint": 0
+      },
+      "all": {
+        "images": 40,
+        "strict_extra_correct_groups": 10,
+        "eligible_nontied_joint": 8
+      }
+    },
+    "fixed_strict_gallery": {
+      "original": {
+        "images": 24,
+        "strict_extra_correct_groups": 0,
+        "eligible_nontied_joint": 3
+      },
+      "added": {
+        "images": 16,
+        "strict_extra_correct_groups": 7,
+        "eligible_nontied_joint": 2
+      },
+      "all": {
+        "images": 40,
+        "strict_extra_correct_groups": 7,
+        "eligible_nontied_joint": 5
+      }
+    },
+    "fixed_joint_gallery": {
+      "original": {
+        "images": 24,
+        "strict_extra_correct_groups": 0,
+        "eligible_nontied_joint": 3
+      },
+      "added": {
+        "images": 16,
+        "strict_extra_correct_groups": 7,
+        "eligible_nontied_joint": 2
+      },
+      "all": {
+        "images": 40,
+        "strict_extra_correct_groups": 7,
+        "eligible_nontied_joint": 5
+      }
+    },
+    "online_strict": {
+      "original": {
+        "images": 24,
+        "strict_extra_correct_groups": 0,
+        "eligible_nontied_joint": 4
+      },
+      "added": {
+        "images": 16,
+        "strict_extra_correct_groups": 0,
+        "eligible_nontied_joint": 1
+      },
+      "all": {
+        "images": 40,
+        "strict_extra_correct_groups": 0,
+        "eligible_nontied_joint": 5
+      }
+    },
+    "online_new": {
+      "original": {
+        "images": 24,
+        "strict_extra_correct_groups": 1,
+        "eligible_nontied_joint": 3
+      },
+      "added": {
+        "images": 16,
+        "strict_extra_correct_groups": 5,
+        "eligible_nontied_joint": 1
+      },
+      "all": {
+        "images": 40,
+        "strict_extra_correct_groups": 6,
+        "eligible_nontied_joint": 4
+      }
+    }
+  },
+  "compared_to_frozen": {
+    "frozen": {
+      "joint": {
+        "overlap": [
+          "1137.tif",
+          "301.tif",
+          "324.tif",
+          "345.tif",
+          "606.tif",
+          "814.tif",
+          "868.tif",
+          "874.tif"
+        ],
+        "new": [],
+        "lost": []
+      },
+      "detail": {
+        "overlap": [
+          "1038.tif",
+          "1054.tif",
+          "1069.tif",
+          "1424.tif",
+          "1501.tif",
+          "1602.tif",
+          "1604.tif",
+          "1719.tif",
+          "222.tif",
+          "45.tif"
+        ],
+        "new": [],
+        "lost": []
+      }
+    },
+    "fixed_strict_gallery": {
+      "joint": {
+        "overlap": [
+          "324.tif",
+          "345.tif",
+          "606.tif"
+        ],
+        "new": [
+          "1424.tif",
+          "1639.tif"
+        ],
+        "lost": [
+          "1137.tif",
+          "301.tif",
+          "814.tif",
+          "868.tif",
+          "874.tif"
+        ]
+      },
+      "detail": {
+        "overlap": [
+          "1054.tif",
+          "1069.tif",
+          "1501.tif",
+          "1602.tif",
+          "1604.tif",
+          "222.tif",
+          "45.tif"
+        ],
+        "new": [],
+        "lost": [
+          "1038.tif",
+          "1424.tif",
+          "1719.tif"
+        ]
+      }
+    },
+    "fixed_joint_gallery": {
+      "joint": {
+        "overlap": [
+          "324.tif",
+          "345.tif",
+          "606.tif"
+        ],
+        "new": [
+          "1424.tif",
+          "1639.tif"
+        ],
+        "lost": [
+          "1137.tif",
+          "301.tif",
+          "814.tif",
+          "868.tif",
+          "874.tif"
+        ]
+      },
+      "detail": {
+        "overlap": [
+          "1054.tif",
+          "1069.tif",
+          "1501.tif",
+          "1602.tif",
+          "1604.tif",
+          "222.tif",
+          "45.tif"
+        ],
+        "new": [],
+        "lost": [
+          "1038.tif",
+          "1424.tif",
+          "1719.tif"
+        ]
+      }
+    },
+    "online_strict": {
+      "joint": {
+        "overlap": [
+          "324.tif",
+          "345.tif",
+          "868.tif"
+        ],
+        "new": [
+          "1501.tif",
+          "805.tif"
+        ],
+        "lost": [
+          "1137.tif",
+          "301.tif",
+          "606.tif",
+          "814.tif",
+          "874.tif"
+        ]
+      },
+      "detail": {
+        "overlap": [],
+        "new": [],
+        "lost": [
+          "1038.tif",
+          "1054.tif",
+          "1069.tif",
+          "1424.tif",
+          "1501.tif",
+          "1602.tif",
+          "1604.tif",
+          "1719.tif",
+          "222.tif",
+          "45.tif"
+        ]
+      }
+    },
+    "online_new": {
+      "joint": {
+        "overlap": [
+          "324.tif",
+          "868.tif"
+        ],
+        "new": [
+          "1639.tif",
+          "833.tif"
+        ],
+        "lost": [
+          "1137.tif",
+          "301.tif",
+          "345.tif",
+          "606.tif",
+          "814.tif",
+          "874.tif"
+        ]
+      },
+      "detail": {
+        "overlap": [
+          "1054.tif",
+          "1069.tif",
+          "1501.tif",
+          "222.tif",
+          "45.tif"
+        ],
+        "new": [
+          "1734.tif"
+        ],
+        "lost": [
+          "1038.tif",
+          "1424.tif",
+          "1602.tif",
+          "1604.tif",
+          "1719.tif"
+        ]
+      }
+    }
+  },
+  "rows": {
+    "frozen": [
+      {
+        "image": "1733.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1767.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "863.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1239.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "324.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "234.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1054.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1501.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "654.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1137.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "18.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1670.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "878.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1424.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "332.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1262.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1473.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1734.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "874.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "310.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1012.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1604.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1602.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "345.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1146.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "851.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1069.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "45.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "606.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "833.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1639.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1532.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1719.tif",
+        "cohort": "original",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "301.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "868.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1038.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "321.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "805.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "814.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "222.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      }
+    ],
+    "fixed_strict_gallery": [
+      {
+        "image": "1733.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1767.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "863.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1239.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "324.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "234.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1054.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1501.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "654.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1137.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "18.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1670.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "878.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1424.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "332.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1262.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1473.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1734.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "874.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "310.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1012.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1604.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1602.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "345.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1146.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "851.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1069.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "45.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "606.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "833.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1639.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1532.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1719.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "301.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "868.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1038.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "321.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "805.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "814.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "222.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      }
+    ],
+    "fixed_joint_gallery": [
+      {
+        "image": "1733.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1767.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "863.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1239.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "324.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "234.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1054.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1501.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "654.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1137.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "18.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1670.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "878.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1424.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "332.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1262.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1473.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1734.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "874.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "310.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1012.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1604.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1602.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "345.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1146.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "851.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1069.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "45.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "606.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "833.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1639.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1532.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1719.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "301.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "868.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1038.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "321.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "805.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "814.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "222.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      }
+    ],
+    "online_strict": [
+      {
+        "image": "1733.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1767.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "863.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1239.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "324.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "234.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1054.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1501.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "654.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1137.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "18.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1670.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "878.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1424.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "332.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1262.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1473.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1734.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "874.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "310.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1012.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1604.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1602.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "345.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1146.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "851.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1069.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "45.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "606.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "833.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1639.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1532.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1719.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "301.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "868.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1038.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "321.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "805.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "814.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "222.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      }
+    ],
+    "online_new": [
+      {
+        "image": "1733.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1767.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "863.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1239.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "324.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "234.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1054.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "1501.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "654.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1137.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "18.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1670.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "878.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1424.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "332.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1262.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1473.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1734.tif",
+        "cohort": "original",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "874.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "310.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1012.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1604.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1602.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "345.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1146.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "851.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1069.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "45.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      },
+      {
+        "image": "606.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "833.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1639.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1532.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "1719.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "301.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "868.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": true
+      },
+      {
+        "image": "1038.tif",
+        "cohort": "added",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "321.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "805.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "814.tif",
+        "cohort": "original",
+        "detail": false,
+        "joint": false
+      },
+      {
+        "image": "222.tif",
+        "cohort": "added",
+        "detail": true,
+        "joint": false
+      }
+    ]
+  },
+  "reused_images": [
+    "1733.tif"
+  ]
+}

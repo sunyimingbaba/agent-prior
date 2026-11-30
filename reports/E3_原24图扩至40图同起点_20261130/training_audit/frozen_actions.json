@@ -1,0 +1,612 @@
+{
+  "detail_vs_R2": [
+    {
+      "image": "1054.tif",
+      "attribute": "harbor_rows",
+      "sha256": "217008da3c9a02a14d1122f66c7ff505b5d52f247ff20a645e704176c6e0fbf0",
+      "target_slot": 0,
+      "baseline_slot": 6,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 6,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "1501.tif",
+      "attribute": "parking_fill",
+      "sha256": "2a1fea62ffb86e42d6945940d840967a60fdb15052191f72312ab8e4a7e7a721",
+      "target_slot": 0,
+      "baseline_slot": 5,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 6,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "1424.tif",
+      "attribute": "bridge_axis",
+      "sha256": "2772580cd3c3ee3288a769031440881eee43dc1c71175a2e12bd25a3e9a667aa",
+      "target_slot": 0,
+      "baseline_slot": 4,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 4,
+      "copies_baseline": 2,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "1604.tif",
+      "attribute": "river_bank",
+      "sha256": "b4c138f1942376b6ecefd0e29af23dd0e7e5cc9179826a78b7179b9f4f0acb6c",
+      "target_slot": 6,
+      "baseline_slot": 4,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 46,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          "```xml\n<result>\nThere are trees covering most part of the image, roads with cars or vehicles, a structure which might be a house, a river flow running through the middle of the image.\n</result>\n```"
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 6,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      }
+    },
+    {
+      "image": "1602.tif",
+      "attribute": "river_axis",
+      "sha256": "f854509f94326490b7d4970b13ddc15972adaa88cb181f340367821e7d3523b5",
+      "target_slot": 4,
+      "baseline_slot": 1,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 2,
+        "tokens": 26,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion(\"query\", \"Please describe the features you see in this remote sensing image.\")"
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 7,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      }
+    },
+    {
+      "image": "1069.tif",
+      "attribute": "berths",
+      "sha256": "8968a85ba10e001bebaa64209c1d5ca96fb2fe59d3cceca6ac20b004acf26fd4",
+      "target_slot": 0,
+      "baseline_slot": 1,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 2,
+      "copies_baseline": 4,
+      "target": {
+        "rounds": 2,
+        "tokens": 6,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      }
+    },
+    {
+      "image": "45.tif",
+      "attribute": "field_color",
+      "sha256": "8bbd6a4b3276328e1d348d0bdd2a18d0d83ce680caa064f5c4302e7c3da49894",
+      "target_slot": 0,
+      "baseline_slot": 1,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 4,
+      "copies_baseline": 4,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 6,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      }
+    },
+    {
+      "image": "1719.tif",
+      "attribute": "runway_number",
+      "sha256": "ec05056f3bca548d592542b736db384428dd445f61727b72968dc079a50389dc",
+      "target_slot": 2,
+      "baseline_slot": 7,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 5,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          "\n.imgur"
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 42,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion\n<result>airport (0.41), highway (0.23), runway (0.19)</result>\n\n\n"
+        ]
+      }
+    },
+    {
+      "image": "1038.tif",
+      "attribute": "berths",
+      "sha256": "2cc3487df4067fab278f6f845f49fab03b277982a6c1fd59218b1561012a0b21",
+      "target_slot": 1,
+      "baseline_slot": 6,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 3,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "222.tif",
+      "attribute": "infield",
+      "sha256": "6ea87548273497cd42bdf0e39349584688d543e6c4fe66f31bf4d6d97a0aa3df",
+      "target_slot": 4,
+      "baseline_slot": 5,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 2,
+        "tokens": 7,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 39,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion\n<result>lighthouse (0.02), lighthouse (0.04), harbor (0.01)</result>"
+        ]
+      }
+    }
+  ],
+  "joint_vs_strict": [
+    {
+      "image": "324.tif",
+      "attribute": "water_side",
+      "sha256": "3141c3efdac326ac9e5833052dcf1c27cb4f7d8804ba765eeaffdf99d5f7d906",
+      "target_slot": 0,
+      "baseline_slot": 2,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 4,
+      "target": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      },
+      "baseline": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      }
+    },
+    {
+      "image": "1137.tif",
+      "attribute": "crosswalk",
+      "sha256": "b81feb18f95098d04b44afc8a10a0002d193cb8cd18df8bb12fd7082e65d654b",
+      "target_slot": 5,
+      "baseline_slot": 0,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 3,
+      "target": {
+        "rounds": 2,
+        "tokens": 69,
+        "last_tokens": [
+          151645,
+          315
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion\n<answer>The image shows an aerial view of an intersection, where multiple streets intersect. There are vehicles crossing or parked on the roads. The scene also displays some urban infrastructure, likely including traffic lights and poles. The presence of a few cars and potential intersections suggests the area may be part of"
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "874.tif",
+      "attribute": "freeway_axis",
+      "sha256": "18d9d6cf8cd06b7c8c2d190b4607993943b5d11b9f797779032024076a58bf91",
+      "target_slot": 7,
+      "baseline_slot": 4,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 2,
+        "tokens": 69,
+        "last_tokens": [
+          151645,
+          198
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "<tool_call>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 21,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "<tool_call>\n\n\n\n\n\n\n !***"
+        ]
+      }
+    },
+    {
+      "image": "345.tif",
+      "attribute": "surf",
+      "sha256": "14da093bceaa019431095436926d1a1f66d517f6546e2fe8617523fe8cfdb951",
+      "target_slot": 1,
+      "baseline_slot": 0,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 2,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 2,
+        "tokens": 6,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "606.tif",
+      "attribute": "street_axis",
+      "sha256": "d8ae689567211a63573b2732e69b35bcc542fb7c77d82154881ae5ff3414f693",
+      "target_slot": 2,
+      "baseline_slot": 3,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 2,
+      "target": {
+        "rounds": 2,
+        "tokens": 6,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "301.tif",
+      "attribute": "water_side",
+      "sha256": "4e3e2b42ff2d492a3754181408681f29946da8eac6d137010bfdfc695eda895e",
+      "target_slot": 1,
+      "baseline_slot": 5,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 5,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      }
+    },
+    {
+      "image": "868.tif",
+      "attribute": "freeway_color",
+      "sha256": "e107f0b9b7c5779ea21fe1b0b9859598b85616845feaeb35aa9890f856ef5f73",
+      "target_slot": 0,
+      "baseline_slot": 1,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 1,
+      "copies_baseline": 4,
+      "target": {
+        "rounds": 2,
+        "tokens": 7,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          ""
+        ]
+      },
+      "baseline": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      }
+    },
+    {
+      "image": "814.tif",
+      "attribute": "freeway_axis",
+      "sha256": "cbafc067574ca0e5ee14645281e5b92351a82f0f095653891ea85ec1266e7aec",
+      "target_slot": 0,
+      "baseline_slot": 5,
+      "tokens_differ": true,
+      "terminal_differs": true,
+      "copies_target": 3,
+      "copies_baseline": 1,
+      "target": {
+        "rounds": 2,
+        "tokens": 10,
+        "last_tokens": [
+          151645,
+          151645
+        ],
+        "text": [
+          "<tool_call>scene_classify",
+          "\n addCriterion"
+        ]
+      },
+      "baseline": {
+        "rounds": 1,
+        "tokens": 1,
+        "last_tokens": [
+          151645
+        ],
+        "text": [
+          ""
+        ]
+      }
+    }
+  ]
+}
