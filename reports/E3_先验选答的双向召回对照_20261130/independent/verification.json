@@ -1,0 +1,191 @@
+{
+  "verified": true,
+  "checks": [
+    "Frozen input/checksum and query split",
+    "R2/strict/new choice, allowed slots and tie order independently replayed",
+    "Selection replay received visible columns and A/B only",
+    "Every switch improved visible mR and kept both visible R@1s and both A/B margins",
+    "Independent top-k cutoff/tie combinatorics matched all three held-out six-recall, mR, D/E and F/G point estimates"
+  ],
+  "heldout_images": 107,
+  "heldout_captions": 106,
+  "visible_start": {
+    "I2T_R1": 0.5363636363636364,
+    "I2T_R5": 0.9090909090909091,
+    "I2T_R10": 0.9545454545454546,
+    "T2I_R1": 0.4375,
+    "T2I_R5": 0.8579545454545454,
+    "T2I_R10": 0.9659090909090909,
+    "mR": 0.7768939393939394
+  },
+  "visible_end": {
+    "I2T_R1": 0.5454545454545454,
+    "I2T_R5": 0.9181818181818182,
+    "I2T_R10": 0.9636363636363636,
+    "T2I_R1": 0.4659090909090909,
+    "T2I_R5": 0.8693181818181818,
+    "T2I_R10": 0.9715909090909091,
+    "mR": 0.7890151515151516
+  },
+  "accepted_steps": [
+    {
+      "image": "2041.tif",
+      "rgb": "13efafdddb91dbbf80e105ccc309d3bb3da1d8bf726d754a950089bd6f344238",
+      "strict": 4,
+      "new": 0,
+      "visible_change": {
+        "mR": 0.0018939393939394478,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.011363636363636354
+      },
+      "AB_margin_change": [
+        0.01866555437409559,
+        0.054336968221048526
+      ]
+    },
+    {
+      "image": "643.tif",
+      "rgb": "15577c6d67496f92f6f3568ddcf63e9159cb6d2a0c7ac261e5a70e826708c3fb",
+      "strict": 0,
+      "new": 4,
+      "visible_change": {
+        "mR": 0.0009469696969697239,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.011363636363636354
+      },
+      "AB_margin_change": [
+        0.013261683017696313,
+        0.010232298416268604
+      ]
+    },
+    {
+      "image": "225.tif",
+      "rgb": "40d65a691141378513840a389de865b777f1476c6b22d230ca4d740cf2771849",
+      "strict": 7,
+      "new": 0,
+      "visible_change": {
+        "mR": 0.0018939393939393367,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.0
+      },
+      "AB_margin_change": [
+        0.013654094700703973,
+        0.043095287623095696
+      ]
+    },
+    {
+      "image": "1244.tif",
+      "rgb": "43d42d689b334d8d823fa2ed405c0ca22a424b1b3db9f538f6dcddaf58d1101c",
+      "strict": 0,
+      "new": 2,
+      "visible_change": {
+        "mR": 0.0009469696969697239,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.0
+      },
+      "AB_margin_change": [
+        0.01233081224805438,
+        0.019565414708011875
+      ]
+    },
+    {
+      "image": "1358.tif",
+      "rgb": "4e8b23d8321b86572658ca1302439d3fc325584ad8ac71374698918d275a7bc3",
+      "strict": 2,
+      "new": 0,
+      "visible_change": {
+        "mR": 0.00303030303030305,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.0
+      },
+      "AB_margin_change": [
+        0.011160036104426507,
+        0.007302251929674319
+      ]
+    },
+    {
+      "image": "1180.tif",
+      "rgb": "852e1e076617b896649e682984749945aabdc7afc719bd3741452dac1f728b98",
+      "strict": 0,
+      "new": 7,
+      "visible_change": {
+        "mR": 0.0009469696969697239,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.005681818181818177
+      },
+      "AB_margin_change": [
+        0.0024684395966867445,
+        0.016526033843015348
+      ]
+    },
+    {
+      "image": "1509.tif",
+      "rgb": "996783316af5f18f9734fe9e75848849b02dad491aa1a8769f2a52265f0ebdf1",
+      "strict": 1,
+      "new": 0,
+      "visible_change": {
+        "mR": 0.0009469696969696129,
+        "I2T_R1": 0.0,
+        "T2I_R1": 0.0
+      },
+      "AB_margin_change": [
+        0.00375145980942318,
+        0.017047442400853707
+      ]
+    },
+    {
+      "image": "1756.tif",
+      "rgb": "daa85c46fe8acb8e0f0a647f86e94e486d9e808c50b0267a834bebbcb60175c0",
+      "strict": 2,
+      "new": 4,
+      "visible_change": {
+        "mR": 0.0015151515151515804,
+        "I2T_R1": 0.009090909090909038,
+        "T2I_R1": 0.0
+      },
+      "AB_margin_change": [
+        0.021721881669326648,
+        0.005320861861145498
+      ]
+    }
+  ],
+  "heldout": {
+    "R2": {
+      "I2T_R1": 0.4766355140186916,
+      "I2T_R5": 0.897196261682243,
+      "I2T_R10": 0.9813084112149533,
+      "T2I_R1": 0.41509433962264153,
+      "T2I_R5": 0.8773584905660378,
+      "T2I_R10": 0.9528301886792453,
+      "mR": 0.7667372009639687,
+      "DE": 0.5681818181818182,
+      "FG": 0.55
+    },
+    "strict": {
+      "I2T_R1": 0.48598130841121495,
+      "I2T_R5": 0.8878504672897196,
+      "I2T_R10": 0.9813084112149533,
+      "T2I_R1": 0.42452830188679247,
+      "T2I_R5": 0.8490566037735849,
+      "T2I_R10": 0.9622641509433962,
+      "mR": 0.7651648739199436,
+      "DE": 0.5681818181818182,
+      "FG": 0.5636363636363636
+    },
+    "new": {
+      "I2T_R1": 0.4953271028037383,
+      "I2T_R5": 0.8785046728971962,
+      "I2T_R10": 0.9813084112149533,
+      "T2I_R1": 0.4339622641509434,
+      "T2I_R5": 0.8962264150943396,
+      "T2I_R10": 0.9905660377358491,
+      "mR": 0.77931581731617,
+      "DE": 0.5818181818181818,
+      "FG": 0.5909090909090909
+    }
+  },
+  "selection_sha256": "ad69f5baabe83f7c4c6f07e1f65472f6493f2200a3304193356bdb1e3303e3eb",
+  "manifest_sha256": "770c263a601518ed128cd02a4697e77a18c9afcdf029994bcf12a7e224314749",
+  "bank_sha256": "c9373bb5c33d5b02ae75f24c0c186cd8b1e055e419447e7138389a3bb3e4c7b1",
+  "review_script_sha256": "60ca4f673456110078cec03e6ca661659f9f1e1c135b508918abc912e476fa2c"
+}

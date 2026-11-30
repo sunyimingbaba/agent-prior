@@ -66,11 +66,12 @@ def main():
     parser.add_argument("data", type=Path)
     parser.add_argument("bank", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--cohort", type=Path, default=HERE / "cohort.json")
     args = parser.parse_args()
     rows = read(args.data / "rows.json")
     lock = read(args.data / "manifest.json")
-    cohort = read(HERE / "cohort.json")
-    assert lock["cohort_sha256"] == digest(HERE / "cohort.json")
+    cohort = read(args.cohort)
+    assert lock["cohort_sha256"] == digest(args.cohort)
     assert [(r["image"], r["rgb_sha256"]) for r in rows] == [
         (r["image"], r["rgb_sha256"]) for r in cohort["rows"]]
     with np.load(args.bank) as bank, np.load(args.data / "panel.npz") as v:
