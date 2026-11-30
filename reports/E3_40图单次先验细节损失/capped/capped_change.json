@@ -1,0 +1,22 @@
+{
+  "reference": "greedy_margin40",
+  "source_lock": "6f5710651f40c7f6ecc454f2f3600e059fe6179d9b5786f5d2acbe4738d477b3",
+  "calibration_sha256": "c64e2ae124617fd4b97de4b2a83174b8591ac1db783e427cb6ee182eb25f0747",
+  "protocol_sha256": "03731cd6d32fc76095ef572c1c0a2ad0fc11c2fe077bb585e15a8ddad24596dd",
+  "shared_roster_sha256": "6cf8949caf0755c02096bc6fb2bcbab21ae6ae83ec1ffc5bf19d81947120c4f5",
+  "seed_bases": [
+    231000000,
+    231100000,
+    231200000
+  ],
+  "only_training_change": "lambda_step=min(lambda_A0,0.25*rf_norm/detail_norm)",
+  "cap": 0.25,
+  "sources": {
+    "run.py": "10003363693c18c19f60989e8fe7a7e1799147adf1d927000b83baa54b66287c",
+    "margin.py": "763129af86aa91b1d9eafab17066f1475906bb93942c6ea7ac35a91663056beb",
+    "bind.py": "73367900aec5c91d76a4d95faa216c719b521982d87d1bb3d8a688e3d9ccda83",
+    "reader.py": "19b4f406b5da50ef8a64c6263e1cdca1039c63f8a2a900468943a3075bc094ae",
+    "queue.sh": "a38760305712f81d0faaa02d184daf2d606da375ee4b999a270b8c4b55700fa6",
+    "evaluate.py": "0687326bd6d431f0c00e550ee86a84149c1dc2fa677a013e1b4ef46cab7cb7c3"
+  }
+}
