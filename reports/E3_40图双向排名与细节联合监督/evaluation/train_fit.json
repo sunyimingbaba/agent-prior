@@ -1,0 +1,74 @@
+{
+  "contrast": "joint - rank",
+  "batches": {
+    "a": {
+      "rank_success": 43,
+      "joint_success": 43,
+      "flips_up": 0,
+      "flips_down": 0,
+      "rank_mean_margin": 0.0005867963523077848,
+      "joint_mean_margin": 0.000529530303575914,
+      "rank_loss": 0.7581622076380856,
+      "joint_loss": 0.7575311630740689
+    },
+    "b": {
+      "rank_success": 45,
+      "joint_success": 43,
+      "flips_up": 1,
+      "flips_down": 3,
+      "rank_mean_margin": 0.0006436797743515559,
+      "joint_mean_margin": 0.0007178650171914457,
+      "rank_loss": 0.7657005486108023,
+      "joint_loss": 0.7787442561994755
+    },
+    "c": {
+      "rank_success": 45,
+      "joint_success": 44,
+      "flips_up": 2,
+      "flips_down": 3,
+      "rank_mean_margin": 0.00041670244919547045,
+      "joint_mean_margin": 0.0005855191996047583,
+      "rank_loss": 0.7699190476049734,
+      "joint_loss": 0.7698931024990828
+    }
+  },
+  "pooled": {
+    "margin": {
+      "mean": 6.191198150576894e-05,
+      "ci": [
+        -0.00014688408598633913,
+        0.0002556839832554153
+      ]
+    },
+    "accuracy": {
+      "mean": -0.0125,
+      "ci": [
+        -0.0375,
+        0.008333333333333335
+      ]
+    },
+    "loss": {
+      "mean": 0.004128905972921962,
+      "ci": [
+        -0.0028478836061585793,
+        0.01152503664388223
+      ]
+    }
+  },
+  "input_hashes": {
+    "a_rank": "2a84cf11990397ff82e320118fd8e9856f89a31bfc4b0c17f28405a74677d101",
+    "a_joint": "927cbf3b5ed895f89ea975f9a4449159afbdafa534ba2f86595fd31ee8d2e1cb",
+    "b_rank": "a4876b476db337330392b4ee2445023ee514a6a03a90763d23147e6185c1efc2",
+    "b_joint": "3815c519553d9fcc96936375f08572f637f90b9dcdd32abc6751e177e4a8e382",
+    "c_rank": "d5ebc5ce804db3434495fd6daf095736386ab299da11dffdb7494d3e27144717",
+    "c_joint": "6fb8d0499d0610921171e8b2a5452961cf7a46e5577d2d291ee8132fe0f9c5c6"
+  },
+  "scorer": "55f5e71988c0645b5df6b4a6ad16b25c1428b5c75547cef36ce1318d3ae16e82",
+  "summary_code": "13f4ba8db837b31f0167fe7fe458b917c738c6124bacb5a5b4259e57ba5840a2",
+  "temperature": 0.02,
+  "images": 40,
+  "questions": 80,
+  "pairs": 20,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261125
+}
