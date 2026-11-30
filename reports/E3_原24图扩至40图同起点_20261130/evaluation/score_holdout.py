@@ -41,6 +41,11 @@ def compute():
                 cp=completion(tag)
                 assert cp['final']==proof['adapter'] and cp['steps']==40
                 proof['training_completion']=sha(cp_path(tag))
+                for panel in ref.PANELS:
+                    folder=ROOT/'decode/outputs'/tag/panel
+                    old=OLD/'decode/outputs/guard'/panel
+                    check_interface(folder/'complete.json', old/'complete.json')
+                    proof['panels'][panel]['archive']=check_archive(folder,int(panel))
             assets[arm]=proof
             for k,part in panels.items():
                 vals[k][arm]=ref.measure(ids[part],bank,hard[part],v[part])
@@ -61,6 +66,23 @@ def compute():
     metadata=dict(panels=result,arms=assets,train=files['roster.json'],inputs={p:h for p,(_,h) in ref.PANELS.items()},
         two_implementations=True,reference_scorer=sha(OLD/'evaluation/score.py'),per_image=sha(data),scorer=sha(Path(__file__)))
     (out/'summary.json').write_text(json.dumps(metadata,indent=2)+'\n')
+
+
+def check_archive(folder, n):
+    proof=read(folder/'archive_index.json')
+    cp=read(folder/'complete.json')
+    assert proof['images']==n and proof['files']==n+2
+    assert proof['features']==sha(folder/'features.pt')==cp['features']
+    assert proof['completion']==sha(folder/'complete.json') and proof['adapter']==cp['adapter']
+    assert proof['template']==cp['template'] and proof['first_input_token_hashes']=={
+        '86854f7db13f34b84b5c7dc446d060f44c1c5b3c70b9b0f07153c65b32c87b95':n}
+    return {'index':sha(folder/'archive_index.json'),'archive':proof['archive_sha256']}
+
+
+def check_interface(actual, historical):
+    now,old=read(actual),read(historical)
+    for k in ('query','template','torch','cuda','device'):
+        assert now[k]==old[k],k
 
 
 def cp_path(tag):

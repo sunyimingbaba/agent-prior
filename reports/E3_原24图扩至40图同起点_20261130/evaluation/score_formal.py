@@ -8,7 +8,7 @@ import sys
 import numpy as np
 import torch
 
-from score_holdout import ROOT, HERE, REPORTS, cp_path, completion, read, sha
+from score_holdout import check_archive, check_interface, ROOT, HERE, REPORTS, cp_path, completion, read, sha
 PREVIOUS = REPORTS/'E3_双收益24图同起点单次生成_20261130/evaluation'
 sys.path.insert(0,str(PREVIOUS))
 import score_official as official
@@ -107,6 +107,7 @@ def main():
         folder=ROOT/'formal/outputs'/tag
         feature=folder/'features.pt'
         cp=read(folder/'complete.json')
+        check_interface(folder/'complete.json',REPORTS/'E3_训练侧细节覆盖与双收益核查_20261130/formal/outputs/mid/complete.json')
         assert sha(feature)==cp['features'] and completion(tag)['final']==cp['adapter']
         v=torch.load(feature,map_location='cpu',weights_only=True)
         ids=[r['image'] for r in panels['official']]
@@ -119,7 +120,7 @@ def main():
                 np.testing.assert_allclose(arr,check[p][k],atol=1e-12,rtol=0)
         vals[name]=scores
         assets[name]=dict(features=sha(feature),proof=sha(folder/'complete.json'),adapter=cp['adapter'],
-                          train40=sha(cp_path(tag)))
+                          train40=sha(cp_path(tag)), archive=check_archive(folder,210))
     out=HERE/'formal';out.mkdir(exist_ok=True)
     paired=[('new40','strict40'),('strict40','strict24'),('new40','new24'),('new40','strict24'),
             ('new40','R0A'),('strict40','R0A')]
