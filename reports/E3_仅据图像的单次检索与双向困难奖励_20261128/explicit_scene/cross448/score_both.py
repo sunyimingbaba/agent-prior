@@ -64,6 +64,32 @@ def prior_scorer():
     return namespace["independent"]
 
 
+def two_key_mr(raw, down, pos):
+    slots = pos.ravel()
+    raw, down = raw[:, slots], down[:, slots]
+
+    def recall(values, blocked, positive):
+        best_band = np.min(blocked[positive])
+        allowed = positive[blocked[positive] == best_band]
+        best = values[allowed].max()
+        higher = np.count_nonzero((blocked < best_band) | ((blocked == best_band) & (values > best)))
+        tied = np.count_nonzero((blocked == best_band) & (values == best))
+        wins = np.count_nonzero(values[allowed] == best)
+        total = 0.
+        for rank in (1, 5, 10):
+            left = rank - higher
+            if left > 0:
+                total += 1 if left > tied - wins else 1 - comb(tied - wins, left) / comb(tied, left)
+        return total / 3
+
+    mr = []
+    for i in range(len(pos)):
+        positive = np.arange(5*i, 5*i+5)
+        forward = recall(raw[i], down[i], positive)
+        backward = np.mean([recall(raw[:,j], down[:,j], np.array([i])) for j in positive])
+        mr.append((forward + backward) / 2)
+    return np.array(mr)
+
 def measure_conditions(method, masks, vectors, bank, pos, scenes, names, receipt, class_metadata):
     data, counts = {}, {}
     old = prior_scorer()
@@ -74,6 +100,8 @@ def measure_conditions(method, masks, vectors, bank, pos, scenes, names, receipt
             mat = visual.double().numpy() @ bank["native"].double().numpy().T
             scores = ordered(mat, mask)
             values = score_gallery(scores, pos, scenes)
+            if "_strict_" in tag:
+                np.testing.assert_allclose(values["mR"], two_key_mr(mat, mask, pos), atol=1e-13, rtol=0)
             if condition == "none":
                 _, raw, per_image = old(visual, bank, "native")
                 assert np.all(per_image == 5)
@@ -99,7 +127,8 @@ def measure_conditions(method, masks, vectors, bank, pos, scenes, names, receipt
         checks["within_real_minus_none"] = stats["strict_real-strict_none"]["R1_within"]["mean"] >= 0
     return dict(status="complete", method=method, images=len(pos), captions=pos.size, unique_captions=bank["native"].shape[0],
                 source=receipt, gate=sha(SOURCE / "inputs/gate.json"), code=sha(Path(__file__)),
-                class_metadata=class_metadata, summaries=stats, trigger_counts=counts, criteria=checks,
+                class_metadata=class_metadata, independent_mR_for_each_strict_condition=True,
+                summaries=stats, trigger_counts=counts, criteria=checks,
                 cross_domain_replication=all(checks.values()))
 
 
