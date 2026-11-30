@@ -1,0 +1,1587 @@
+{
+  "rows": [
+    {
+      "image": "1733.tif",
+      "row": 1392,
+      "split": "train",
+      "rgb_sha256": "00d2dca67fe101d234924f51d3991ceda24b4c0690d8d5dd64c40dab8fa02cfa",
+      "pair": "1719-1733",
+      "attribute": "runway_number",
+      "side": 1,
+      "scene_id": 17,
+      "scene": "runway",
+      "scene_query": "Scene: a runway.",
+      "orig_query": "It is a straight runway with some mark lines on it .",
+      "captions": [
+        "It is a straight runway with some mark lines on it .",
+        "A straight runway with some mark lines on it .",
+        "There are some mark lines on the straight runway .",
+        "It is a straight runway with some white mark lines on it .",
+        "A straight runway with some white mark lines on it ."
+      ],
+      "A": [
+        "No large painted numerals are visible on the runway.",
+        "Large painted numerals are visible on the runway."
+      ],
+      "B": [
+        "The markings on the runway do not include a large number.",
+        "The markings on the runway include a large number."
+      ],
+      "C": [
+        "The airstrip surface has no visible large numeric designation.",
+        "A large numeric designation appears on the airstrip surface."
+      ],
+      "D": [
+        "The runway has no prominent number marking.",
+        "The runway carries a prominent number marking."
+      ],
+      "E": [
+        "There are no large painted digits on the runway.",
+        "Large digits have been painted on the runway."
+      ],
+      "feedback": "runway (0.38), airplane (0.11), storage tanks (0.04)",
+      "tag": "extra",
+      "rng_a": 52392000,
+      "rng_b": 62392000,
+      "cohort": "independent282",
+      "native_ids": [
+        1066,
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "alt_ids": [
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "panel": "118",
+      "gallery_index": 195,
+      "visible_alt_ids": [
+        1067,
+        1069,
+        1070
+      ],
+      "source_record_sha256": "001cc608de9f95d34efb9fc1443c6f1940ec009d3bb4579be321cb4a4e42143c",
+      "initial_strict_slot": 2
+    },
+    {
+      "image": "1767.tif",
+      "row": 1426,
+      "split": "train",
+      "rgb_sha256": "01418f48df97c553e8d71953ccfaaa814d794c024c45ba145484fa00018667db",
+      "pair": "1767-1734",
+      "attribute": "runway_number",
+      "side": 0,
+      "scene": "runway",
+      "scene_id": 17,
+      "scene_query": "Scene: a runway.",
+      "orig_query": "It is a straight runway with some mark lines and a number and a letter L on it .",
+      "captions": [
+        "It is a straight runway with some mark lines and a number and a letter L on it .",
+        "A straight runway with some mark lines and a number and a letter L on it .",
+        "There are some mark lines and a number and a letter L on the straight runway .",
+        "It is a straight runway with some white mark lines and a number and a letter L on it .",
+        "A straight runway with some white mark lines and a number and a letter L on it ."
+      ],
+      "A": [
+        "Large painted numerals are visible on the runway.",
+        "No large painted numerals are visible on the runway."
+      ],
+      "B": [
+        "The markings on the runway include a large number.",
+        "The markings on the runway do not include a large number."
+      ],
+      "C": [
+        "A large numeric designation appears on the airstrip surface.",
+        "The airstrip surface has no visible large numeric designation."
+      ],
+      "D": [
+        "The runway carries a prominent number marking.",
+        "The runway has no prominent number marking."
+      ],
+      "E": [
+        "Large digits have been painted on the runway.",
+        "There are no large painted digits on the runway."
+      ],
+      "feedback": "runway (0.32), chaparral (0.10), airplane (0.07)",
+      "tag": "saved",
+      "rng_a": 10047000,
+      "rng_b": 20047000,
+      "cohort": "independent282",
+      "native_ids": [
+        1081,
+        1082,
+        1083,
+        1084,
+        1085
+      ],
+      "alt_ids": [
+        1082,
+        1083,
+        1084,
+        1085
+      ],
+      "panel": "118",
+      "gallery_index": 196,
+      "visible_alt_ids": [
+        1084
+      ],
+      "source_record_sha256": "0b6db3e0a8c269dd441ba052e9703dd0753e3b12a4a920373a5d2195ab8aacfa",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "863.tif",
+      "pair": "851-863",
+      "rgb_sha256": "016b0e6708b739f4a3e2cc688c39c3c5002c4acafff478e537cc17902a7af960",
+      "side": 1,
+      "row": 700,
+      "split": "train",
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_axis",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways in the desert .",
+      "captions": [
+        "There are two straight freeways in the desert .",
+        "There are two straight freeways in the desert with no car on them .",
+        "Two straight freeways in the desert with no car on them .",
+        "Two straight freeways in the desert .",
+        "Two straight freeways in the desert with no car on the roads ."
+      ],
+      "A": [
+        "The freeway runs vertically.",
+        "The freeway runs horizontally."
+      ],
+      "B": [
+        "The freeway crosses from top to bottom.",
+        "The freeway crosses from left to right."
+      ],
+      "C": [
+        "The main highway spans the height of the view.",
+        "The main highway spans the width of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene from its top to its bottom.",
+        "The highway lanes traverse the scene sideways."
+      ],
+      "E": [
+        "The main highway extends through the image from top to bottom.",
+        "The main highway extends across the image from side to side."
+      ],
+      "tag": "fresh",
+      "rng_a": 31700000,
+      "rng_b": 41700000,
+      "feedback": "freeway (0.25), overpass (0.11), chaparral (0.11)",
+      "cohort": "independent282",
+      "native_ids": [
+        579,
+        580,
+        581,
+        582,
+        586
+      ],
+      "alt_ids": [
+        580,
+        581,
+        582,
+        586
+      ],
+      "panel": "118",
+      "gallery_index": 131,
+      "visible_alt_ids": [
+        581
+      ],
+      "source_record_sha256": "0269a04a375042c07e6bc917354a75b7bae33c3931a89f5c945e10e0315ec830",
+      "initial_strict_slot": 3
+    },
+    {
+      "image": "1239.tif",
+      "row": 998,
+      "rgb_sha256": "025bdafe1a58c2beffc09b27f674ffa744d534b25f87848036969643f5df92b9",
+      "split": "train",
+      "pair": "1239-1262",
+      "side": 0,
+      "scene_id": 12,
+      "scene": "residential area",
+      "attribute": "rooftops",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "It is a medium residential area .",
+      "captions": [
+        "It is a medium residential area .",
+        "A medium residential area with houses arranged neatly .",
+        "A medium residential area with a road goes through this area .",
+        "Some houses arranged neatly in the medium residential area .",
+        "This is a medium residential area with a road goes through this area ."
+      ],
+      "A": [
+        "The rooftops are mostly light in color.",
+        "The rooftops are mostly dark in color."
+      ],
+      "B": [
+        "Pale roofs dominate this scene.",
+        "Dark roofs dominate this scene."
+      ],
+      "C": [
+        "Most roof surfaces have a bright tone.",
+        "Most roof surfaces have a dark tone."
+      ],
+      "D": [
+        "Light shades predominate on the roofs.",
+        "Dark shades predominate on the roofs."
+      ],
+      "E": [
+        "Most of the rooftops are pale in this scene.",
+        "Most of the rooftops are dark in this scene."
+      ],
+      "feedback": "medium residential (0.25), mobile home park (0.21), dense residential (0.10)",
+      "rng_a": 71998000,
+      "rng_b": 81998000,
+      "cohort": "history98",
+      "native_ids": [
+        767,
+        789,
+        781,
+        800,
+        782
+      ],
+      "alt_ids": [
+        781,
+        782,
+        789,
+        800
+      ],
+      "panel": "98",
+      "gallery_index": 52,
+      "visible_alt_ids": [
+        782,
+        789,
+        800
+      ],
+      "source_record_sha256": "1a121a4361cf392bd5c44e86675a6db196965ebcd1cd5d8abaacb2706abf5c9d",
+      "initial_strict_slot": 1
+    },
+    {
+      "image": "324.tif",
+      "row": 264,
+      "split": "train",
+      "rgb_sha256": "0a6aecb91bd8bbdad5eb0211853aea5de57d7b8e48f9cab253c68cb5c9c16404",
+      "pair": "310-324",
+      "attribute": "water_side",
+      "side": 1,
+      "scene_id": 3,
+      "scene": "beach",
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with blue sea and white sands .",
+      "captions": [
+        "This is a beach with blue sea and white sands .",
+        "Waves are slapping a white sand beach and some plants on the beach .",
+        "Waves are slapping a white sand beach throwing up white foam and some plants on the beach .",
+        "The beach is made of green water and white sands .",
+        "Violent waves beat a white sand beach and throw up white foams ."
+      ],
+      "A": [
+        "The sea is to the right of the beach.",
+        "The sea is to the left of the beach."
+      ],
+      "B": [
+        "The sandy shore lies on the left side of the water.",
+        "The sandy shore lies on the right side of the water."
+      ],
+      "C": [
+        "Water occupies the right side beside the shoreline.",
+        "Water occupies the left side beside the shoreline."
+      ],
+      "D": [
+        "Looking across the scene from left to right, sand comes before water.",
+        "Looking across the scene from left to right, water comes before sand."
+      ],
+      "E": [
+        "The sea occupies the right side of the shoreline view.",
+        "The sea occupies the left side of the shoreline view."
+      ],
+      "feedback": "beach (0.44), agricultural (0.06), chaparral (0.05)",
+      "tag": "saved",
+      "rng_a": 10053000,
+      "rng_b": 20053000,
+      "cohort": "independent282",
+      "native_ids": [
+        215,
+        239,
+        240,
+        238,
+        230
+      ],
+      "alt_ids": [
+        230,
+        238,
+        239,
+        240
+      ],
+      "panel": "118",
+      "gallery_index": 213,
+      "visible_alt_ids": [
+        230,
+        238,
+        240
+      ],
+      "source_record_sha256": "3141c3efdac326ac9e5833052dcf1c27cb4f7d8804ba765eeaffdf99d5f7d906",
+      "initial_strict_slot": 2
+    },
+    {
+      "image": "654.tif",
+      "row": 531,
+      "rgb_sha256": "26382f1f94df099f7c5e6651fd0532823e1aa05f8f4627fec05b5cc10a49e623",
+      "split": "train",
+      "pair": "654-606",
+      "side": 0,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "street_axis",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "This is a dense residential area with houses and plants .",
+      "captions": [
+        "This is a dense residential area with houses and plants .",
+        "It is a dense residential area with lots of houses arranged neatly .",
+        "There are lots of houses with grey and black roofs arranged neatly .",
+        "There are lots of houses with grey and black roofs and some plants arround them .",
+        "Lots of houses and plants in the dense residential area ."
+      ],
+      "A": [
+        "The street between the houses runs horizontally.",
+        "The street between the houses runs vertically."
+      ],
+      "B": [
+        "The street separating rows of houses extends left to right.",
+        "The street separating rows of houses extends top to bottom."
+      ],
+      "C": [
+        "The houses line a street spanning the width of the image.",
+        "The houses line a street spanning the height of the image."
+      ],
+      "D": [
+        "The residential road follows a left-right course.",
+        "The residential road follows a top-bottom course."
+      ],
+      "E": [
+        "The main street between the homes extends sideways in the image.",
+        "The main street between the homes extends vertically in the image."
+      ],
+      "feedback": "dense residential (0.30), medium residential (0.13), mobile home park (0.10)",
+      "rng_a": 71531000,
+      "rng_b": 81531000,
+      "cohort": "history98",
+      "native_ids": [
+        455,
+        433,
+        483,
+        484,
+        485
+      ],
+      "alt_ids": [
+        433,
+        483,
+        484,
+        485
+      ],
+      "panel": "98",
+      "gallery_index": 22,
+      "visible_alt_ids": [
+        483,
+        484,
+        485
+      ],
+      "source_record_sha256": "234976e3477e6d5c04b9d72de3dec25336a479aec1dcaffd4cf8ea036c1e8521",
+      "initial_strict_slot": 1
+    },
+    {
+      "image": "1137.tif",
+      "row": 915,
+      "rgb_sha256": "288204e6e21f59c6cadb00fc4c01a0748c955f940bf8b2747ec585916eb3afac",
+      "split": "train",
+      "pair": "1137-1146",
+      "side": 0,
+      "scene_id": 11,
+      "scene": "road intersection",
+      "attribute": "crosswalk",
+      "scene_query": "Scene: a road intersection.",
+      "orig_query": "An intersection with many cars on the road .",
+      "captions": [
+        "An intersection with many cars on the road .",
+        "An intersection with some houses and plants at the corners .",
+        "A busy intersection with some houses and plants at the corners .",
+        "A busy intersection with many cars on the road .",
+        "An intersection with two roads vertical to each other ."
+      ],
+      "A": [
+        "The intersection has striped crosswalks.",
+        "The intersection lacks striped crosswalks."
+      ],
+      "B": [
+        "Pedestrian crossings with repeated stripes are visible.",
+        "No pedestrian crossings with repeated stripes are visible."
+      ],
+      "C": [
+        "Bands of parallel pedestrian markings appear at the junction.",
+        "The junction has no bands of parallel pedestrian markings."
+      ],
+      "D": [
+        "There are painted stripes for pedestrians at the road crossing.",
+        "There are no painted stripes for pedestrians at the road crossing."
+      ],
+      "E": [
+        "Striped pedestrian crossings mark this intersection.",
+        "This intersection has no striped pedestrian crossings."
+      ],
+      "feedback": "intersection (0.47), overpass (0.06), freeway (0.06)",
+      "rng_a": 71915000,
+      "rng_b": 81915000,
+      "cohort": "history98",
+      "native_ids": [
+        697,
+        693,
+        701,
+        737,
+        696
+      ],
+      "alt_ids": [
+        693,
+        696,
+        701,
+        737
+      ],
+      "panel": "98",
+      "gallery_index": 50,
+      "visible_alt_ids": [
+        693,
+        696
+      ],
+      "source_record_sha256": "b81feb18f95098d04b44afc8a10a0002d193cb8cd18df8bb12fd7082e65d654b",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "878.tif",
+      "row": 715,
+      "split": "train",
+      "rgb_sha256": "36ad380eb49f7087d42f80d9fa440df41999f6a8ea040a6ea5e2401fda200db9",
+      "pair": "878-814",
+      "attribute": "freeway_axis",
+      "side": 0,
+      "scene_id": 8,
+      "scene": "freeway",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways closed together .",
+      "captions": [
+        "There are two straight freeways closed together .",
+        "There are two straight freeways with some cars on them .",
+        "Two straight freeways with some plants beside them .",
+        "Two straight freeways closed together with some cars on them .",
+        "Two straight freeways closed together with some plants beside them ."
+      ],
+      "A": [
+        "The freeway runs horizontally.",
+        "The freeway runs vertically."
+      ],
+      "B": [
+        "The freeway crosses from left to right.",
+        "The freeway crosses from top to bottom."
+      ],
+      "C": [
+        "The main highway spans the width of the view.",
+        "The main highway spans the height of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene sideways.",
+        "The highway lanes traverse the scene from its top to its bottom."
+      ],
+      "E": [
+        "The main highway extends across the image from side to side.",
+        "The main highway extends through the image from top to bottom."
+      ],
+      "feedback": "freeway (0.33), overpass (0.23), intersection (0.05)",
+      "tag": "saved",
+      "rng_a": 10017000,
+      "rng_b": 20017000,
+      "cohort": "independent282",
+      "native_ids": [
+        575,
+        592,
+        593,
+        596,
+        595
+      ],
+      "alt_ids": [
+        592,
+        593,
+        595,
+        596
+      ],
+      "panel": "118",
+      "gallery_index": 134,
+      "visible_alt_ids": [
+        593,
+        595,
+        596
+      ],
+      "source_record_sha256": "8a724da84d8650198103b006d9081f44e8656f71795138ee6ba14d3d6fea7f47",
+      "initial_strict_slot": 4
+    },
+    {
+      "image": "332.tif",
+      "pair": "345-332",
+      "rgb_sha256": "4b509ebd201f248c10f743725848329cd776ab598be4bd8be2b42e1dfec8ae81",
+      "side": 1,
+      "row": 272,
+      "split": "train",
+      "scene_id": 3,
+      "scene": "beach",
+      "attribute": "surf",
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with green sea and white sands .",
+      "captions": [
+        "This is a beach with green sea and white sands .",
+        "The waves coming over and over again to the sand beach .",
+        "Waves slapping a white sand beach throw up white foam .",
+        "Waves come to the white sand beach over and over again and throw up white foams .",
+        "Waves come to the white sand beach over and over again with white foasm ."
+      ],
+      "A": [
+        "Little white surf borders the beach.",
+        "A broad band of white surf borders the beach."
+      ],
+      "B": [
+        "The nearshore water has very little white foam.",
+        "The nearshore water is covered with a wide strip of white foam."
+      ],
+      "C": [
+        "Only a thin trace of froth appears by the sand.",
+        "Breaking waves create a wide frothy belt by the sand."
+      ],
+      "D": [
+        "There is little breaking whitewater at the shore.",
+        "There is extensive breaking whitewater at the shore."
+      ],
+      "E": [
+        "Very little white foam breaks along the beach.",
+        "A broad swath of white foam breaks along the beach."
+      ],
+      "tag": "fresh",
+      "rng_a": 31272000,
+      "rng_b": 41272000,
+      "feedback": "beach (0.50), harbor (0.05), agricultural (0.04)",
+      "cohort": "independent282",
+      "native_ids": [
+        235,
+        241,
+        242,
+        243,
+        244
+      ],
+      "alt_ids": [
+        241,
+        242,
+        243,
+        244
+      ],
+      "panel": "118",
+      "gallery_index": 209,
+      "visible_alt_ids": [
+        242,
+        243,
+        244
+      ],
+      "source_record_sha256": "61b6e6e624f2144667ab878456394b4af00b8f9bb321be129171124e34766811",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "1262.tif",
+      "row": 1021,
+      "rgb_sha256": "55358c1cc6e2ec4bae655332fae0982f7075396136e7f211a09cb3d5f427d578",
+      "split": "train",
+      "pair": "1239-1262",
+      "side": 1,
+      "scene_id": 12,
+      "scene": "residential area",
+      "attribute": "rooftops",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "It is a medium residential area .",
+      "captions": [
+        "It is a medium residential area .",
+        "A medium residential area with houses closed to each other .",
+        "A medium residential area with a road goes through this area .",
+        "Many houses with plants surrounded in the medium residential area .",
+        "This is a medium residential area with a  road goes through this area ."
+      ],
+      "A": [
+        "The rooftops are mostly dark in color.",
+        "The rooftops are mostly light in color."
+      ],
+      "B": [
+        "Dark roofs dominate this scene.",
+        "Pale roofs dominate this scene."
+      ],
+      "C": [
+        "Most roof surfaces have a dark tone.",
+        "Most roof surfaces have a bright tone."
+      ],
+      "D": [
+        "Dark shades predominate on the roofs.",
+        "Light shades predominate on the roofs."
+      ],
+      "E": [
+        "Most of the rooftops are dark in this scene.",
+        "Most of the rooftops are pale in this scene."
+      ],
+      "feedback": "medium residential (0.26), dense residential (0.21), mobile home park (0.11)",
+      "rng_a": 72021000,
+      "rng_b": 82021000,
+      "cohort": "history98",
+      "native_ids": [
+        767,
+        807,
+        781,
+        770,
+        782
+      ],
+      "alt_ids": [
+        770,
+        781,
+        782,
+        807
+      ],
+      "panel": "98",
+      "gallery_index": 53,
+      "visible_alt_ids": [
+        770,
+        782
+      ],
+      "source_record_sha256": "c217ce2ed93460f2235f69cbf8c3fe3b69f71a7e5cd66879e3a8c3ad47140feb",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "1734.tif",
+      "row": 1393,
+      "split": "train",
+      "rgb_sha256": "572d48bffe996a01e82702d740ddfa323abaf66f1a3b1b0aa3ad6b6084ef320f",
+      "pair": "1767-1734",
+      "attribute": "runway_number",
+      "side": 1,
+      "scene": "runway",
+      "scene_id": 17,
+      "scene_query": "Scene: a runway.",
+      "orig_query": "It is a straight runway with some mark lines on it .",
+      "captions": [
+        "It is a straight runway with some mark lines on it .",
+        "A straight runway with some mark lines on it .",
+        "There are some mark lines on the straight runway .",
+        "It is a straight runway with some white mark lines on it .",
+        "A straight runway with some white mark lines on it ."
+      ],
+      "A": [
+        "No large painted numerals are visible on the runway.",
+        "Large painted numerals are visible on the runway."
+      ],
+      "B": [
+        "The markings on the runway do not include a large number.",
+        "The markings on the runway include a large number."
+      ],
+      "C": [
+        "The airstrip surface has no visible large numeric designation.",
+        "A large numeric designation appears on the airstrip surface."
+      ],
+      "D": [
+        "The runway has no prominent number marking.",
+        "The runway carries a prominent number marking."
+      ],
+      "E": [
+        "There are no large painted digits on the runway.",
+        "Large digits have been painted on the runway."
+      ],
+      "feedback": "runway (0.35), airplane (0.07), overpass (0.07)",
+      "tag": "saved",
+      "rng_a": 10046000,
+      "rng_b": 20046000,
+      "cohort": "independent282",
+      "native_ids": [
+        1066,
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "alt_ids": [
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "panel": "118",
+      "gallery_index": 197,
+      "visible_alt_ids": [
+        1067,
+        1069,
+        1070
+      ],
+      "source_record_sha256": "ddeb0d3b0da460a686b834ede80b9df4784d4d68342856ea65c681f8baa819f6",
+      "initial_strict_slot": 3
+    },
+    {
+      "image": "874.tif",
+      "row": 711,
+      "rgb_sha256": "59c642a649d9ddd08f391c8a1522af236c2285ddbea5338fa04e3d796ec92ecb",
+      "split": "train",
+      "pair": "874-833",
+      "side": 0,
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_axis",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways with some plants beside them .",
+      "captions": [
+        "There are two straight freeways with some plants beside them .",
+        "There are two straight freeways with some cars on them .",
+        "Two straight freeways closed together with some plants beside them .",
+        "Two straight freeways with some plants beside them and some cars on the roads .",
+        "Two straight freeways closed together with some cars on them ."
+      ],
+      "A": [
+        "The freeway runs horizontally.",
+        "The freeway runs vertically."
+      ],
+      "B": [
+        "The freeway crosses from left to right.",
+        "The freeway crosses from top to bottom."
+      ],
+      "C": [
+        "The main highway spans the width of the view.",
+        "The main highway spans the height of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene sideways.",
+        "The highway lanes traverse the scene from its top to its bottom."
+      ],
+      "E": [
+        "The main highway extends across the image from side to side.",
+        "The main highway extends through the image from top to bottom."
+      ],
+      "feedback": "freeway (0.39), overpass (0.17), intersection (0.05)",
+      "rng_a": 71711000,
+      "rng_b": 81711000,
+      "cohort": "history98",
+      "native_ids": [
+        566,
+        592,
+        595,
+        569,
+        596
+      ],
+      "alt_ids": [
+        569,
+        592,
+        595,
+        596
+      ],
+      "panel": "98",
+      "gallery_index": 34,
+      "visible_alt_ids": [
+        569,
+        595,
+        596
+      ],
+      "source_record_sha256": "18d9d6cf8cd06b7c8c2d190b4607993943b5d11b9f797779032024076a58bf91",
+      "initial_strict_slot": 4
+    },
+    {
+      "image": "310.tif",
+      "row": 250,
+      "split": "train",
+      "rgb_sha256": "6b273555820c806f7bbe59e6525a732f7e2c2a1c8d770bb3afa437f1f53f56a8",
+      "pair": "310-324",
+      "attribute": "water_side",
+      "side": 0,
+      "scene_id": 3,
+      "scene": "beach",
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with blue sea and white sands .",
+      "captions": [
+        "This is a beach with blue sea and white sands .",
+        "Waves slapping a white sand beach .",
+        "Waves slapping a white sand beach and throwing up white foams .",
+        "Waves beat the beach and throw up white foams .",
+        "This is a beach with violent waves ."
+      ],
+      "A": [
+        "The sea is to the left of the beach.",
+        "The sea is to the right of the beach."
+      ],
+      "B": [
+        "The sandy shore lies on the right side of the water.",
+        "The sandy shore lies on the left side of the water."
+      ],
+      "C": [
+        "Water occupies the left side beside the shoreline.",
+        "Water occupies the right side beside the shoreline."
+      ],
+      "D": [
+        "Looking across the scene from left to right, water comes before sand.",
+        "Looking across the scene from left to right, sand comes before water."
+      ],
+      "E": [
+        "The sea occupies the left side of the shoreline view.",
+        "The sea occupies the right side of the shoreline view."
+      ],
+      "feedback": "beach (0.51), chaparral (0.05), agricultural (0.05)",
+      "tag": "saved",
+      "rng_a": 10052000,
+      "rng_b": 20052000,
+      "cohort": "independent282",
+      "native_ids": [
+        215,
+        220,
+        217,
+        221,
+        222
+      ],
+      "alt_ids": [
+        217,
+        220,
+        221,
+        222
+      ],
+      "panel": "118",
+      "gallery_index": 212,
+      "visible_alt_ids": [
+        217,
+        220
+      ],
+      "source_record_sha256": "cfbb7c1fded73a1b3ed8e68686956ec015cf88ab076a83b211462202f391e1d9",
+      "initial_strict_slot": 2
+    },
+    {
+      "image": "345.tif",
+      "pair": "345-332",
+      "rgb_sha256": "818f6ed92f3819786fb5b32ac4023fd9a9e3140232fa71c0406604eec1baa0b8",
+      "side": 0,
+      "row": 285,
+      "split": "train",
+      "scene_id": 3,
+      "scene": "beach",
+      "attribute": "surf",
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with blue-green waters and sand .",
+      "captions": [
+        "This is a beach with blue-green waters and sand .",
+        "Waves slapping a white sand beach .",
+        "Waves slapping a white sand beach throw up white foams .",
+        "The waves beat on the white sands .",
+        "Waves slapping a white sand beach throw up white foams ."
+      ],
+      "A": [
+        "A broad band of white surf borders the beach.",
+        "Little white surf borders the beach."
+      ],
+      "B": [
+        "The nearshore water is covered with a wide strip of white foam.",
+        "The nearshore water has very little white foam."
+      ],
+      "C": [
+        "Breaking waves create a wide frothy belt by the sand.",
+        "Only a thin trace of froth appears by the sand."
+      ],
+      "D": [
+        "There is extensive breaking whitewater at the shore.",
+        "There is little breaking whitewater at the shore."
+      ],
+      "E": [
+        "A broad swath of white foam breaks along the beach.",
+        "Very little white foam breaks along the beach."
+      ],
+      "tag": "fresh",
+      "rng_a": 31285000,
+      "rng_b": 41285000,
+      "feedback": "beach (0.56), chaparral (0.06), agricultural (0.05)",
+      "cohort": "independent282",
+      "native_ids": [
+        252,
+        220,
+        237,
+        253,
+        237
+      ],
+      "alt_ids": [
+        220,
+        237,
+        253
+      ],
+      "panel": "118",
+      "gallery_index": 208,
+      "visible_alt_ids": [
+        220,
+        253
+      ],
+      "source_record_sha256": "14da093bceaa019431095436926d1a1f66d517f6546e2fe8617523fe8cfdb951",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "1146.tif",
+      "row": 924,
+      "rgb_sha256": "81f816fdcf4619cf9f9698131562bdc02335a3e1f19997650649b4be44ae51e3",
+      "split": "train",
+      "pair": "1137-1146",
+      "side": 1,
+      "scene_id": 11,
+      "scene": "road intersection",
+      "attribute": "crosswalk",
+      "scene_query": "Scene: a road intersection.",
+      "orig_query": "An intersection with a few cars on the road .",
+      "captions": [
+        "An intersection with a few cars on the road .",
+        "An intersection with some plants at the corners .",
+        "A desolate intersection only with some plants at the corners .",
+        "A desolate intersection with a few cars on the road .",
+        "An intersection with two roads vertical to each other ."
+      ],
+      "A": [
+        "The intersection lacks striped crosswalks.",
+        "The intersection has striped crosswalks."
+      ],
+      "B": [
+        "No pedestrian crossings with repeated stripes are visible.",
+        "Pedestrian crossings with repeated stripes are visible."
+      ],
+      "C": [
+        "The junction has no bands of parallel pedestrian markings.",
+        "Bands of parallel pedestrian markings appear at the junction."
+      ],
+      "D": [
+        "There are no painted stripes for pedestrians at the road crossing.",
+        "There are painted stripes for pedestrians at the road crossing."
+      ],
+      "E": [
+        "This intersection has no striped pedestrian crossings.",
+        "Striped pedestrian crossings mark this intersection."
+      ],
+      "feedback": "intersection (0.36), dense residential (0.07), overpass (0.05)",
+      "rng_a": 71924000,
+      "rng_b": 81924000,
+      "cohort": "history98",
+      "native_ids": [
+        739,
+        704,
+        742,
+        743,
+        696
+      ],
+      "alt_ids": [
+        696,
+        704,
+        742,
+        743
+      ],
+      "panel": "98",
+      "gallery_index": 51,
+      "visible_alt_ids": [
+        696,
+        742
+      ],
+      "source_record_sha256": "80fbb7ea1dc06dfd56712636a39175d43df7df35d52f8fb4f7c1b38b510635f8",
+      "initial_strict_slot": 3
+    },
+    {
+      "image": "851.tif",
+      "pair": "851-863",
+      "rgb_sha256": "93fba11230e9ee13a01257b9097aeb27679ca770e9c5d3a746739cd47eb6e1ab",
+      "side": 0,
+      "row": 688,
+      "split": "train",
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_axis",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways closed together .",
+      "captions": [
+        "There are two straight freeways closed together .",
+        "There are two straight freeways with some cars on the roads .",
+        "Two straight freeways with some cars on them .",
+        "Two straight freeways closed to each other .",
+        "Two straight freeways closed to each other with some cars on them ."
+      ],
+      "A": [
+        "The freeway runs horizontally.",
+        "The freeway runs vertically."
+      ],
+      "B": [
+        "The freeway crosses from left to right.",
+        "The freeway crosses from top to bottom."
+      ],
+      "C": [
+        "The main highway spans the width of the view.",
+        "The main highway spans the height of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene sideways.",
+        "The highway lanes traverse the scene from its top to its bottom."
+      ],
+      "E": [
+        "The main highway extends across the image from side to side.",
+        "The main highway extends through the image from top to bottom."
+      ],
+      "tag": "fresh",
+      "rng_a": 31688000,
+      "rng_b": 41688000,
+      "feedback": "freeway (0.34), overpass (0.18), runway (0.05)",
+      "cohort": "independent282",
+      "native_ids": [
+        575,
+        568,
+        576,
+        577,
+        578
+      ],
+      "alt_ids": [
+        568,
+        576,
+        577,
+        578
+      ],
+      "panel": "118",
+      "gallery_index": 130,
+      "visible_alt_ids": [
+        568,
+        578
+      ],
+      "source_record_sha256": "e3622c6d0abc6d2a66058b2735959ab90ce5e147801200d7de175d07859add9d",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "606.tif",
+      "row": 486,
+      "rgb_sha256": "9c0e0091dcf48892595a20a851d6d492832ea42cd3fc4730a4235cdb75a336f0",
+      "split": "train",
+      "pair": "654-606",
+      "side": 1,
+      "scene_id": 6,
+      "scene": "residential area",
+      "attribute": "street_axis",
+      "scene_query": "Scene: a residential area.",
+      "orig_query": "There is a piece of farmland .",
+      "captions": [
+        "There is a piece of farmland .",
+        "There is a piece of cropland .",
+        "It is a piece of farmland .",
+        "It is a piece of cropland .",
+        "Here is a piece of farmland ."
+      ],
+      "A": [
+        "The street between the houses runs vertically.",
+        "The street between the houses runs horizontally."
+      ],
+      "B": [
+        "The street separating rows of houses extends top to bottom.",
+        "The street separating rows of houses extends left to right."
+      ],
+      "C": [
+        "The houses line a street spanning the height of the image.",
+        "The houses line a street spanning the width of the image."
+      ],
+      "D": [
+        "The residential road follows a top-bottom course.",
+        "The residential road follows a left-right course."
+      ],
+      "E": [
+        "The main street between the homes extends vertically in the image.",
+        "The main street between the homes extends sideways in the image."
+      ],
+      "feedback": "dense residential (0.20), buildings (0.13), medium residential (0.08)",
+      "rng_a": 71486000,
+      "rng_b": 81486000,
+      "cohort": "history98",
+      "native_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "alt_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "panel": "98",
+      "gallery_index": 23,
+      "visible_alt_ids": [
+        2
+      ],
+      "source_record_sha256": "d8ae689567211a63573b2732e69b35bcc542fb7c77d82154881ae5ff3414f693",
+      "initial_strict_slot": 3
+    },
+    {
+      "image": "833.tif",
+      "row": 670,
+      "rgb_sha256": "b9e921857e28be756f5a3f8cc5db5a8b3e180f028965294db5d80de3f86dfde8",
+      "split": "train",
+      "pair": "874-833",
+      "side": 1,
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_axis",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways with some plants beside them .",
+      "captions": [
+        "There are two straight freeways with some plants beside them .",
+        "There are two straight freeways with some plants beside them and some cars on the roads .",
+        "There are two straight freeways with some cars on the roads .",
+        "There are two straight freeways with some plants beside them .",
+        "Two straight freeways with some plants beside them and some cars on the roads ."
+      ],
+      "A": [
+        "The freeway runs vertically.",
+        "The freeway runs horizontally."
+      ],
+      "B": [
+        "The freeway crosses from top to bottom.",
+        "The freeway crosses from left to right."
+      ],
+      "C": [
+        "The main highway spans the height of the view.",
+        "The main highway spans the width of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene from its top to its bottom.",
+        "The highway lanes traverse the scene sideways."
+      ],
+      "E": [
+        "The main highway extends through the image from top to bottom.",
+        "The main highway extends across the image from side to side."
+      ],
+      "feedback": "freeway (0.30), overpass (0.24), intersection (0.05)",
+      "rng_a": 71670000,
+      "rng_b": 81670000,
+      "cohort": "history98",
+      "native_ids": [
+        566,
+        567,
+        568,
+        566,
+        569
+      ],
+      "alt_ids": [
+        567,
+        568,
+        569
+      ],
+      "panel": "98",
+      "gallery_index": 35,
+      "visible_alt_ids": [
+        568,
+        569
+      ],
+      "source_record_sha256": "5f4ebf9b929f43dad556539d9f901407fa4f4a7203a8f0f42c3bd9d04d43c21e",
+      "initial_strict_slot": 6
+    },
+    {
+      "image": "1719.tif",
+      "row": 1378,
+      "split": "train",
+      "rgb_sha256": "ce56ff98c677ae7ac735078accb58f1f3178f374127567d9d9a030e3bc599004",
+      "pair": "1719-1733",
+      "attribute": "runway_number",
+      "side": 0,
+      "scene_id": 17,
+      "scene": "runway",
+      "scene_query": "Scene: a runway.",
+      "orig_query": "It is a straight runway with some mark lines and a number on it .",
+      "captions": [
+        "It is a straight runway with some mark lines and a number on it .",
+        "A straight runway with some mark lines and a number on it .",
+        "There are some mark lines and a number on the straight runway .",
+        "It is a straight runway with some white mark lines and a number on it .",
+        "A straight runway with some white mark lines and a number on it ."
+      ],
+      "A": [
+        "Large painted numerals are visible on the runway.",
+        "No large painted numerals are visible on the runway."
+      ],
+      "B": [
+        "The markings on the runway include a large number.",
+        "The markings on the runway do not include a large number."
+      ],
+      "C": [
+        "A large numeric designation appears on the airstrip surface.",
+        "The airstrip surface has no visible large numeric designation."
+      ],
+      "D": [
+        "The runway carries a prominent number marking.",
+        "The runway has no prominent number marking."
+      ],
+      "E": [
+        "Large digits have been painted on the runway.",
+        "There are no large painted digits on the runway."
+      ],
+      "feedback": "runway (0.41), airplane (0.08), overpass (0.04)",
+      "tag": "extra",
+      "rng_a": 52378000,
+      "rng_b": 62378000,
+      "cohort": "independent282",
+      "native_ids": [
+        1071,
+        1072,
+        1073,
+        1074,
+        1075
+      ],
+      "alt_ids": [
+        1072,
+        1073,
+        1074,
+        1075
+      ],
+      "panel": "118",
+      "gallery_index": 194,
+      "visible_alt_ids": [
+        1075
+      ],
+      "source_record_sha256": "ec05056f3bca548d592542b736db384428dd445f61727b72968dc079a50389dc",
+      "initial_strict_slot": 2
+    },
+    {
+      "image": "301.tif",
+      "row": 241,
+      "split": "train",
+      "rgb_sha256": "d922e2a0f2a649010e90e239c28097eb6b1888ca7d2a71b0eda3452ad868dab7",
+      "pair": "301-321",
+      "attribute": "water_side",
+      "side": 0,
+      "scene": "beach",
+      "scene_id": 3,
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with blue sea and white sands .",
+      "captions": [
+        "This is a beach with blue sea and white sands .",
+        "Waves slapping a white sand beach while some birds flying .",
+        "Waves slapping a white sand beach and throwing up white foams .",
+        "Waves beat the beach and throw up white foam while some birds flying .",
+        "This is a beach with waves ."
+      ],
+      "A": [
+        "The sea is to the left of the beach.",
+        "The sea is to the right of the beach."
+      ],
+      "B": [
+        "The sandy shore lies on the right side of the water.",
+        "The sandy shore lies on the left side of the water."
+      ],
+      "C": [
+        "Water occupies the left side beside the shoreline.",
+        "Water occupies the right side beside the shoreline."
+      ],
+      "D": [
+        "Looking across the scene from left to right, water comes before sand.",
+        "Looking across the scene from left to right, sand comes before water."
+      ],
+      "E": [
+        "The sea occupies the left side of the shoreline view.",
+        "The sea occupies the right side of the shoreline view."
+      ],
+      "feedback": "beach (0.50), chaparral (0.05), agricultural (0.05)",
+      "tag": "saved",
+      "rng_a": 10052000,
+      "rng_b": 20052000,
+      "cohort": "independent282",
+      "native_ids": [
+        215,
+        216,
+        217,
+        218,
+        219
+      ],
+      "alt_ids": [
+        216,
+        217,
+        218,
+        219
+      ],
+      "panel": "118",
+      "gallery_index": 214,
+      "visible_alt_ids": [
+        216,
+        217
+      ],
+      "source_record_sha256": "4e3e2b42ff2d492a3754181408681f29946da8eac6d137010bfdfc695eda895e",
+      "initial_strict_slot": 5
+    },
+    {
+      "image": "868.tif",
+      "pair": "805-868",
+      "rgb_sha256": "e2b34a05d177b38e5312b1e845af3de5b72220c0088b5bffb3f814599e1e045e",
+      "side": 1,
+      "row": 705,
+      "split": "train",
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_color",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two curved freeways with some plants beside them .",
+      "captions": [
+        "There are two curved freeways with some plants beside them .",
+        "There are two curved freeways with some cars on them .",
+        "Two curved freeways with some plants beside them .",
+        "Two curved freeways with some plants beside them and some cars on the roads .",
+        "Two curved freeways with some cars on them ."
+      ],
+      "A": [
+        "The freeway pavement is dark.",
+        "The freeway pavement is pale."
+      ],
+      "B": [
+        "The highway surface is dark in color.",
+        "The highway surface is light in color."
+      ],
+      "C": [
+        "The road lanes have a dark surface.",
+        "The road lanes have a bright surface."
+      ],
+      "D": [
+        "A dark-colored highway surface is visible.",
+        "A light-colored highway surface is visible."
+      ],
+      "E": [
+        "The highway has dark paving.",
+        "The highway has pale paving."
+      ],
+      "tag": "fresh",
+      "rng_a": 31705000,
+      "rng_b": 41705000,
+      "feedback": "freeway (0.34), overpass (0.18), parking lot (0.05)",
+      "cohort": "independent282",
+      "native_ids": [
+        587,
+        588,
+        590,
+        594,
+        589
+      ],
+      "alt_ids": [
+        588,
+        589,
+        590,
+        594
+      ],
+      "panel": "118",
+      "gallery_index": 141,
+      "visible_alt_ids": [
+        589,
+        590,
+        594
+      ],
+      "source_record_sha256": "e107f0b9b7c5779ea21fe1b0b9859598b85616845feaeb35aa9890f856ef5f73",
+      "initial_strict_slot": 1
+    },
+    {
+      "image": "321.tif",
+      "row": 261,
+      "split": "train",
+      "rgb_sha256": "eb196f20fd3458f35e5b85b16ec16ea9546b93a5fb2e83c4a2092c77e42818b2",
+      "pair": "301-321",
+      "attribute": "water_side",
+      "side": 1,
+      "scene": "beach",
+      "scene_id": 3,
+      "scene_query": "Scene: a beach.",
+      "orig_query": "This is a beach with blue sea and white sands .",
+      "captions": [
+        "This is a beach with blue sea and white sands .",
+        "Waves are slapping a white sand beach and some plants on the beach .",
+        "Waves are slapping a white sand beach throwing up white foam and some plants on the beach .",
+        "The beach is made of green water and white sands .",
+        "Violent waves beat a white sand beach and throw up white foams ."
+      ],
+      "A": [
+        "The sea is to the right of the beach.",
+        "The sea is to the left of the beach."
+      ],
+      "B": [
+        "The sandy shore lies on the left side of the water.",
+        "The sandy shore lies on the right side of the water."
+      ],
+      "C": [
+        "Water occupies the right side beside the shoreline.",
+        "Water occupies the left side beside the shoreline."
+      ],
+      "D": [
+        "Looking across the scene from left to right, sand comes before water.",
+        "Looking across the scene from left to right, water comes before sand."
+      ],
+      "E": [
+        "The sea occupies the right side of the shoreline view.",
+        "The sea occupies the left side of the shoreline view."
+      ],
+      "feedback": "beach (0.47), forest (0.05), agricultural (0.05)",
+      "tag": "saved",
+      "rng_a": 10053000,
+      "rng_b": 20053000,
+      "cohort": "independent282",
+      "native_ids": [
+        215,
+        239,
+        240,
+        238,
+        230
+      ],
+      "alt_ids": [
+        230,
+        238,
+        239,
+        240
+      ],
+      "panel": "118",
+      "gallery_index": 215,
+      "visible_alt_ids": [
+        230,
+        238,
+        240
+      ],
+      "source_record_sha256": "e3f0ed616ba5111122ecc584dab698dc4dd887c128d18d254dbef447f91c0229",
+      "initial_strict_slot": 0
+    },
+    {
+      "image": "805.tif",
+      "pair": "805-868",
+      "rgb_sha256": "eda6c9bcd39eb72b14a749c5f4b32151e2f6bd574f26fbb714066b625aa60135",
+      "side": 0,
+      "row": 642,
+      "split": "train",
+      "scene_id": 8,
+      "scene": "freeway",
+      "attribute": "freeway_color",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two curved  freeways closed to each other .",
+      "captions": [
+        "There are two curved  freeways closed to each other .",
+        "There are two curved  freeways closed to each other with some cars on the roads .",
+        "Two curved  freeways closed to each other with some cars on the roads .",
+        "Some cars are on the freeways .",
+        "There are some cars are on the freeways ."
+      ],
+      "A": [
+        "The freeway pavement is pale.",
+        "The freeway pavement is dark."
+      ],
+      "B": [
+        "The highway surface is light in color.",
+        "The highway surface is dark in color."
+      ],
+      "C": [
+        "The road lanes have a bright surface.",
+        "The road lanes have a dark surface."
+      ],
+      "D": [
+        "A light-colored highway surface is visible.",
+        "A dark-colored highway surface is visible."
+      ],
+      "E": [
+        "The highway has pale paving.",
+        "The highway has dark paving."
+      ],
+      "tag": "fresh",
+      "rng_a": 31642000,
+      "rng_b": 41642000,
+      "feedback": "freeway (0.36), overpass (0.19), intersection (0.05)",
+      "cohort": "independent282",
+      "native_ids": [
+        547,
+        548,
+        549,
+        545,
+        546
+      ],
+      "alt_ids": [
+        545,
+        546,
+        548,
+        549
+      ],
+      "panel": "118",
+      "gallery_index": 140,
+      "visible_alt_ids": [
+        545,
+        546,
+        548,
+        549
+      ],
+      "source_record_sha256": "f5e523f6d0fa3730781c59224a0c3f6cd9db01973e22c83104c739308edde434",
+      "initial_strict_slot": 1
+    },
+    {
+      "image": "814.tif",
+      "row": 651,
+      "split": "train",
+      "rgb_sha256": "face54c229120cd27697ddef388159b2cac6ff8b78d9511c4a4627504a222abf",
+      "pair": "878-814",
+      "attribute": "freeway_axis",
+      "side": 1,
+      "scene_id": 8,
+      "scene": "freeway",
+      "scene_query": "Scene: a freeway.",
+      "orig_query": "There are two straight freeways closed to each other .",
+      "captions": [
+        "There are two straight freeways closed to each other .",
+        "There are two straight freeways closed to each other with some cars on the roads .",
+        "Two straight freeways closed to each other with some cars on the roads .",
+        "Some cars are on the freeways .",
+        "There are some cars are on the freeways ."
+      ],
+      "A": [
+        "The freeway runs vertically.",
+        "The freeway runs horizontally."
+      ],
+      "B": [
+        "The freeway crosses from top to bottom.",
+        "The freeway crosses from left to right."
+      ],
+      "C": [
+        "The main highway spans the height of the view.",
+        "The main highway spans the width of the view."
+      ],
+      "D": [
+        "The highway lanes traverse the scene from its top to its bottom.",
+        "The highway lanes traverse the scene sideways."
+      ],
+      "E": [
+        "The main highway extends through the image from top to bottom.",
+        "The main highway extends across the image from side to side."
+      ],
+      "feedback": "freeway (0.29), overpass (0.22), intersection (0.06)",
+      "tag": "saved",
+      "rng_a": 10016000,
+      "rng_b": 20016000,
+      "cohort": "independent282",
+      "native_ids": [
+        542,
+        543,
+        544,
+        545,
+        546
+      ],
+      "alt_ids": [
+        543,
+        544,
+        545,
+        546
+      ],
+      "panel": "118",
+      "gallery_index": 135,
+      "visible_alt_ids": [
+        543,
+        545,
+        546
+      ],
+      "source_record_sha256": "cbafc067574ca0e5ee14645281e5b92351a82f0f095653891ea85ec1266e7aec",
+      "initial_strict_slot": 5
+    }
+  ]
+}

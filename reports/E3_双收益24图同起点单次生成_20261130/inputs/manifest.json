@@ -1,0 +1,68 @@
+{
+  "files": {
+    "rows.json": "e59254baf89c0693850dd80458e64d3a703a126151332fcd74845da5dd70d866",
+    "roster.json": "5f8ae39c28c2c0174af7487c819ea5ca1b70d5aa052e419e0d24d30d8c36d83b",
+    "gallery.npz": "967689f57a0ae0afcba009b59d2001b9d615cd084f394c7146e81bd761c12b18",
+    "prepare.py": "85a59c85db04ac63455a67c8f07924101fbc0a2f559c55dfd29fb2e3e5b30cf3"
+  },
+  "original_sources": {
+    "E3_固定问题自然八答的困难奖励验证_20261130/lock.json": "2027fc3e91e9605b9cb4883a51f8f1aa37e70e51a997d9ce83f8d1874000cfa1",
+    "E3_先验选答的双向召回对照_20261130/training_signal/screened_pairs.json": "a9611af89663d62074d117ec24be8d6793c8f773112c0e77926f09a6d06a41ae",
+    "E3_先验选答的双向召回对照_20261130/training_signal/screen_pairs.py": "b5e2162dd155ab0b2784e28fd41b0af1cdadc15cce98f13f9e144013927781bf",
+    "E3_先验选答的双向召回对照_20261130/independent/select_jointly.py": "281cf0b49696375ad37c783c68f2659b4766fbedeb3ad4be95b722574b835328",
+    "E3_先验选答的双向召回对照_20261130/select_and_evaluate.py": "8138a09ff6fb44bf8c11ea6e0d2263f9712b799b658a8a8e7d5a6c61a2e75d2a",
+    "E3_先验选答的双向召回对照_20261130/features/98.json": "22df95cc3c120d929ddbf2e3bd6f14ebfe37855a687ea2bf21da33f6ed5e692f",
+    "E3_固定问题自然八答的困难奖励验证_20261130/indices/trajectories_98.json": "cc862b6fbb045aaa696ebeb092cb8b1a8b8c5eab42a6d5445afb492475080acb",
+    "E3_固定问题自然八答的困难奖励验证_20261130/indices/scores_98.json": "b95eb73346eac14260f8f8440918ac1be5a6e96ca20ad69f0b7662fba1be4fa3",
+    "E3_双收益回答对的偏好训练_20261127/validation98/fresh98/inputs/rows.json": "4a0ed564d6c950edc0d38c1f262ad80782316352cfce93718029e3d1987008bd",
+    "E3_双收益回答对的偏好训练_20261127/validation98/fresh98/inputs/vectors.pt": "9d0024f2f1b47f8a3e42c109173ffc9e6ec2c92af5136f49e23fc8de9624ef31",
+    "E3_双收益回答对的偏好训练_20261127/validation98/fresh98/inputs/manifest.json": "18c46e1e979eacbaf4f1adb945b6505465b6cf81fc294dab6df51dd35efc86cd",
+    "E3_双收益回答对的偏好训练_20261127/validation98/fresh98/feedback_verified.json": "5f8d3e572e85868fcd22de41576ef333d8658700dd0c3418cea7c58735a997f6",
+    "E3_先验选答的双向召回对照_20261130/features/118.json": "3825c4b97b174fe628f5ee0eb13931bb9f2a2083e485ece2d88c81baaa5ca7db",
+    "E3_固定问题自然八答的困难奖励验证_20261130/indices/trajectories_118.json": "841649d8b28e0e9d48a1b606c73ed0c576b41a5c2e119a444b279d253e14095b",
+    "E3_固定问题自然八答的困难奖励验证_20261130/indices/scores_118.json": "cb7bbbb6940b858c22c3adb067e5f26e7bd84c61e5b487dfc40d85cbaadf54ab",
+    "E3_困难奖励跨图跨措辞校准_20261127/followup_pool/inputs/rows.json": "4957503e905dd80a89c9c4e3627ec6369b00f7d570814a1dfb77f405df615554",
+    "E3_困难奖励跨图跨措辞校准_20261127/followup_pool/inputs/vectors.pt": "b51bfc774a6fff34a628d38e8a97444baf606049ac2d64750e5dadb51293e953",
+    "E3_困难奖励跨图跨措辞校准_20261127/followup_pool/inputs/manifest.json": "1e8884015af159c27da0edaab06c0ef0695b8317ac126f2330b5f00cea072183",
+    "E3_困难奖励跨图跨措辞校准_20261127/followup_pool/feedback_verified.json": "5175276388db7ca04353949054c8091e4ca184690110fa5a3b6a7b9aeb88b488"
+  },
+  "adapter": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+  "query": "Describe the visible features of this remote sensing image.",
+  "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+  "train_arrow_sha256": "4dd3c7eed39d309ffba1e77066a7fffae7912768c0a01f18fb578f3e6e5f967f",
+  "bank_npz_sha256": "c9373bb5c33d5b02ae75f24c0c186cd8b1e055e419447e7138389a3bb3e4c7b1",
+  "exclusions": {
+    "210": {
+      "rgb_overlap_all_216": 0,
+      "rgb_overlap_selected_24": 0,
+      "source_sha256": "31e4052b7e612bfd4e3c44edc8a41fa3308d960c52d62c6dae0b3aac65ea613c"
+    },
+    "164": {
+      "rgb_overlap_all_216": 0,
+      "rgb_overlap_selected_24": 0,
+      "source_sha256": "939b67447d0de4cc6871cb4c7d6a51d1db7a3d4f02d8d0b613bcc087fd7620cc"
+    },
+    "110": {
+      "rgb_overlap_all_216": 0,
+      "rgb_overlap_selected_24": 0,
+      "source_sha256": "4e48cc7708a7e7733f9a13d3be6e6f952ec2301505a53946fa1279dc0898421a"
+    },
+    "66": {
+      "rgb_overlap_all_216": 0,
+      "rgb_overlap_selected_24": 0,
+      "source_sha256": "fdefd9266fe6d8f8347ba2970870c29d01fbc7891dc7c14c3a5f5b2259d576a8"
+    }
+  },
+  "visible_ids": 260,
+  "hidden_ids": 181,
+  "baseline_visible_mR_R1_I2T_R1_T2I": [
+    0.7255104463437797,
+    0.5046296296296297,
+    0.38846153846153847
+  ],
+  "same_draw_visible_mR_R1_I2T_R1_T2I": [
+    0.7350071225071225,
+    0.5138888888888888,
+    0.4
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "query": "Describe the visible features of this remote sensing image.",
+  "policies": {
+    "strict": {
+      "adapter": "41ce494494f57c0fcdc5cf3025002be5e60d4d20d46576a87953a5f402073e9c",
+      "proof": "554ae16a5337e805ea2cd4007771aedf1945caded6a12dd40df001df27cbc4e1",
+      "train": "5f8ae39c28c2c0174af7487c819ea5ca1b70d5aa052e419e0d24d30d8c36d83b",
+      "initial": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+      "steps": 24
+    },
+    "new": {
+      "adapter": "a24d0fd1bd70bad4320da9cc5d9c0337bce2b9d8ca28efe5c87b0f2b98d5f45c",
+      "proof": "d67a8c06cfc336190bd2be3e68cddb962ca0c7ffe21daadc9df8d1363dc6a34d",
+      "train": "5f8ae39c28c2c0174af7487c819ea5ca1b70d5aa052e419e0d24d30d8c36d83b",
+      "initial": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+      "steps": 24
+    }
+  },
+  "historical_manifest": "e292c519f9f81bb25510dbf49db1d7be3c4952f8cbef5b18d856b92b11c713af",
+  "score_inputs": {
+    "E3-2_UCM与RSITMD独立复验_20261124/results/ucm_text.pt": "d4ca08cf6df1834a698f2e206fd1b1357c79aeb5256dd83f711a7249370fdfef",
+    "E3_UCM多描述奖励同预算RFPO_20261124/inputs/panel.json": "17be4144ceee6a28fb3b1a4c80884ce467d016d6e0b8fe8ee45bacb8ae437989",
+    "E3_UCM多描述奖励同预算RFPO_20261124/records/text.pt": "87745ae4dad0c127073af1489c2461c4217ee823b8b6f92dd3cda85b4e62ce4c",
+    "E3-2_UCM与RSITMD独立复验_20261124/inputs/ucm.json": "31e4052b7e612bfd4e3c44edc8a41fa3308d960c52d62c6dae0b3aac65ea613c",
+    "E3_视觉细节复核与RFPO_20261127/extra164/inputs/rows.json": "939b67447d0de4cc6871cb4c7d6a51d1db7a3d4f02d8d0b613bcc087fd7620cc",
+    "E3_视觉细节复核与RFPO_20261127/extra164/inputs/texts.pt": "d9ff3891d5003dadb1adffd47c06cbd844eb1bee7508839299498cebf53c5436",
+    "E3_视觉细节复核与RFPO_20261127/evaluation/results/单次检索对照.json": "2649b8ea90b01c58382e392043efa8da2aaca5d5119747654540367cc44c3aba",
+    "E3_视觉细节复核与RFPO_20261127/extra164/summary.json": "6e5e8b34f383499253e10e8b11a5f1fab3ec7d5711ee0078d1ca5183a93551f4"
+  },
+  "training_lock": "94f8f8040cf037d2386b613888600398928b42af233220584fcf4213237a5d7a",
+  "roster": "2876e565789c40817cc3ff4dbab09a5be6057d64af2b1c63d76a6dd81b69d132",
+  "decoder": "2d32151dbc390478854da283b1b46f5e3a094290abefac9b82dbef678de24237",
+  "wrapper": "b6f1043be397c9a02572403086abeaea1aea0e7dcb73b0b3f2eeffcf0704c393"
+}

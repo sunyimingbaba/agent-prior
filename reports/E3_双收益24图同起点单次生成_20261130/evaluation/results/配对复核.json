@@ -1,0 +1,193 @@
+{
+  "observations_sha256": "5e67e27edfcc43bb748c821b05451ec9dfdfad083417272f84fb2abd9f08277a",
+  "official": {
+    "I2T_R1": {
+      "strict": 0.11945200302343159,
+      "new": 0.12761904761904763,
+      "delta": 0.008167044595616022,
+      "ci": [
+        -0.008738378684807256,
+        0.02527588813303099
+      ]
+    },
+    "I2T_R5": {
+      "strict": 0.4232161753590325,
+      "new": 0.4481746031746032,
+      "delta": 0.02495842781557068,
+      "ci": [
+        -0.008760676492819352,
+        0.05850368480725621
+      ]
+    },
+    "I2T_R10": {
+      "strict": 0.6648677248677248,
+      "new": 0.6791269841269841,
+      "delta": 0.01425925925925926,
+      "ci": [
+        -0.011244047619047617,
+        0.0410595238095237
+      ]
+    },
+    "T2I_R1": {
+      "strict": 0.13904761904761906,
+      "new": 0.14095238095238097,
+      "delta": 0.001904761904761908,
+      "ci": [
+        -0.01619047619047619,
+        0.019999999999999997
+      ]
+    },
+    "T2I_R5": {
+      "strict": 0.5095238095238095,
+      "new": 0.5266666666666666,
+      "delta": 0.017142857142857144,
+      "ci": [
+        -0.006666666666666667,
+        0.04190476190476191
+      ]
+    },
+    "T2I_R10": {
+      "strict": 0.8628571428571428,
+      "new": 0.8714285714285714,
+      "delta": 0.00857142857142857,
+      "ci": [
+        -0.005714285714285714,
+        0.02285714285714286
+      ]
+    },
+    "mR": {
+      "strict": 0.45316074577979343,
+      "new": 0.46566137566137566,
+      "delta": 0.012500629881582268,
+      "ci": [
+        0.0005422335600907075,
+        0.024194460191484
+      ]
+    }
+  },
+  "first106": {
+    "D": {
+      "strict": 0.5849056603773585,
+      "new": 0.5660377358490566,
+      "delta": -0.018867924528301886,
+      "ci": [
+        -0.04716981132075472,
+        0.0
+      ]
+    },
+    "E": {
+      "strict": 0.5754716981132075,
+      "new": 0.5566037735849056,
+      "delta": -0.018867924528301886,
+      "ci": [
+        -0.05660377358490566,
+        0.018867924528301886
+      ]
+    },
+    "DE": {
+      "strict": 0.5801886792452831,
+      "new": 0.5613207547169812,
+      "delta": -0.018867924528301886,
+      "ci": [
+        -0.04245283018867924,
+        0.0
+      ]
+    },
+    "mrr": {
+      "strict": 0.2713732165518618,
+      "new": 0.293026621911553,
+      "delta": 0.02165340535969121,
+      "ci": [
+        0.007069253694619998,
+        0.036638943196412546
+      ]
+    }
+  },
+  "detail_changes": {
+    "0_to_0": 88,
+    "0_to_1": 1,
+    "1_to_0": 5,
+    "1_to_1": 118
+  },
+  "question_changes": [
+    {
+      "image": "293.tif",
+      "pair": "293-291",
+      "wording": "D",
+      "gold_text": "Within the diamond there is a grass-covered patch around the mound.",
+      "attribute": "infield",
+      "training_attribute": false,
+      "strict": 1,
+      "new": 0
+    },
+    {
+      "image": "292.tif",
+      "pair": "294-292",
+      "wording": "E",
+      "gold_text": "The area inside the baseball diamond has a dirt center.",
+      "attribute": "infield",
+      "training_attribute": false,
+      "strict": 1,
+      "new": 0
+    },
+    {
+      "image": "298.tif",
+      "pair": "297-298",
+      "wording": "E",
+      "gold_text": "The area inside the baseball diamond has a dirt center.",
+      "attribute": "infield",
+      "training_attribute": false,
+      "strict": 1,
+      "new": 0
+    },
+    {
+      "image": "1493.tif",
+      "pair": "1496-1493",
+      "wording": "E",
+      "gold_text": "The upper road keeps a straight course across the scene.",
+      "attribute": "bridge_curve",
+      "training_attribute": false,
+      "strict": 0,
+      "new": 1
+    },
+    {
+      "image": "1697.tif",
+      "pair": "1697-1691",
+      "wording": "D",
+      "gold_text": "A vessel appears along the river channel.",
+      "attribute": "water_boat",
+      "training_attribute": false,
+      "strict": 1,
+      "new": 0
+    },
+    {
+      "image": "1992.tif",
+      "pair": "1992-1998",
+      "wording": "E",
+      "gold_text": "The circular tanks have a bright covered surface.",
+      "attribute": "basin_cover",
+      "training_attribute": false,
+      "strict": 1,
+      "new": 0
+    }
+  ],
+  "attribute_diagnostic": {
+    "same_attribute_id_as_training": {
+      "images": 18,
+      "questions": 36,
+      "strict_correct": 15,
+      "new_correct": 15
+    },
+    "other_attribute_id": {
+      "images": 88,
+      "questions": 176,
+      "strict_correct": 108,
+      "new_correct": 104
+    }
+  },
+  "detail_images": {
+    "-1": 5,
+    "0": 100,
+    "1": 1
+  }
+}

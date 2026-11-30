@@ -1,0 +1,68 @@
+{
+  "server_root": "/private/AGSE_E3_1_rebuild_20261112/joint_selected24_20261130",
+  "training_lock": "94f8f8040cf037d2386b613888600398928b42af233220584fcf4213237a5d7a",
+  "train_roster": "5f8ae39c28c2c0174af7487c819ea5ca1b70d5aa052e419e0d24d30d8c36d83b",
+  "train_gallery": "967689f57a0ae0afcba009b59d2001b9d615cd084f394c7146e81bd761c12b18",
+  "arms": {
+    "strict": {
+      "origin": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+      "assets": {
+        "adapter/adapter_model.safetensors": {
+          "sha256": "41ce494494f57c0fcdc5cf3025002be5e60d4d20d46576a87953a5f402073e9c",
+          "bytes": 380800528
+        },
+        "adapter/adapter_config.json": {
+          "sha256": "8d7e0ddc5e07fe7c5292fcfec66a50700382e5b568e271966c4c2651aef14528",
+          "bytes": 772
+        },
+        "resume.pt": {
+          "sha256": "16c59533c50bba2ab3d606ea709a269599d68a3bd8e5514e0ce35c8bff655f5f",
+          "bytes": 1143358276
+        },
+        "steps.json": {
+          "sha256": "432ac682e370a95f56d0f0043402fe050a35c0ffbafe83c8522e0111fc6b44fe",
+          "bytes": 119939
+        },
+        "complete.json": {
+          "sha256": "554ae16a5337e805ea2cd4007771aedf1945caded6a12dd40df001df27cbc4e1",
+          "bytes": 507
+        }
+      },
+      "training_groups": 24,
+      "official_images": 210,
+      "official_features": "75dc18efc6c455fc9d6b37b5e7c91d720ba5753dcdaa5f81d22addcc82e299a4",
+      "archive_sha256": "2ace8ccd80fa1fddf635b58d8610835cf73d818f6eb219461db66f9d8597fa73",
+      "relative_archive": "evaluation/archives/strict_official.tar.gz"
+    },
+    "new": {
+      "origin": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+      "assets": {
+        "adapter/adapter_model.safetensors": {
+          "sha256": "a24d0fd1bd70bad4320da9cc5d9c0337bce2b9d8ca28efe5c87b0f2b98d5f45c",
+          "bytes": 380800528
+        },
+        "adapter/adapter_config.json": {
+          "sha256": "8d7e0ddc5e07fe7c5292fcfec66a50700382e5b568e271966c4c2651aef14528",
+          "bytes": 772
+        },
+        "resume.pt": {
+          "sha256": "eb3280a0fb21212706eb13deb910d7c003304d7621a77766c7ffcee4afcfc5df",
+          "bytes": 1143358340
+        },
+        "steps.json": {
+          "sha256": "afc63b22274a84d17b828d7d69eb0f9458d6c5443a0ffb462ff29450720a3938",
+          "bytes": 119021
+        },
+        "complete.json": {
+          "sha256": "d67a8c06cfc336190bd2be3e68cddb962ca0c7ffe21daadc9df8d1363dc6a34d",
+          "bytes": 507
+        }
+      },
+      "training_groups": 24,
+      "official_images": 210,
+      "official_features": "9c180d453df3810503fc64bd30e8832fcbf0ba6182ef8cdd660b4f6329cf256f",
+      "archive_sha256": "bbe14ac1502d005d3d5547392f0db2023fac9295eb9574af8368b25965d922f7",
+      "relative_archive": "evaluation/archives/new_official.tar.gz"
+    }
+  }
+}
