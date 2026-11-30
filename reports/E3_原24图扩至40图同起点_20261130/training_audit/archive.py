@@ -11,7 +11,10 @@ def read(p):
 
 def sha(p):
     with p.open('rb') as stream:
-        return hashlib.file_digest(stream,'sha256').hexdigest()
+        digest=hashlib.sha256()
+        for block in iter(lambda:stream.read(4<<20),b''):
+            digest.update(block)
+        return digest.hexdigest()
 
 
 def inventory(stage):
