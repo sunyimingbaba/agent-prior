@@ -1,0 +1,107 @@
+--- first_round/training/run.py
++++ train.py
+@@ -1,15 +1,18 @@
+-"""Replay the historical answer-round R2 trainer with a separately logged, optional detail bonus."""
++"""Train only the proxy-rank R1 arm on the locked first-round protocol."""
++import hashlib
+ import os
+ import sys
+ from pathlib import Path
+ import subprocess
++FOLLOWUP = Path(__file__).resolve().parent
++STAGE = FOLLOWUP.parent / "first_round"
++sys.path.insert(0, str(STAGE/"training"))
+ from common import QUERY, pixels, tensor_sha
+ from batch import generate,signature
+ 
+ import numpy as np
+ import torch
+ 
+-STAGE = Path(__file__).resolve().parents[1]
+ HIST = STAGE.parents[1] / "second_answer_5090_20261124"
+ POOL = STAGE.parents[1] / "aftertool_joint_pool_20261127"
+ CAL = STAGE.parents[1] / "hard_reward_calibration_20261127"
+@@ -20,7 +23,7 @@
+ from detail_reward import graded_bonus
+ 
+ SEED, ARM = sys.argv[1:]
+-assert SEED in ("a","b") and ARM in ("strict","r2")
++assert SEED in ("a","b") and ARM == "r1"
+ SOURCE = HIST if SEED == "a" else HIST/"repeat"
+ sys.path.insert(0, str(SOURCE/"code"))
+ from train import sequence_logp, matched_scores, G, r_format, policy
+@@ -68,14 +71,15 @@
+     assert len(cases) == lock["n"] and 2 <= len(cases) <= 24
+     assert len(set(r["rgb_sha256"] for r in cases)) == len(cases)
+     assert cases == sorted(cases,key=lambda r:r["rgb_sha256"])
+-    out = STAGE/"models"/f"{SEED}_{ARM}"
++    out = FOLLOWUP/"models"/f"{SEED}_{ARM}"
+     out.mkdir(parents=True,exist_ok=True)
+     arm_lock_path = STAGE/"inputs/train_lock.json"
+     arm_lock = read(arm_lock_path)
+     assert arm_lock["pool_lock"] == sha(lock_path)
+     assert all(sha(STAGE/f)==h for f,h in arm_lock["files"].items())
+     assert sha(CAL/"code/reward.py")==arm_lock["redistribution"]
+-    lock_hash=sha(arm_lock_path)
++    assert start == arm_lock["starts"][SEED]
++    lock_hash=hashlib.sha256((sha(arm_lock_path)+sha(Path(__file__))).encode()).hexdigest()
+     assert sha(roster_path) == arm_lock["roster"]
+     if (out/"complete.json").exists():
+         cp=read(out/"complete.json")
+@@ -107,7 +111,7 @@
+         for j,case in enumerate(cases):
+             if j<len(log):
+                 continue
+-            seed = {"a":231000000,"b":241000000}[SEED] + j*1000
++            seed = arm_lock["seed_schedule"][SEED] + j*1000
+             image=pixels(images,case)
+             raw_ref=reference_dir/(case["image"]+".pt")
+             ctx_hash=sha(raw_ref)
+@@ -123,7 +127,8 @@
+             ranks=[r["rank"] for r in rows]
+             margins=[r["margin"] for r in rows]
+             assert len(ranks) == G and min(ranks) >= 0 and np.isfinite(margins).all()
+-            native=matched_scores(margins,1/(1+np.asarray(ranks)))
++            proxy = 1/(1+np.asarray(ranks))
++            native=matched_scores(margins,proxy)
+             hard=np.array([r["hard_margins"] for r in rows])
+             weak=hard.min(axis=1)
+             correct=(hard>0).sum(axis=1)
+@@ -137,9 +142,10 @@
+             r3=fmt+updated
+             adv2=advantages(r2)
+             adv3=advantages(r3)
+-            adv=adv2 if ARM=="r2" else adv3
++            r1 = fmt + proxy
++            adv = advantages(r1)
+             actions=signature(raw["actions"])
+-            if ARM=="strict" and j==0:
++            if j==0:
+                 counterpart_dir=STAGE/"models"/(SEED+"_r2")
+                 counterpart=read(counterpart_dir/"steps.json")[0]
+                 other_path=counterpart_dir/"trajectories"/(case["image"]+".pt")
+@@ -147,12 +153,15 @@
+                 other=torch.load(other_path,map_location="cpu",weights_only=True)
+                 assert all(torch.equal(a,b) for a,b in zip(raw["context_ids"],other["context_ids"]))
+                 assert raw["context_batch_sizes"]==other["context_batch_sizes"] and torch.equal(raw["terminal_hidden"],other["terminal_hidden"])
++                assert len(raw["actions"]) == len(other["actions"]) == G
++                assert len(raw["context_ids"]) == len(other["context_ids"])
+                 assert actions==counterpart["actions"] and (rr,ranks,margins,hard.tolist(),fmt,native.tolist())==(
+                     counterpart["other_caption_rr"],counterpart["proxy_rank"],counterpart["native_margin"],
+                     counterpart["hard"],counterpart["format"],counterpart["retrieval"])
+                 for first,second in zip(raw["actions"],other["actions"]):
+                     for turn_a,turn_b in zip(first,second):
+                         assert all(torch.equal(a,b) for a,b in zip(turn_a["support"],turn_b["support"]))
++                dump(out/"first_group_parity.json", dict(reference=sha(other_path), reference_steps=sha(counterpart_dir/"steps.json"), candidates=G, image=case["image"], ranks=ranks, format=fmt, r1=r1.tolist()))
+                 del other
+             optim.zero_grad(set_to_none=True)
+             errors=[]
+@@ -171,7 +180,7 @@
+             temp.replace(state_file)
+             log.append(dict(step=j+1,trajectory=sha(state_file),context=ctx_hash,query=QUERY,image=case["image"],row=case["row"],seed=seed,proxy_rank=ranks,
+                             native_margin=margins,format=fmt,retrieval=native.tolist(),hard=hard.tolist(),bonus=bonus.tolist(),
+-                            r2=r2.tolist(),r3=r3.tolist(),adv2=adv2.tolist(),adv3=adv3.tolist(),advantage=adv.tolist(),
++                            r1=r1.tolist(),r2=r2.tolist(),r3=r3.tolist(),adv2=adv2.tolist(),adv3=adv3.tolist(),advantage=adv.tolist(),
+                             other_caption_rr=[r["other_caption_rr"] for r in rows],norm=norm,actions=actions,replayed_tokens=len(errors),
+                             replay_mean_abs_logp_difference=float(np.mean(errors)) if errors else 0.,
+                             replay_max_abs_logp_difference=max(errors,default=0.)))
