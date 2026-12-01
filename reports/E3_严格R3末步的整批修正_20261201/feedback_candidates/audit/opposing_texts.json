@@ -1,0 +1,191 @@
+{
+  "all_slot_categories": {
+    "readable_answer": 82,
+    "direct_eos": 166,
+    "role_noise": 69,
+    "other": 2,
+    "readable_plain": 1
+  },
+  "post_feedback_categories": {
+    "readable_answer": 82,
+    "role_noise": 62,
+    "other": 2,
+    "readable_plain": 1
+  },
+  "opposing_preferences": [],
+  "special_cases": [
+    {
+      "image": "606.tif",
+      "pair": "654-606",
+      "attribute": "street_axis",
+      "condition": "clean_eos_dual",
+      "selected": [
+        3
+      ],
+      "clean_rank": [
+        3
+      ],
+      "all_rank": [
+        2,
+        3,
+        7
+      ],
+      "slots": [
+        {
+          "slot": 2,
+          "category": "role_noise",
+          "body": "该遥感图像显示的是密集的城市住宅区，有明显的人工建筑结构，如房屋屋顶和街道布局。建筑物特征包括平顶和带有深色覆盖物的屋顶。总体上，图像中的建筑物紧密排列在一起，形成了一幅典型的城市住宅区域景观。查询文本提到",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>该遥感图像显示的是密集的城市住宅区，有明显的人工建筑结构，如房屋屋顶和街道布局。建筑物特征包括平顶和带有深色覆盖物的屋顶。总体上，图像中的建筑物紧密排列在一起，形成了一幅典型的城市住宅区域景观。查询文本提到"
+          ],
+          "lens": [
+            5,
+            64
+          ],
+          "first_noise": false,
+          "cap64": true,
+          "delta_mR_pp": 0.050813008130079496,
+          "delta_correct": 1
+        },
+        {
+          "slot": 3,
+          "category": "readable_answer",
+          "body": "这张遥感图像显示了一个密集的住宅区，建筑物紧密排布，这是典型的郊区环境。",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>这张遥感图像显示了一个密集的住宅区，建筑物紧密排布，这是典型的郊区环境。</answer>"
+          ],
+          "lens": [
+            5,
+            27
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.050813008130079496,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "category": "role_noise",
+          "body": "This遥感图像显示了一片密集的住宅区和部分街区，建筑物排列紧密，呈现出标准的城市房屋结构。然而无法在提供的信息中直接确认港口或特定类型的船舶，需要更详细的描述才行。",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>This遥感图像显示了一片密集的住宅区和部分街区，建筑物排列紧密，呈现出标准的城市房屋结构。然而无法在提供的信息中直接确认港口或特定类型的船舶，需要更详细的描述才行。"
+          ],
+          "lens": [
+            5,
+            49
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.050813008130079496,
+          "delta_correct": 0
+        }
+      ]
+    },
+    {
+      "image": "1532.tif",
+      "pair": "1532-1501",
+      "attribute": "parking_fill",
+      "condition": "clean_eos_dual",
+      "selected": [
+        0,
+        5
+      ],
+      "clean_rank": [
+        0,
+        5
+      ],
+      "all_rank": [
+        0,
+        5
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "category": "readable_answer",
+          "body": "这张遥感图像主要显示了停车场，停车场内停满了车辆，排列成规则的行列。此外，还可以看到停车场周围的道路，可能包括交汇点和其他附近的建筑物或结构的部分外观。没有明显可见的船舶或海水特征。",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>这张遥感图像主要显示了停车场，停车场内停满了车辆，排列成规则的行列。此外，还可以看到停车场周围的道路，可能包括交汇点和其他附近的建筑物或结构的部分外观。没有明显可见的船舶或海水特征。</answer>"
+          ],
+          "lens": [
+            5,
+            56
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.2884422362742223,
+          "delta_correct": 2
+        },
+        {
+          "slot": 5,
+          "category": "readable_answer",
+          "body": "This remote sensing image shows a parking lot filled with parked automobiles in an orderly manner, with roads intersecting and other land use not clearly distinguished.",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>This remote sensing image shows a parking lot filled with parked automobiles in an orderly manner, with roads intersecting and other land use not clearly distinguished.</answer>"
+          ],
+          "lens": [
+            5,
+            34
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.2884422362742223,
+          "delta_correct": 2
+        }
+      ]
+    },
+    {
+      "image": "1719.tif",
+      "pair": "1719-1733",
+      "attribute": "runway_number",
+      "condition": "unfiltered_strict",
+      "selected": [
+        2
+      ],
+      "clean_rank": [
+        3
+      ],
+      "all_rank": [
+        3
+      ],
+      "slots": [
+        {
+          "slot": 2,
+          "category": "role_noise",
+          "body": ".imgur",
+          "texts": [
+            "<|im_start|>\n<|im_start|>.imgur"
+          ],
+          "lens": [
+            5
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.28229448961156756,
+          "delta_correct": 1
+        },
+        {
+          "slot": 3,
+          "category": "readable_answer",
+          "body": "该遥感图像显示了机场跑道和一些地面植被，飞机残骸部分可见在图像的左侧。",
+          "texts": [
+            "<tool_call>scene_classify",
+            "<answer>该遥感图像显示了机场跑道和一些地面植被，飞机残骸部分可见在图像的左侧。</answer>"
+          ],
+          "lens": [
+            5,
+            29
+          ],
+          "first_noise": false,
+          "cap64": false,
+          "delta_mR_pp": 0.35851400180669235,
+          "delta_correct": -1
+        }
+      ]
+    }
+  ]
+}
