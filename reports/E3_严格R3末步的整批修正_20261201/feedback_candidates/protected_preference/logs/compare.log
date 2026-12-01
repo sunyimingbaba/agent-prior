@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/private/AGSE_E3_1_rebuild_20261112/protected_preference40_20261201/training/compare.py", line 56, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/private/AGSE_E3_1_rebuild_20261112/protected_preference40_20261201/training/compare.py", line 36, in main
+    assert checks[a]["step_l2"]==distances[a+"-strict"]["l2"] and checks[a]["changed_tensors"]==distances[a+"-strict"]["changed_tensors"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

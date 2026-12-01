@@ -1,0 +1,183 @@
+{
+  "sha256": {
+    "rank": "bcbcbb54031e2cc53dbba5b13e37c08f630ef682e45c2cd0eaeabf6a124160b9",
+    "protected": "21b0767ee7a4b3a16ddf8dcc20c4a978501a85c6a1e507f4fff994a69c7d9fa9",
+    "strict": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266"
+  },
+  "distance": {
+    "rank-strict": {
+      "l2": 0.22994128805739505,
+      "changed_tensors": 584,
+      "difference_from_online_l2": 8.326672684688674e-17
+    },
+    "protected-strict": {
+      "l2": 0.1645462490424255,
+      "changed_tensors": 584,
+      "difference_from_online_l2": -2.7755575615628914e-17
+    },
+    "protected-rank": {
+      "l2": 0.37549150569752787,
+      "changed_tensors": 584
+    }
+  },
+  "unique_decode_source": {
+    "rank": "rank",
+    "protected": "protected"
+  },
+  "pairs": [
+    {
+      "image": "1424.tif",
+      "kind": "reversal",
+      "slots": [
+        5,
+        0
+      ],
+      "reference_rank_oriented_gap": -82.47855013608932,
+      "rank": {
+        "rank_oriented_shift": 3.008727252483368,
+        "own_preference_shift": 3.008727252483368,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -2.5093751400709152,
+        "own_preference_shift": 2.5093751400709152,
+        "learned_direction": true
+      }
+    },
+    {
+      "image": "874.tif",
+      "kind": "reversal",
+      "slots": [
+        1,
+        0
+      ],
+      "reference_rank_oriented_gap": -86.86350899934769,
+      "rank": {
+        "rank_oriented_shift": 2.434022545814514,
+        "own_preference_shift": 2.434022545814514,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -1.8781625255942345,
+        "own_preference_shift": 1.8781625255942345,
+        "learned_direction": true
+      }
+    },
+    {
+      "image": "1719.tif",
+      "kind": "reversal",
+      "slots": [
+        3,
+        0
+      ],
+      "reference_rank_oriented_gap": -47.63497903943062,
+      "rank": {
+        "rank_oriented_shift": 2.5192112028598785,
+        "own_preference_shift": 2.5192112028598785,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -1.8663248270750046,
+        "own_preference_shift": 1.8663248270750046,
+        "learned_direction": true
+      }
+    },
+    {
+      "image": "805.tif",
+      "kind": "reversal",
+      "slots": [
+        3,
+        1
+      ],
+      "reference_rank_oriented_gap": -59.229185312986374,
+      "rank": {
+        "rank_oriented_shift": 1.862896591424942,
+        "own_preference_shift": 1.862896591424942,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -2.3313093110919,
+        "own_preference_shift": 2.3313093110919,
+        "learned_direction": true
+      }
+    },
+    {
+      "image": "1733.tif",
+      "kind": "anchor",
+      "slots": [
+        0,
+        1
+      ],
+      "reference_rank_oriented_gap": -69.77950248122215,
+      "rank": {
+        "rank_oriented_shift": 2.0746667683124542,
+        "own_preference_shift": 2.0746667683124542,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -0.46660105139017105,
+        "own_preference_shift": -0.46660105139017105,
+        "learned_direction": false
+      }
+    },
+    {
+      "image": "234.tif",
+      "kind": "anchor",
+      "slots": [
+        7,
+        3
+      ],
+      "reference_rank_oriented_gap": -15.325439751148224,
+      "rank": {
+        "rank_oriented_shift": 1.339967429637909,
+        "own_preference_shift": 1.339967429637909,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -0.7678100988268852,
+        "own_preference_shift": -0.7678100988268852,
+        "learned_direction": false
+      }
+    },
+    {
+      "image": "1137.tif",
+      "kind": "anchor",
+      "slots": [
+        1,
+        6
+      ],
+      "reference_rank_oriented_gap": -62.021416783332825,
+      "rank": {
+        "rank_oriented_shift": 2.044106125831604,
+        "own_preference_shift": 2.044106125831604,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -0.7087569683790207,
+        "own_preference_shift": -0.7087569683790207,
+        "learned_direction": false
+      }
+    },
+    {
+      "image": "1012.tif",
+      "kind": "anchor",
+      "slots": [
+        1,
+        0
+      ],
+      "reference_rank_oriented_gap": -65.07154440879822,
+      "rank": {
+        "rank_oriented_shift": 1.0521894693374634,
+        "own_preference_shift": 1.0521894693374634,
+        "learned_direction": true
+      },
+      "protected": {
+        "rank_oriented_shift": -0.7758640572428703,
+        "own_preference_shift": -0.7758640572428703,
+        "learned_direction": false
+      }
+    }
+  ],
+  "reversals": 4,
+  "anchors": 4
+}

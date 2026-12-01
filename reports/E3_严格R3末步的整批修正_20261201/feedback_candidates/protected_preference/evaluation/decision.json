@@ -1,0 +1,44 @@
+{
+  "pass_to_formal": false,
+  "formal_new_decodes": [],
+  "criterion": {
+    "mR": {
+      "mean": -0.010809523809523816,
+      "ci": [
+        -0.018367063492063497,
+        -0.003256613756613762
+      ]
+    },
+    "DE": {
+      "mean": -0.005,
+      "ci": [
+        -0.02,
+        0.01
+      ]
+    },
+    "wrong_to_right": 4,
+    "right_to_wrong": 6,
+    "net_correct": -2
+  },
+  "ablation": {
+    "mR": {
+      "mean": 0.020570601851851854,
+      "ci": [
+        -0.006546804728835983,
+        0.04958426339285713
+      ]
+    },
+    "DE": {
+      "mean": -0.005,
+      "ci": [
+        -0.0375,
+        0.03
+      ]
+    },
+    "wrong_to_right": 16,
+    "right_to_wrong": 18,
+    "net_correct": -2
+  },
+  "protocol": "d6a0c4f76ddeeada3e596db839a21f7c4ba97176f781b5bdb2a281f5d94a1bd6",
+  "summary": "3ecc23c744d33e84fa9b1bf2cb4aaea7e88760c2ef0a9e5bb013e283c47bc0c8"
+}

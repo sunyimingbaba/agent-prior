@@ -1,0 +1,45 @@
+{
+  "images": 8,
+  "paths": 16,
+  "rounds": 24,
+  "generated_tokens": 395,
+  "independent_selector_paths_prefixes_pixels_equal": true,
+  "arms": {
+    "rank": {
+      "optimizer_steps_per_tensor": {
+        "8": 584
+      },
+      "weight_tensors_equal": 584,
+      "checkpoint_sha256": "8bfc87eae33fdee7295f84a62ace4956d0fbdbe89cb569c1ba9ad567a2187286",
+      "all_step_dpo_scalars": true,
+      "forms": {
+        "reversal": {
+          "total": 4,
+          "own_gap_increased": 4
+        },
+        "anchor": {
+          "total": 4,
+          "own_gap_increased": 4
+        }
+      }
+    },
+    "protected": {
+      "optimizer_steps_per_tensor": {
+        "8": 584
+      },
+      "weight_tensors_equal": 584,
+      "checkpoint_sha256": "48349429cfb00c8e36b5f8faf4f290b576f9600977145706fedc8d71afde1521",
+      "all_step_dpo_scalars": true,
+      "forms": {
+        "reversal": {
+          "total": 4,
+          "own_gap_increased": 4
+        },
+        "anchor": {
+          "total": 4,
+          "own_gap_increased": 0
+        }
+      }
+    }
+  }
+}
