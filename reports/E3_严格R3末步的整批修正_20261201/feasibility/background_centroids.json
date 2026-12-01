@@ -1,0 +1,105 @@
+{
+  "protocol": "6791e782c7c09482ba50c23401e7316e50dbe4a61dea8084ba49a5550283ccec",
+  "train_images": 40,
+  "label_both": 34,
+  "label_beneficial": 13,
+  "source_other_images": 176,
+  "with_eos": 176,
+  "with_both": 155,
+  "retained_after_caption_filter": 106,
+  "no_pixel_overlap": true,
+  "primary_both": {
+    "applied": 67,
+    "unobserved": 0,
+    "recalls": {
+      "I2T_R1": {
+        "before": 0.3473684210526316,
+        "after": 0.30526315789473685,
+        "delta_pp": -4.210526315789476
+      },
+      "I2T_R5": {
+        "before": 0.6842105263157895,
+        "after": 0.6210526315789474,
+        "delta_pp": -6.315789473684208
+      },
+      "I2T_R10": {
+        "before": 0.9263157894736842,
+        "after": 0.8736842105263158,
+        "delta_pp": -5.263157894736836
+      },
+      "T2I_R1": {
+        "before": 0.36875,
+        "after": 0.3625,
+        "delta_pp": -0.6250000000000033
+      },
+      "T2I_R5": {
+        "before": 0.84375,
+        "after": 0.84375,
+        "delta_pp": 0.0
+      },
+      "T2I_R10": {
+        "before": 0.9625,
+        "after": 0.98125,
+        "delta_pp": 1.8749999999999933
+      }
+    },
+    "details": {
+      "before": 100,
+      "after": 96,
+      "gains": 8,
+      "losses": 12
+    },
+    "images": 95,
+    "captions": 160,
+    "mr_before": 0.6888157894736843,
+    "mr_after": 0.6645833333333333,
+    "delta_mr_pp": -2.4232456140350886
+  },
+  "supplemental": {
+    "applied": 67,
+    "unobserved": 6,
+    "recalls": {
+      "I2T_R1": {
+        "before": 0.3490566037735849,
+        "after": 0.32075471698113206,
+        "delta_pp": -2.8301886792452824
+      },
+      "I2T_R5": {
+        "before": 0.7075471698113207,
+        "after": 0.6415094339622641,
+        "delta_pp": -6.6037735849056585
+      },
+      "I2T_R10": {
+        "before": 0.9150943396226415,
+        "after": 0.8679245283018868,
+        "delta_pp": -4.716981132075471
+      },
+      "T2I_R1": {
+        "before": 0.37058823529411766,
+        "after": 0.3588235294117647,
+        "delta_pp": -1.1764705882352955
+      },
+      "T2I_R5": {
+        "before": 0.8352941176470589,
+        "after": 0.8117647058823529,
+        "delta_pp": -2.352941176470591
+      },
+      "T2I_R10": {
+        "before": 0.9529411764705882,
+        "after": 0.9705882352941176,
+        "delta_pp": 1.764705882352946
+      }
+    },
+    "details": {
+      "before": 113,
+      "after": 109,
+      "gains": 8,
+      "losses": 12
+    },
+    "images": 106,
+    "captions": 170,
+    "mr_before": 0.6884202737698853,
+    "mr_after": 0.6618941916389197,
+    "delta_mr_pp": -2.6526082130965585
+  }
+}

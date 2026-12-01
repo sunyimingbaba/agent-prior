@@ -1,0 +1,87 @@
+{
+  "interpretation": "Training-label-dependent post-hoc action selection on the same 40 focal images; not a deployable router or an optimum.",
+  "criterion": "Select every single replacement with exact bidirectional mR delta >= 0 and A/B count delta >= 0 and at least one strict increase. Recompute joint changes in the full 216 x 656 gallery.",
+  "ties": "Exact rational hypergeometric tie-breaking for all six recalls; no rounding used in selection.",
+  "roster": "6cf8949caf0755c02096bc6fb2bcbab21ae6ae83ec1ffc5bf19d81947120c4f5",
+  "source_visuals": "e5a19ded1931c636c62a4187f1e47f0e3736b8f6c4b521ef7e22f183dcff5099",
+  "source_per_image": "0a177ffb587e6d9331e05148598c37dc72b3309e25b2eb85b2b7668b886873c6",
+  "shape": [
+    216,
+    656
+  ],
+  "selected": [
+    {
+      "index": 11,
+      "image": "1670.tif",
+      "single_delta_mR_pp": 0.0257201646090535,
+      "single_delta_AB": 0
+    },
+    {
+      "index": 16,
+      "image": "1473.tif",
+      "single_delta_mR_pp": 0.05112666867409415,
+      "single_delta_AB": 0
+    },
+    {
+      "index": 21,
+      "image": "1604.tif",
+      "single_delta_mR_pp": 0.030864197530864196,
+      "single_delta_AB": 0
+    },
+    {
+      "index": 22,
+      "image": "1602.tif",
+      "single_delta_mR_pp": 0.0948509485094851,
+      "single_delta_AB": 1
+    },
+    {
+      "index": 23,
+      "image": "345.tif",
+      "single_delta_mR_pp": 0.06064103850915053,
+      "single_delta_AB": 0
+    },
+    {
+      "index": 24,
+      "image": "1146.tif",
+      "single_delta_mR_pp": 0.0,
+      "single_delta_AB": 1
+    },
+    {
+      "index": 28,
+      "image": "606.tif",
+      "single_delta_mR_pp": 0.0,
+      "single_delta_AB": 1
+    },
+    {
+      "index": 34,
+      "image": "868.tif",
+      "single_delta_mR_pp": 0.10162601626016261,
+      "single_delta_AB": 1
+    }
+  ],
+  "number_selected": 8,
+  "reference_and_posthoc": {
+    "all_direct": {
+      "mR": 0.4382249825063647,
+      "mR_exact": "14493840731/33073971840",
+      "delta_mR_pp": 0.0,
+      "AB_correct": 45,
+      "both_images_correct": 7
+    },
+    "all_tool": {
+      "mR": 0.4292521998773039,
+      "mR_exact": "14197075171/33073971840",
+      "delta_mR_pp": -0.8972782629060859,
+      "AB_correct": 41,
+      "both_images_correct": 4
+    },
+    "posthoc": {
+      "mR": 0.44212733788794323,
+      "mR_exact": "14622907123/33073971840",
+      "delta_mR_pp": 0.3902355381578507,
+      "AB_correct": 49,
+      "both_images_correct": 11
+    }
+  },
+  "additional_generation": 0
+}
