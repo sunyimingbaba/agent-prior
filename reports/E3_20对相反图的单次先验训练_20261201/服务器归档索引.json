@@ -1,0 +1,83 @@
+{
+  "batches": {
+    "rank_a": {
+      "adapter": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/batches/a/models/rank/adapter/adapter_model.safetensors",
+      "sha256": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+      "training_index": "batches/a/rank_audit.json",
+      "training_index_sha256": "7b724e1753fcf84b738e41ebb4313624e9330498d377070e772db3d3317c3aa5",
+      "decoder_archives": {
+        "decode/outputs/rank/110": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/rank/archives/rank_110.tar.gz",
+          "archive_sha256": "7e5f85e39e6549a15d162b29cf14b4b812c70f271904f58c91fa2257bdeb9dc5",
+          "images": 110,
+          "adapter": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+          "bytes": 1367850
+        },
+        "decode/outputs/rank/24": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/rank/archives/rank_24.tar.gz",
+          "archive_sha256": "6a64c46f1c58e648de5225deece8c6ca5ee75e3090a388a724fbac7d95bf0c5b",
+          "images": 24,
+          "adapter": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+          "bytes": 301292
+        },
+        "decode/outputs/rank/66": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/rank/archives/rank_66.tar.gz",
+          "archive_sha256": "830f064ee65dd44504afc1fa8586dd0dbecfdeb7bc9a69bff44f7c0e17869d7f",
+          "images": 66,
+          "adapter": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+          "bytes": 820481
+        },
+        "fit/outputs/rank": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/rank/archives/rank_fit.tar.gz",
+          "archive_sha256": "5d6b20cb8600044c649bb4f8677b8ac1f4da7de754260657b7191374e72dc83e",
+          "images": 40,
+          "adapter": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+          "bytes": 500006
+        }
+      }
+    },
+    "pair_a": {
+      "adapter": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/batches/a/models/pair/adapter/adapter_model.safetensors",
+      "sha256": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+      "training_index": "batches/a/pair_audit.json",
+      "training_index_sha256": "c877b1e34c7f9fb0ee7481fb54a57eb5827a1d9c0c6594cbddb965cde9b283fb",
+      "decoder_archives": {
+        "decode/outputs/pair/110": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/pair/archives/pair_110.tar.gz",
+          "archive_sha256": "e90a185e73d39aa92249eb6b57736c54379161de91fef681b1bf83ebc7b7a2ac",
+          "images": 110,
+          "adapter": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+          "bytes": 1367801
+        },
+        "decode/outputs/pair/24": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/pair/archives/pair_24.tar.gz",
+          "archive_sha256": "ad10042286ffe756aa08c2398296852fba73bd94b6a0e5c4a901cd992dbb05cb",
+          "images": 24,
+          "adapter": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+          "bytes": 301317
+        },
+        "decode/outputs/pair/66": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/pair/archives/pair_66.tar.gz",
+          "archive_sha256": "2f3fc0013f3a0b7e4ee0f02463aaa9659a2b7f4d8d37dba0a412d26c3f7e37be",
+          "images": 66,
+          "adapter": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+          "bytes": 819986
+        },
+        "fit/outputs/pair": {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/decode/runs/a/pair/archives/pair_fit.tar.gz",
+          "archive_sha256": "f137012cff86204c368c5455f36c4a1dacaba22faaedf2933ac9980a081ee1e6",
+          "images": 40,
+          "adapter": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+          "bytes": 499740
+        }
+      }
+    }
+  },
+  "remote_verified_digests": 18,
+  "report_package": {
+    "archive": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/report_archives/cb5f22040c54427f1a0cee744ae0fae4384c3378c4aa470c7138b1e3a4cdf3c7.tar.gz",
+    "sha256": "cb5f22040c54427f1a0cee744ae0fae4384c3378c4aa470c7138b1e3a4cdf3c7",
+    "bytes": 70377,
+    "members": 44
+  }
+}

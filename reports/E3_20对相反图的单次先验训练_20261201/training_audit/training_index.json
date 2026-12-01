@@ -1,0 +1,53 @@
+{
+  "arms": {
+    "rank": {
+      "complete_hash": "9b571c399148c7412d95a38c2e211a29f0d074e257b2d36f5e692d4efb9765f5",
+      "adapter_sha256": "b1d491b6883cae81ba64a92566d99e3eb65043506396b26b08cb909af2fefbae",
+      "steps_sha256": "07602ef1ee09cc3ede869a123089a5fff766c84b88d37342e54b95b6d631c98e",
+      "optimizer_and_trajectories_index": "7b724e1753fcf84b738e41ebb4313624e9330498d377070e772db3d3317c3aa5",
+      "optimizer_verification": "119f4b197079cddf8f793a4335890b5b51d77069462c923c02923f07fb5f0051",
+      "indexed_files": 126,
+      "updates": 20,
+      "unique_images": 40,
+      "identical_lora_tensors": 584,
+      "adamw_steps": {
+        "20": 584
+      },
+      "nonzero_aux": 20,
+      "exact_hidden_replay": 40,
+      "one_token_eos": 40,
+      "tool_calls": 0,
+      "maximum_direction_error": 1.4155343563970746e-15
+    },
+    "pair": {
+      "complete_hash": "d29ce291f1b84add3c1438a03ca9330f924292ec1478565f947748beac4ce67b",
+      "adapter_sha256": "4d229a4261402bda2732694bf5a303255bbc8b8fa6f426ebd20c8fbef36da4df",
+      "steps_sha256": "b3731b9d3d9ed0f414292aae170569fe01ee656b9b7d6192739580b44ab96930",
+      "optimizer_and_trajectories_index": "c877b1e34c7f9fb0ee7481fb54a57eb5827a1d9c0c6594cbddb965cde9b283fb",
+      "optimizer_verification": "a52b1f5dfba15d566c701af52754e3264b2d3414efb6e90367fa9ff936518a70",
+      "indexed_files": 126,
+      "updates": 20,
+      "unique_images": 40,
+      "identical_lora_tensors": 584,
+      "adamw_steps": {
+        "20": 584
+      },
+      "nonzero_aux": 20,
+      "exact_hidden_replay": 40,
+      "one_token_eos": 40,
+      "tool_calls": 0,
+      "maximum_direction_error": 1.4849232954361469e-15
+    }
+  },
+  "first_pair": "1719-1733",
+  "same_first_pair_trajectories_reward_and_actual_greedy": true,
+  "first_before_weights": "8937d58db8b0939d18d592fd3a69c3af02476c4720191625011ce00a35e338c7",
+  "first_rfpo_gradient_sha256": "ab21c708b35506a9868d7e35b434fa6ff6a08f93c8de5905c27973ad677852b8",
+  "training_lock": "c1ecbfa881c3ef9168030c14325b5ba80f21cdc5627bbcc89b89f1567741dce8",
+  "calibration": "e3f7fe4743ebec6704715e168a88c30951ffd3949846954a8ffe232ebf2a91ce",
+  "verification_sources": {
+    "paired_index.py": "d1cabf2104d9f22bc75a1a25f6d8a7563bf960a086ac09d9186745589faf725e",
+    "verify.py": "a35083ff4c0b842ea105f9cdd965c9d7df0a4c216aca0e5f413c0fdcb14a44fa",
+    "verify_optimizer.py": "d9f221b80f95b0e4767e8eab3d74b81aabfecd928381a68701d869a53e4cb97c"
+  }
+}

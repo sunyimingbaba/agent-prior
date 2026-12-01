@@ -1,0 +1,56 @@
+{
+  "preregistration": "5578291501ecf8dc4e3a991d5f64b2a3a6e1ca002c3370ce38037fd2935cc3d6",
+  "native_text_bank": "5c0dcbba85f01c5a60ee68d0bbcd61911e49d2d575c3645e6b9c432eedc2af63",
+  "arms": [
+    "rank",
+    "pair"
+  ],
+  "pairs": "00c937527ab5c82e2d6c4ed0993f6d9af638f6e972c8e825581f51b093d58da9",
+  "calibration": "e3f7fe4743ebec6704715e168a88c30951ffd3949846954a8ffe232ebf2a91ce",
+  "fixed_gallery": [
+    216,
+    260
+  ],
+  "cutoffs": [
+    1,
+    5,
+    10
+  ],
+  "inputs": "e9ba68e2092b90fa2d41ef3c875f3f74dc27d2103f6617da29b5ca93594379d7",
+  "adapter": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+  "sources": {
+    "/private/AGSE_E3_1_rebuild_20261112/image_only_candidates_20261130/lock.json": "2027fc3e91e9605b9cb4883a51f8f1aa37e70e51a997d9ce83f8d1874000cfa1",
+    "/private/AGSE_E3_1_rebuild_20261112/image_only_pair_reward_20261128/first_round/inputs/train_lock.json": "9267e0551168cc52cd806fe4d11f9627e9a3ff53e9e5b999a9eb327242cd1eab",
+    "/private/AGSE_E3_1_rebuild_20261112/hard_reward_calibration_20261127/code/reward.py": "15fec79a7235585cbd0060ab2f1333694a8bb56f75ebf8873dd86bed4dfd9b2c",
+    "/private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/initial.json": "4faf975f7146118ae505e2a604b4fe738ae1477c8a3280d70111847615ba7793",
+    "/private/AGSE_E3_1_rebuild_20261112/aftertool_joint_pool_20261127/training/train_lock.json": "d9bde40ed7bd6ddbea2ae5356964b15b1e1da2aec53d9690ae3dc03bad7c55df",
+    "/private/AGSE_E3_1_rebuild_20261112/joint_answer_pairs_20261127/fresh98/feedback_verified.json": "5f8d3e572e85868fcd22de41576ef333d8658700dd0c3418cea7c58735a997f6",
+    "/private/AGSE_E3_1_rebuild_20261112/hard_reward_calibration_20261127/followup_pool/feedback_verified.json": "5175276388db7ca04353949054c8091e4ca184690110fa5a3b6a7b9aeb88b488",
+    "/private/AGSE_E3_1_rebuild_20261112/joint_answer_pairs_20261127/fresh98/inputs/manifest.json": "18c46e1e979eacbaf4f1adb945b6505465b6cf81fc294dab6df51dd35efc86cd",
+    "/private/AGSE_E3_1_rebuild_20261112/hard_reward_calibration_20261127/followup_pool/inputs/manifest.json": "1e8884015af159c27da0edaab06c0ef0695b8317ac126f2330b5f00cea072183",
+    "/private/AGSE_E3_1_rebuild_20261112/image_only_candidates_20261130/records/98/complete.json": "cc862b6fbb045aaa696ebeb092cb8b1a8b8c5eab42a6d5445afb492475080acb",
+    "/private/AGSE_E3_1_rebuild_20261112/image_only_candidates_20261130/records/118/complete.json": "841649d8b28e0e9d48a1b606c73ed0c576b41a5c2e119a444b279d253e14095b",
+    "/private/AGSE_E3_1_rebuild_20261112/multicap_rfpo_20261124/code/prefixes.py": "a789aedba7da932b49e393972b579f9e011b2fcd00f1c47b7481889c0c12c87d",
+    "/private/AGSE_E3_1_rebuild_20261112/soft_guard_20261125/code/head_data.py": "86473423a1f12524ca6c27979b8559aaa29b64f3b2a02b5f0d76b99afbf6eda8",
+    "/private/AGSE_E3_1_rebuild_20261112/source_transfer_2h_20261125/scratch/export/cup_native_trace.pt": "fafb860c45a7bc5d99ef7c835d13f5793c631cdf85faafddc3622be722b77f16",
+    "/private/AGSE_E3_1_rebuild_20261112/dual_input_rfpo_20261126/code/model_run.py": "218be7a1daf921b01f23d65a76976b8c5847f8564f0f0870f94a12bf93cbf3b4"
+  },
+  "code": {
+    "bind.py": "4e26aa01dd1231f22e0201c0a0715450f1eebed6b75448a391b0ae41bfa6487a",
+    "rank_directions.py": "d6268169167d9c2cc63d15dd18b13086e6703caab7e8fcd5d4d4a915e29a55a7",
+    "queue.sh": "34ff4b47e5295845d59fbde58756eef7d88c89ed5f7dbb42cb17b952ed523ff4",
+    "margin.py": "82bc69932debd05498a2e5e966655863072286676e6bd9904453097fc3d74718",
+    "run.py": "9c71fdd21335ff4aa52bcada8d6d2bc037c2cc97feff3628ada21564e3c77825",
+    "evaluate.py": "0687326bd6d431f0c00e550ee86a84149c1dc2fa677a013e1b4ef46cab7cb7c3",
+    "reader.py": "19b4f406b5da50ef8a64c6263e1cdca1039c63f8a2a900468943a3075bc094ae"
+  },
+  "query": "Describe the visible features of this remote sensing image.",
+  "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+  "seed_bases": [
+    231000000
+  ],
+  "temperature": 0.02,
+  "initial_norm_ratio": 0.25,
+  "optimizer": "AdamW",
+  "lr": 5e-06
+}
