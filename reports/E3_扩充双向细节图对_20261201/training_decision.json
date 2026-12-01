@@ -1,0 +1,60 @@
+{
+  "initial": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266",
+  "baseline": "4805e806eacf821b3f80a2ff0e05edaa2c58adca456ea8ad85199dfa0474836a",
+  "arms": {
+    "rank": {
+      "accepted": true,
+      "adapter": "/private/AGSE_E3_1_rebuild_20261112/e3_bidirectional_pairs216_20261201/batches/a/models/rank/adapter",
+      "sha256": "677976eb8813751af98b23fc3c2043743e36de11300337bdba5433a16a933fd5",
+      "multiplier": 4.0,
+      "trials": [
+        {
+          "name": "training/rank_4",
+          "multiplier": 4.0,
+          "actual": 0.08104980722598262,
+          "accepted": true,
+          "mR": 0.4014318958191385,
+          "ab": 241,
+          "all_four": 12
+        }
+      ]
+    },
+    "joint": {
+      "accepted": false,
+      "adapter": "/private/AGSE_E3_1_rebuild_20261112/joint_extended40_20261130/models/strict/adapter",
+      "sha256": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266",
+      "multiplier": 0.0,
+      "trials": [
+        {
+          "name": "training/joint_4",
+          "multiplier": 4.0,
+          "actual": 0.08104980723823248,
+          "accepted": false,
+          "mR": 0.4032064378149994,
+          "ab": 239,
+          "all_four": 12
+        },
+        {
+          "name": "training/joint_2",
+          "multiplier": 2.0,
+          "actual": 0.040524903637676704,
+          "accepted": false,
+          "mR": 0.3986599207614249,
+          "ab": 241,
+          "all_four": 10
+        },
+        {
+          "name": "training/joint_1",
+          "multiplier": 1.0,
+          "actual": 0.02026245185295061,
+          "accepted": false,
+          "mR": 0.3979355441393519,
+          "ab": 244,
+          "all_four": 11
+        }
+      ]
+    }
+  },
+  "lock": "3e6326792c7c47ac3e91b77580f6647ee2cbd67ceb9a2fc241cd4ee282f23ee4",
+  "reuse_if_equal": false
+}

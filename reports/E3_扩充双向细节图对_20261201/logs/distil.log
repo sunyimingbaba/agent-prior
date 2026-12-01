@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.57s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.45s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.40s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.37s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.01s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.19s/it]
+已加载 LoRA 适配器: /private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/R0/adapter
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+The tokenizer you are loading from '/private/AGSE_E1_20261110/legacy/assets/models/Qwen2.5-VL-7B-Instruct' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e.  This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+/private/AGSE_E1_20261110/e1_prior_compat_20261111/venv/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py:1171: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is /private/AGSE_E3_1_rebuild_20261112/multicap_rfpo_20261124/scratch/cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /home/conda/feedstock_root/build_artifacts/libtorch_1772176447874/work/aten/src/ATen/native/cuda/jit_utils.cpp:1487.)
+  split_sizes = (image_grid_thw.prod(-1) // self.visual.spatial_merge_size**2).tolist()
+distil/rank_8 24
+distil/rank_8 48
+distil/rank_8 72
+distil/rank_8 96
+distil/rank_8 120
+distil/rank_8 144
+distil/rank_8 168
+distil/rank_8 192
+distil/rank_8 216
+teacher rank 8.0 0.0428562443764016 0.42224811971660675 230 13 False
+distil/rank_4 24
+distil/rank_4 48
+distil/rank_4 72
+distil/rank_4 96
+distil/rank_4 120
+distil/rank_4 144
+distil/rank_4 168
+distil/rank_4 192
+distil/rank_4 216
+teacher rank 4.0 0.024500652083318666 0.4114251598153383 238 12 False
+distil/rank_2 24
+distil/rank_2 48
+distil/rank_2 72
+distil/rank_2 96
+distil/rank_2 120
+distil/rank_2 144
+distil/rank_2 168
+distil/rank_2 192
+distil/rank_2 216
+teacher rank 2.0 0.020844675830691155 0.4027516989625641 238 13 False
+Traceback (most recent call last):
+  File "/private/AGSE_E3_1_rebuild_20261112/e3_bidirectional_pairs216_20261201/code/distill.py", line 90, in <module>
+    main()
+    ~~~~^^
+  File "/private/AGSE_E3_1_rebuild_20261112/e3_bidirectional_pairs216_20261201/code/distill.py", line 49, in main
+    raw=train.gradient(startup,gradient,arm)
+  File "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/training/full.py", line 128, in gradient
+    assert torch.equal(item["replay"], item["hidden"]), (row["image"],info)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('1733.tif', {'relative_hidden_error': 0.04710560664534569, 'replay_cosine': 0.9988997578620911, 'tokens': 1, 'tool_calls': 0, 'hidden_grad_norm': 5.5001532928145025e-06})
