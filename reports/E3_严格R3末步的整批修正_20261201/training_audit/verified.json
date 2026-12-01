@@ -1,0 +1,28 @@
+{
+  "evaluated_snapshots": [
+    "start",
+    "rank_1",
+    "joint_1",
+    "joint_half",
+    "joint_quarter"
+  ],
+  "images_per_snapshot": 40,
+  "full_gallery": [
+    216,
+    260
+  ],
+  "grad_tensors": 584,
+  "exact_vjp_terminal_checks": 80,
+  "metrics_numpy_verified": true,
+  "arms": {
+    "rank": {
+      "trials": 1,
+      "adapter_verified": true,
+      "weight_reconstruction": "all 584 exact"
+    },
+    "joint": {
+      "trials": 3,
+      "adapter_verified": true
+    }
+  }
+}

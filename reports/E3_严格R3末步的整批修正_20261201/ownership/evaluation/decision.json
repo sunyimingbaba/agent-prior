@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "rank": {
+      "training_accepted": true,
+      "passed": false,
+      "mR": {
+        "mean": -0.006898148148148149,
+        "ci": [
+          -0.011259259259259257,
+          -0.0028611111111111137
+        ]
+      },
+      "DE": {
+        "mean": -0.0075,
+        "ci": [
+          -0.0175,
+          0.0
+        ]
+      },
+      "wrong_to_right": 0,
+      "right_to_wrong": 3,
+      "net_correct": -3
+    },
+    "joint": {
+      "training_accepted": false,
+      "passed": false,
+      "mR": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "DE": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "net_correct": 0
+    }
+  },
+  "pass_to_formal": false,
+  "formal_new_decodes": [],
+  "tolerance": 1e-12,
+  "report": "720ee1b64b4d7608ce076f3ee7551548e3becd9080c1d269cbd119e53a974e4d",
+  "protocol": "1baf67d533850212b893bebc54181019f057b5a4bf50ed5ae1ac4a052f52fe4a"
+}

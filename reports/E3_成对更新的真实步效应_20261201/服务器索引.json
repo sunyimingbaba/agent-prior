@@ -1,0 +1,124 @@
+{
+  "remote": "/private/AGSE_E3_1_rebuild_20261112/paired_step_effect_20261201",
+  "files": {
+    "code/branches.py": {
+      "bytes": 7520,
+      "sha256": "399802db6a3b3659fd3671251d3cf201d034726a36dbefdbfc2804336f955450"
+    },
+    "code/branches.sh": {
+      "bytes": 598,
+      "sha256": "0a1a75888c2f97e59c42469ec1be1feea768a4c14227ea7669d83022aa17048a"
+    },
+    "code/index.py": {
+      "bytes": 1210,
+      "sha256": "08ed5bd6aec886e095c5ba93ecaa3c838cd3e978a73f93a72730f9aca6ffc3b4"
+    },
+    "code/replay.py": {
+      "bytes": 8211,
+      "sha256": "a3e08ab60e8c3ed615e525dfc514b7305b1e7a15b6d4a845fd6cfdd56e865f11"
+    },
+    "code/replay.sh": {
+      "bytes": 430,
+      "sha256": "734cf316a88e5657038801e373fe2f81df63fda415d539c436ca570fa6c8bce1"
+    },
+    "code/verify.py": {
+      "bytes": 3614,
+      "sha256": "bb990836875960090c44ec2d071ee8e2e7e56552f8c26a01972a1b39f4f163c9"
+    },
+    "predictions/aux_only.pt": {
+      "bytes": 39941,
+      "sha256": "1dff1e9370aefec2ac94c71909d58117a47ae2bd83e423b31f2ba696a87eea70"
+    },
+    "predictions/before.pt": {
+      "bytes": 39921,
+      "sha256": "0fb8ad7630194292e2ec3aa800a54717ab57e216465d52914d05106842caeeff"
+    },
+    "predictions/combined.pt": {
+      "bytes": 39941,
+      "sha256": "4b2e3a9f97d3c20b78ea161ba426560561dfc20b124d8c3b39b322117a615bb8"
+    },
+    "predictions/combined_clear_first_moment.pt": {
+      "bytes": 40195,
+      "sha256": "319f5bbbb1954dffe3f8997023bea5d6c9d4cf64eedc4d07554debeaf46e95df"
+    },
+    "predictions/combined_fresh_adam.pt": {
+      "bytes": 40115,
+      "sha256": "773ab145624603024085dcf173124ccd43b8a4958531e81ed98b015fe20b70a5"
+    },
+    "predictions/rfpo_only.pt": {
+      "bytes": 39951,
+      "sha256": "545b75b7b67ad3ae3c300d4be517d308882601fd5735f60bcd9d5d14b2a44457"
+    },
+    "predictions/sgd_aux_ascent_0.0625.pt": {
+      "bytes": 40135,
+      "sha256": "43f167496a2c5f9d1acfc300c8f583588ea3731850239eb794ec980c729af9ae"
+    },
+    "predictions/sgd_aux_ascent_0.25.pt": {
+      "bytes": 40115,
+      "sha256": "2e0c6d43ca5d3301950c5cd9f5e7d82ff8ac387f177d41340ad5a679f811a90a"
+    },
+    "predictions/sgd_aux_descent_0.0625.pt": {
+      "bytes": 40145,
+      "sha256": "922e3bd04246672adf460b81ef2b992c8456ae6486ab8bfa78da1c938d2c821c"
+    },
+    "predictions/sgd_aux_descent_0.25.pt": {
+      "bytes": 40125,
+      "sha256": "1f0f2c2ff172aba278d5cae4740211f8115582371c40c9d6cfccfc36bdcb7f5b"
+    },
+    "results/before_precision.json": {
+      "bytes": 135,
+      "sha256": "8370b2c9457c10610e2265e6c06c1d915e6b1f50f408babbbeda0dc8725e1e93"
+    },
+    "results/branches.json": {
+      "bytes": 14546,
+      "sha256": "35281d96f50cb79e78f621fa15bf7c2446ac63cdd06fd213fe4930a8d17b5a99"
+    },
+    "results/independent.json": {
+      "bytes": 2948,
+      "sha256": "efc284d15e8f4197b2868c1fdd6d8254763bd2618cef5e80782d4689c556f6e1"
+    },
+    "results/reconstruction.json": {
+      "bytes": 512,
+      "sha256": "de9b2714b59992742cf217203471380c4e22b7ccc438d08077c2fa0600498c32"
+    },
+    "results/replay_steps.json": {
+      "bytes": 7136,
+      "sha256": "d0ba21d312b3120b58e0f4b272679e1d5e6d1b10345572229c29446d6c1184d5"
+    },
+    "state19.pt": {
+      "bytes": 1142859369,
+      "sha256": "b4f3afc0226dd9968bcfcd97d377ceb8d3f8a9924b68a850ccb27c58052822e6"
+    },
+    "末步归因.md": {
+      "bytes": 3628,
+      "sha256": "6abab90382b7131fd19c0f097228751a0182413ffdffc822b1e6d1b6ce2d9e37"
+    },
+    "诊断口径.md": {
+      "bytes": 1740,
+      "sha256": "0a318b9fd97ca05cfa1cb78f20e05174ac1d606b3e81bf68a8f86c3cfcc602e9"
+    }
+  },
+  "original_train": "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201",
+  "sources": {
+    "batches/a/models/pair/complete.json": {
+      "bytes": 746,
+      "sha256": "d29ce291f1b84add3c1438a03ca9330f924292ec1478565f947748beac4ce67b"
+    },
+    "batches/a/models/pair/steps.json": {
+      "bytes": 256089,
+      "sha256": "b3731b9d3d9ed0f414292aae170569fe01ee656b9b7d6192739580b44ab96930"
+    },
+    "batches/a/pair_audit.json": {
+      "bytes": 28921,
+      "sha256": "c877b1e34c7f9fb0ee7481fb54a57eb5827a1d9c0c6594cbddb965cde9b283fb"
+    },
+    "decode/runs/a/pair/records/pair/fit/features.pt": {
+      "bytes": 125168,
+      "sha256": "1663172fe91d6769a1632f6d563275fd0c80aac8b9c7758d913129e486b8325a"
+    },
+    "training_lock.json": {
+      "bytes": 4019,
+      "sha256": "c1ecbfa881c3ef9168030c14325b5ba80f21cdc5627bbcc89b89f1567741dce8"
+    }
+  }
+}

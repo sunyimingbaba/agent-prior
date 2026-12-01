@@ -1,0 +1,16 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.54s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.43s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.38s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.36s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.01s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.18s/it]
+已加载 LoRA 适配器: /private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/R0/adapter
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+The tokenizer you are loading from '/private/AGSE_E1_20261110/legacy/assets/models/Qwen2.5-VL-7B-Instruct' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e.  This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+/private/AGSE_E1_20261110/e1_prior_compat_20261111/venv/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py:1171: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is /private/AGSE_E3_1_rebuild_20261112/multicap_rfpo_20261124/scratch/cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /home/conda/feedstock_root/build_artifacts/libtorch_1772176447874/work/aten/src/ATen/native/cuda/jit_utils.cpp:1487.)
+  split_sizes = (image_grid_thw.prod(-1) // self.visual.spatial_merge_size**2).tolist()
+rank_1 {'rank_loss': 0.9156950117313893, 'detail_loss': 1.055673910201905, 'mR': 0.43812837505880875, 'ab_correct': 44, 'pair_wordings_correct': 7, 'decoded_tokens_histogram': {1: 40}}
+rank_half {'rank_loss': 0.9165783372848262, 'detail_loss': 1.0519348044606935, 'mR': 0.4383824400994592, 'ab_correct': 44, 'pair_wordings_correct': 7, 'decoded_tokens_histogram': {1: 40}}
+/private/AGSE_E1_20261110/e1_prior_compat_20261111/venv/lib/python3.13/site-packages/peft/utils/save_and_load.py:154: UserWarning: Could not find a config file in /private/AGSE_E1_20261110/legacy/assets/models/Qwen2.5-VL-7B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+rank accepted True multiplier 0.5
+joint_1 {'rank_loss': 0.9162549601057193, 'detail_loss': 1.0429169199019672, 'mR': 0.4392443792744065, 'ab_correct': 43, 'pair_wordings_correct': 7, 'decoded_tokens_histogram': {1: 40}}
+joint_half {'rank_loss': 0.91659342620848, 'detail_loss': 1.0477210951200673, 'mR': 0.4392443792744065, 'ab_correct': 44, 'pair_wordings_correct': 7, 'decoded_tokens_histogram': {1: 40}}
+joint_quarter {'rank_loss': 0.9170470039504381, 'detail_loss': 1.0438050017625728, 'mR': 0.43872683937678536, 'ab_correct': 44, 'pair_wordings_correct': 7, 'decoded_tokens_histogram': {1: 40}}
+joint accepted False multiplier 0.0

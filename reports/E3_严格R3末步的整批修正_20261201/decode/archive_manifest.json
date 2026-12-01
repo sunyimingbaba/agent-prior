@@ -1,0 +1,73 @@
+{
+  "inputs": {
+    "rank": {
+      "reused": false,
+      "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca",
+      "roster": "14e2b05d27f9a8c375978e2b19e88658291e4722dedb49123ed1d784f2786aae",
+      "archives": {
+        "110": {
+          "images": 110,
+          "files": 112,
+          "features": "646f8722f9f1a1dc216b7c1cd56478ca3c40344e1cb4fbd86b12822a1c1d2dcc",
+          "completion": "413f4f7af362083e882a56f42e61826539d01cb7ad65f67f324e7e86fe8c3c19",
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_110.tar.gz",
+          "archive_sha256": "210f2ad6e6174620a3d79b23feffd28d2a9c40d6c23b3e2455dc2630373fbccb",
+          "bytes": 1367788,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca",
+          "total_tool_calls": 0,
+          "image_tool_calls": 0,
+          "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+          "first_input_token_hashes": {
+            "86854f7db13f34b84b5c7dc446d060f44c1c5b3c70b9b0f07153c65b32c87b95": 110
+          }
+        },
+        "66": {
+          "images": 66,
+          "files": 68,
+          "features": "c1edf087aefaa9ebd266a3467279dd41671b044c0a520fd435ef9baed8bbf667",
+          "completion": "a1a2f2259b64b14ce8f798e9cb64a2b7e5a8fe20a629145cabc1cd51a3105d1c",
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_66.tar.gz",
+          "archive_sha256": "a27945ca19b39871989581b8370b54784bfd120337ff090c0671e48cdfce1efd",
+          "bytes": 819904,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca",
+          "total_tool_calls": 0,
+          "image_tool_calls": 0,
+          "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+          "first_input_token_hashes": {
+            "86854f7db13f34b84b5c7dc446d060f44c1c5b3c70b9b0f07153c65b32c87b95": 66
+          }
+        },
+        "24": {
+          "images": 24,
+          "files": 26,
+          "features": "890e3cc3c05ba525f00455ca3c7a9b91893d9f7c5bf58ad8dbd61319daa0d675",
+          "completion": "3fcb02f9742841bfcb5692e531df3320fe8e32b23e876c733aa50a45d0b2821b",
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_24.tar.gz",
+          "archive_sha256": "06d1b5287ff6111ea1be78e6fb3cec1c97bdfaca0ebc9c993c8e9216f7eb1c6a",
+          "bytes": 301206,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca",
+          "total_tool_calls": 0,
+          "image_tool_calls": 0,
+          "template": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+          "first_input_token_hashes": {
+            "86854f7db13f34b84b5c7dc446d060f44c1c5b3c70b9b0f07153c65b32c87b95": 24
+          }
+        }
+      }
+    },
+    "joint": {
+      "reused": true,
+      "adapter": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266"
+    }
+  },
+  "heldout_decodes": 200,
+  "training_decision": "5ef36186450583ab69fd59172ca99338a094781349896a96f257f8ca92077893",
+  "remote_verified_sha256": {
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_110.tar.gz": "210f2ad6e6174620a3d79b23feffd28d2a9c40d6c23b3e2455dc2630373fbccb",
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_66.tar.gz": "a27945ca19b39871989581b8370b54784bfd120337ff090c0671e48cdfce1efd",
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_24.tar.gz": "06d1b5287ff6111ea1be78e6fb3cec1c97bdfaca0ebc9c993c8e9216f7eb1c6a",
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/batches/a/models/rank/adapter/adapter_model.safetensors": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca",
+    "/private/AGSE_E3_1_rebuild_20261112/joint_extended40_20261130/models/strict/adapter/adapter_model.safetensors": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266",
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/training_decision.json": "5ef36186450583ab69fd59172ca99338a094781349896a96f257f8ca92077893"
+  }
+}

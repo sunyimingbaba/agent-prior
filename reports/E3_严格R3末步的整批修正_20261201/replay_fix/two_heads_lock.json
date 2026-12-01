@@ -1,0 +1,5 @@
+{
+  "resume_sha256": "b0f831e7aa73a337dd0352476f8bb2906fdbb9527a99fce0053e2a73243b1518",
+  "timestamp_utc": "2026-12-01T03:27:26.138413+00:00",
+  "cause": "A warmed TorchScript instance retains cached execution plans during an optimized_execution(False) block. Use independent frozen cold and hot deserializations of exactly the same CUP weights and verify all 80 outputs bitwise before training."
+}

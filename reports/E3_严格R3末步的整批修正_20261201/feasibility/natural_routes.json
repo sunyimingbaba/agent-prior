@@ -1,0 +1,159 @@
+{
+  "train": {
+    "all_eight": {
+      "images": 40,
+      "opportunity_single_row": 16,
+      "switched": 14,
+      "mr_before": 0.8324074074074074,
+      "mr_after": 0.8763888888888888,
+      "correct_before": 43,
+      "correct_after": 49,
+      "questions": 80
+    },
+    "two_paths": {
+      "images": 40,
+      "opportunity_single_row": 13,
+      "switched": 13,
+      "mr_before": 0.8324074074074074,
+      "mr_after": 0.8740740740740741,
+      "correct_before": 43,
+      "correct_after": 47,
+      "questions": 80
+    }
+  },
+  "coverage": {
+    "train": {
+      "total": 40,
+      "with_direct": 40,
+      "with_both": 34,
+      "mean_unique": 3.65
+    },
+    "other": {
+      "total": 176,
+      "with_direct": 176,
+      "with_both": 155,
+      "mean_unique": 3.4488636363636362
+    }
+  },
+  "train_pair_crossfit": {
+    "always_tool_if_observed": {
+      "images": 40,
+      "switched": 34,
+      "mr_before": 0.8324074074074074,
+      "mr_after": 0.8495370370370369,
+      "delta_mr_pp": 1.7129629629629495,
+      "correct_before": 43,
+      "correct_after": 40,
+      "correct_delta": -3,
+      "gain_questions": 7,
+      "lost_questions": 10
+    },
+    "nearest": {
+      "images": 40,
+      "switched": 7,
+      "mr_before": 0.8324074074074074,
+      "mr_after": 0.8523148148148149,
+      "delta_mr_pp": 1.9907407407407485,
+      "correct_before": 43,
+      "correct_after": 40,
+      "correct_delta": -3,
+      "gain_questions": 1,
+      "lost_questions": 4
+    },
+    "attempted_unobserved": 2,
+    "captions": 90
+  },
+  "disjoint_reward_remaining": {
+    "always_tool_if_observed": {
+      "images": 106,
+      "switched": 95,
+      "mr_before": 0.6884202737698853,
+      "mr_after": 0.6532556418793932,
+      "delta_mr_pp": -3.5164631890492126,
+      "correct_before": 113,
+      "correct_after": 108,
+      "correct_delta": -5,
+      "gain_questions": 11,
+      "lost_questions": 16
+    },
+    "nearest": {
+      "images": 106,
+      "switched": 43,
+      "mr_before": 0.6884202737698853,
+      "mr_after": 0.6524972253052165,
+      "delta_mr_pp": -3.592304846466887,
+      "correct_before": 113,
+      "correct_after": 113,
+      "correct_delta": 0,
+      "gain_questions": 7,
+      "lost_questions": 7
+    },
+    "attempted_unobserved": 5,
+    "captions": 170
+  },
+  "disjoint_fully_observed": {
+    "always_tool_if_observed": {
+      "images": 95,
+      "switched": 95,
+      "mr_before": 0.6888157894736843,
+      "mr_after": 0.6593201754385966,
+      "delta_mr_pp": -2.9495614035087714,
+      "correct_before": 100,
+      "correct_after": 95,
+      "correct_delta": -5,
+      "gain_questions": 11,
+      "lost_questions": 16
+    },
+    "nearest": {
+      "images": 95,
+      "switched": 43,
+      "mr_before": 0.6888157894736843,
+      "mr_after": 0.6556469298245614,
+      "delta_mr_pp": -3.316885964912286,
+      "correct_before": 100,
+      "correct_after": 100,
+      "correct_delta": 0,
+      "gain_questions": 7,
+      "lost_questions": 7
+    },
+    "attempted_unobserved": 0,
+    "captions": 160
+  },
+  "strict_selected_path": {
+    "canonical_tool": 6,
+    "eos": 19,
+    "other": 15
+  },
+  "source_hashes": {
+    "98": {
+      "candidate_vectors": "fc564256a9dcd9e2aa38ad2cb6cd3695d9eb1ab88dcaf591d91a4c03ba39e7a8",
+      "raw_index": "cc862b6fbb045aaa696ebeb092cb8b1a8b8c5eab42a6d5445afb492475080acb",
+      "detail_vectors": "9d0024f2f1b47f8a3e42c109173ffc9e6ec2c92af5136f49e23fc8de9624ef31"
+    },
+    "118": {
+      "candidate_vectors": "55f8d3543f832d7c64262b43ab1be89bc0e5d83ecf59fc398cee8b5f1f8a30c4",
+      "raw_index": "841649d8b28e0e9d48a1b606c73ed0c576b41a5c2e119a444b279d253e14095b",
+      "detail_vectors": "b51bfc774a6fff34a628d38e8a97444baf606049ac2d64750e5dadb51293e953"
+    }
+  },
+  "train_roster_sha256": "6cf8949caf0755c02096bc6fb2bcbab21ae6ae83ec1ffc5bf19d81947120c4f5",
+  "raw_routes": {
+    "direct": [
+      [
+        151645
+      ]
+    ],
+    "tool": [
+      [
+        151657,
+        22483,
+        4790,
+        1437,
+        151645
+      ],
+      [
+        151645
+      ]
+    ]
+  }
+}
