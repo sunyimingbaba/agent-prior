@@ -1,0 +1,409 @@
+{
+  "source": "273544e7267974eaa2739059db0091c9bf07f927a083936ef8c34e3bb11f3883",
+  "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "traces": [
+    {
+      "image": "368.tif",
+      "attribute": "surf",
+      "feedback": "beach (0.45), agricultural (0.08), chaparral (0.07)",
+      "pair": "368-353",
+      "slot": 5,
+      "delta_mr": 0.0,
+      "delta_correct": 2,
+      "rank_top": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0027137910267991394,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0027137910267991394,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0027137910267991394,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "983904c330dc80e53a3db4c8ce4e55a3d12f3cf1ce16a01f36380ed9367fed18",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_end|>"
+      ],
+      "canonical": true
+    },
+    {
+      "image": "1620.tif",
+      "attribute": "river_bank",
+      "feedback": "river (0.42), forest (0.07), overpass (0.05)",
+      "pair": "1620-1679",
+      "slot": 1,
+      "delta_mr": 0.0008167720566094605,
+      "delta_correct": 2,
+      "rank_top": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0013568955133995697,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0013568955133995697,
+          "delta_correct": 1
+        }
+      ],
+      "source_sha": "5f86c782355433b1e9469f4827dfc23784dc34656e74b2ffc6014e605823400d",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151657,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          97028,
+          59151,
+          37945,
+          101275,
+          87752,
+          53481,
+          5122,
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n \u81ea\u52a8\u751f\u6210\u7ed3\u679c\uff0c\u8bf7\u53c2\u8003\u4ee5\u4e0b\u63cf\u8ff0\uff1a<|im_end|>"
+      ],
+      "canonical": false
+    },
+    {
+      "image": "1449.tif",
+      "attribute": "bridge_axis",
+      "feedback": "overpass (0.41), freeway (0.24), intersection (0.07)",
+      "pair": "1435-1449",
+      "slot": 5,
+      "delta_mr": 0.0,
+      "delta_correct": 1,
+      "rank_top": [
+        {
+          "slot": 4,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "95c1166e9999402bf39d2e837e26aa0dcebbfa6a23ab49728641beb085fe854c",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151644,
+          151644,
+          198,
+          18724,
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+      ],
+      "canonical": false
+    },
+    {
+      "image": "1455.tif",
+      "attribute": "bridge_axis",
+      "feedback": "overpass (0.37), freeway (0.18), intersection (0.14)",
+      "pair": "1451-1455",
+      "slot": 0,
+      "delta_mr": 0.0020419301415237068,
+      "delta_correct": 1,
+      "rank_top": [
+        {
+          "slot": 1,
+          "delta_mr": 0.0020513399578441227,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "36d9ef2d0e76c500e1d986d3f40abfc0bf5c98ce3b9a720626cec227753a31ee",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151644,
+          151644,
+          198,
+          18724,
+          198,
+          27,
+          1382,
+          29,
+          11892,
+          3117,
+          320,
+          15,
+          13,
+          16,
+          17,
+          701,
+          5636,
+          320,
+          15,
+          13,
+          16,
+          16,
+          701,
+          14164,
+          320,
+          15,
+          13,
+          15,
+          24,
+          12533,
+          1382,
+          397,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion\n<result>highway (0.12), road (0.11), bridge (0.09)</result>\n<|im_start|>\n<|im_start|>\n<|im_start|><|im_end|>"
+      ],
+      "canonical": false
+    },
+    {
+      "image": "246.tif",
+      "attribute": "infield",
+      "feedback": "baseball diamond (0.44), buildings (0.08), tennis court (0.07)",
+      "pair": "246-212",
+      "slot": 2,
+      "delta_mr": 0.0007684683328315067,
+      "delta_correct": 1,
+      "rank_top": [
+        {
+          "slot": 4,
+          "delta_mr": 0.0007716049382716084,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "225a2a3450195ded92f1ff90c7b8690afa47dad3f9c1c9f3c5f72c3c3e17a5c2",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151644,
+          151644,
+          198,
+          18724,
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+      ],
+      "canonical": false
+    },
+    {
+      "image": "1626.tif",
+      "attribute": "river_bank",
+      "feedback": "river (0.38), forest (0.07), buildings (0.05)",
+      "pair": "1626-1630",
+      "slot": 1,
+      "delta_mr": 0.00030864197530866555,
+      "delta_correct": 2,
+      "rank_top": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0013343119542306714,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0013343119542306714,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0013343119542306714,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "678b88b640a1167036d10d2b1cdad5e0d80522a64dee478db9b3d2429ca96641",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151644,
+          151645
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_end|>"
+      ],
+      "canonical": false
+    },
+    {
+      "image": "1765.tif",
+      "attribute": "runway_bars",
+      "feedback": "runway (0.20), agricultural (0.08), freeway (0.07)",
+      "pair": "1777-1765",
+      "slot": 3,
+      "delta_mr": 0.0001286008230452773,
+      "delta_correct": 1,
+      "rank_top": [
+        {
+          "slot": 2,
+          "delta_mr": 0.0006858710562414605,
+          "delta_correct": 0
+        }
+      ],
+      "source_sha": "ccb5e90a22a36afaba495169c9765488930a14a829ce1407ab50ba5cfbe1c559",
+      "token_ids": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151657,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198,
+          151644,
+          198
+        ]
+      ],
+      "rounds": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n"
+      ],
+      "canonical": false
+    }
+  ]
+}

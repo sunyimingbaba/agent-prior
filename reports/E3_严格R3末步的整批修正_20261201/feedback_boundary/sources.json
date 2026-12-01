@@ -1,0 +1,37 @@
+{
+  "r0": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+  "strict": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266",
+  "strict_training_policy": "on-policy RFPO using inline feedback",
+  "frozen_initialization": "Qwen2.5-VL-7B-Instruct, fresh LoRA B zero",
+  "historical_three": [
+    {
+      "split": "val",
+      "image": "181.tif",
+      "image_rgb_sha256": "b518b2390eed414d7fc4ea480e40f213979b63618ee5cfb9db97c5b55b383f94"
+    },
+    {
+      "split": "val",
+      "image": "984.tif",
+      "image_rgb_sha256": "7b7a56edfce15bf10004f3bf12453c9f9b0b292a9a44a410ea4d9fef1986661f"
+    },
+    {
+      "split": "val",
+      "image": "2088.tif",
+      "image_rgb_sha256": "502d55e5a9c185d51f9081452035b1f2560e0db09677b604adaa7c800226a25a"
+    }
+  ],
+  "sha256": {
+    "/private/AGSE_E3_1_rebuild_20261112/cold_start_ucm_20261123/code/initialize.py": "73169563025061fb937fef2f9c5db686fc658516d8dcda2d2d1a775b9c6f0afa",
+    "/private/AGSE_E3_1_rebuild_20261112/cold_start_ucm_20261123/initial.json": "4faf975f7146118ae505e2a604b4fe738ae1477c8a3280d70111847615ba7793",
+    "/private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/initial.json": "4faf975f7146118ae505e2a604b4fe738ae1477c8a3280d70111847615ba7793",
+    "/private/AGSE_E3_1_rebuild_20261112/joint_extended40_20261130/models/strict/complete.json": "faea04ce226ec1a5d2fecc4eb05dd149a4c006dce8e6e6cf6baec8b6ec00cadd",
+    "/private/AGSE_E3_1_rebuild_20261112/generation_diagnosis_20261113_attempt02/diagnose_generation.py": "cf8dfe0435b3eb411df4bfa82641515885b0debf373add9434dc71ac1e571a3b",
+    "/private/AGSE_E3_1_rebuild_20261112/generation_diagnosis_20261113_attempt02/verification.json": "e6b889595101bccf5022208ba75f00f8faf787f625c52482f2961bff61c6a456",
+    "/private/AGSE_E3_1_rebuild_20261112/generation_diagnosis_20261113_attempt02/plan.json": "ce65435af1440f4337ede737b8c4ceb0994121c998f6a0e60c0e3da75b71d82b",
+    "/private/AGSE_E1_20261110/legacy/CUP/agent/sft/make_trajectories.py": "f7750c037ba48abe96365eb7669a2d0ee562a7ac0d8e08fd96ac053aaad49ee9",
+    "/private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/code/policy.py": "31ac06ef767813de37df161182139b382e74acb30c3803a3fd09c327647a63b6",
+    "/private/AGSE_E3_1_rebuild_20261112/image_only_pair_reward_20261128/first_round/training/batch.py": "ef89f42b0d7aa220f746d239d18b78886672b4fbf7dec1ab2d7b67e14292467c",
+    "/private/AGSE_E3_1_rebuild_20261112/strict_full40_action_20261201/records/complete.json": "4be740499336165906ed97d013b82e06b9f27f89fc49b95e6d88cc258b7fbb9d",
+    "/private/AGSE_E3_1_rebuild_20261112/second_answer_5090_20261124/code/train.py": "e520ffd1be04d513e84f7995664afeca7e03c5b1e48bb59f77c1ca9b574248b7"
+  }
+}

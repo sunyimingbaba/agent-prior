@@ -1,0 +1,6422 @@
+{
+  "protocol": "589ca494bb01ed65192c4d48be7414c50660e0aa286ba545e0eeafaa136f26cd",
+  "scorer": "801789630c72671fe97d11bfc3e74590e6cccf638870e276975e63500d591cb7",
+  "old_folds": "c9c42b82d09819f723ae3f85bed0f01e4fa0f461f36280899d71435d07f041b5",
+  "paired_source": "65ad1da4e34fa2067ce6f99dd3c32757b18bf228e2d6eae9181d02d9784e2e81",
+  "strict": {
+    "mR": 0.4382249825063647,
+    "correct": 45,
+    "simultaneous": 7,
+    "recall": {
+      "I2T_R1": 0.17261528405534252,
+      "I2T_R5": 0.4732237318129131,
+      "I2T_R10": 0.6679620986821279,
+      "T2I_R1": 0.1600609756097561,
+      "T2I_R5": 0.48323170731707316,
+      "T2I_R10": 0.6722560975609756
+    },
+    "calls": 0,
+    "invoked": []
+  },
+  "inline_old_routing": {
+    "rank": {
+      "mR": 0.4371627187973079,
+      "correct": 46,
+      "simultaneous": 9,
+      "recall": {
+        "I2T_R1": 0.17215232109237955,
+        "I2T_R5": 0.4764130322244358,
+        "I2T_R10": 0.6634353497109344,
+        "T2I_R1": 0.15701219512195122,
+        "T2I_R5": 0.4893292682926829,
+        "T2I_R10": 0.6646341463414634
+      },
+      "calls": 20,
+      "invoked": [
+        "1239.tif",
+        "324.tif",
+        "1054.tif",
+        "1670.tif",
+        "332.tif",
+        "1262.tif",
+        "1473.tif",
+        "874.tif",
+        "310.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "345.tif",
+        "1069.tif",
+        "606.tif",
+        "1639.tif",
+        "1532.tif",
+        "301.tif",
+        "1038.tif",
+        "321.tif"
+      ]
+    },
+    "joint": {
+      "mR": 0.4383629931457304,
+      "correct": 45,
+      "simultaneous": 8,
+      "recall": {
+        "I2T_R1": 0.17678195072200917,
+        "I2T_R5": 0.4789850486853411,
+        "I2T_R10": 0.6634353497109344,
+        "T2I_R1": 0.15853658536585366,
+        "T2I_R5": 0.4923780487804878,
+        "T2I_R10": 0.6600609756097561
+      },
+      "calls": 19,
+      "invoked": [
+        "1239.tif",
+        "324.tif",
+        "1054.tif",
+        "1670.tif",
+        "1262.tif",
+        "1473.tif",
+        "1734.tif",
+        "874.tif",
+        "310.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "1069.tif",
+        "606.tif",
+        "1639.tif",
+        "1532.tif",
+        "1719.tif",
+        "1038.tif",
+        "222.tif"
+      ]
+    }
+  },
+  "role_feedback_old_routing": {
+    "rank": {
+      "mR": 0.42410440302896507,
+      "correct": 46,
+      "simultaneous": 9,
+      "recall": {
+        "I2T_R1": 0.17233236224464293,
+        "I2T_R5": 0.4561198223478925,
+        "I2T_R10": 0.646357160410523,
+        "T2I_R1": 0.15396341463414634,
+        "T2I_R5": 0.4679878048780488,
+        "T2I_R10": 0.6478658536585366
+      },
+      "calls": 20,
+      "invoked": [
+        "1239.tif",
+        "324.tif",
+        "1054.tif",
+        "1670.tif",
+        "332.tif",
+        "1262.tif",
+        "1473.tif",
+        "874.tif",
+        "310.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "345.tif",
+        "1069.tif",
+        "606.tif",
+        "1639.tif",
+        "1532.tif",
+        "301.tif",
+        "1038.tif",
+        "321.tif"
+      ]
+    },
+    "joint": {
+      "mR": 0.43196369072678026,
+      "correct": 45,
+      "simultaneous": 8,
+      "recall": {
+        "I2T_R1": 0.1815916215039022,
+        "I2T_R5": 0.4694943079446003,
+        "I2T_R10": 0.6571596295463253,
+        "T2I_R1": 0.15701219512195122,
+        "T2I_R5": 0.47103658536585363,
+        "T2I_R10": 0.6554878048780488
+      },
+      "calls": 19,
+      "invoked": [
+        "1239.tif",
+        "324.tif",
+        "1054.tif",
+        "1670.tif",
+        "1262.tif",
+        "1473.tif",
+        "1734.tif",
+        "874.tif",
+        "310.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "1069.tif",
+        "606.tif",
+        "1639.tif",
+        "1532.tif",
+        "1719.tif",
+        "1038.tif",
+        "222.tif"
+      ]
+    }
+  },
+  "pure_format_effect": {
+    "rank": {
+      "mR_pp": -1.305831576834282,
+      "AB": 0,
+      "simultaneous": 0
+    },
+    "joint": {
+      "mR_pp": -0.6399302418950148,
+      "AB": 0,
+      "simultaneous": 0
+    }
+  },
+  "fixed_vs_strict": {
+    "rank": {
+      "mR_pp": -1.4120579477399642,
+      "AB": 1,
+      "simultaneous": 2
+    },
+    "joint": {
+      "mR_pp": -0.6261291779584455,
+      "AB": 0,
+      "simultaneous": 1
+    }
+  },
+  "oof": {
+    "rank": {
+      "mR": 0.4350018067560886,
+      "correct": 46,
+      "simultaneous": 10,
+      "recall": {
+        "I2T_R1": 0.1774249548372355,
+        "I2T_R5": 0.47489554251250155,
+        "I2T_R10": 0.6756781480648439,
+        "T2I_R1": 0.1524390243902439,
+        "T2I_R5": 0.47865853658536583,
+        "T2I_R10": 0.6509146341463414
+      },
+      "calls": 20,
+      "invoked": [
+        "1239.tif",
+        "1054.tif",
+        "654.tif",
+        "1137.tif",
+        "878.tif",
+        "1262.tif",
+        "1473.tif",
+        "1734.tif",
+        "874.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "1146.tif",
+        "851.tif",
+        "1069.tif",
+        "606.tif",
+        "1532.tif",
+        "868.tif",
+        "805.tif",
+        "814.tif"
+      ]
+    },
+    "joint": {
+      "mR": 0.4283584764338966,
+      "correct": 46,
+      "simultaneous": 10,
+      "recall": {
+        "I2T_R1": 0.1763961482528734,
+        "I2T_R5": 0.4697515095906909,
+        "I2T_R10": 0.6633324690524981,
+        "T2I_R1": 0.15396341463414634,
+        "T2I_R5": 0.46646341463414637,
+        "T2I_R10": 0.6402439024390244
+      },
+      "calls": 16,
+      "invoked": [
+        "1239.tif",
+        "324.tif",
+        "1054.tif",
+        "654.tif",
+        "1670.tif",
+        "878.tif",
+        "1262.tif",
+        "1473.tif",
+        "874.tif",
+        "1012.tif",
+        "1604.tif",
+        "1602.tif",
+        "606.tif",
+        "1532.tif",
+        "868.tif",
+        "805.tif"
+      ]
+    }
+  },
+  "contrasts": {
+    "rank": {
+      "mR_pp": -0.3223175750276086,
+      "AB": 1,
+      "simultaneous": 3
+    },
+    "joint": {
+      "mR_pp": -0.986650607246814,
+      "AB": 1,
+      "simultaneous": 3
+    },
+    "joint-rank": {
+      "mR_pp": -0.6643330322192054,
+      "AB": 0,
+      "simultaneous": 0
+    }
+  },
+  "disagreements": 8,
+  "folds": [
+    {
+      "pair": "1719-1733",
+      "removed": [
+        "1733.tif",
+        "1719.tif"
+      ],
+      "labels": [
+        {
+          "image": "1767.tif",
+          "mR_change": -0.0005128205128204777,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002842878824187267,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001538461538461544,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018044572250179858,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033556993370078003,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015480469686077747,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005128205128204777,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036089144500359716,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007820113427590147,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002659956865564417,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007692307692307998,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002521567217828924,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0002659956865564972,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002564102564102666,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012884415688154127,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.001758926431823682,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044452432302904965,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.292542002820037e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005128205128205887,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010288361690229952,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002564102564102666,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.001025641025641011,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021087946321590723,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001372713475517262,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028492691109514023,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.001282051282051333,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -9.585430146230589e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028396836808051718,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 9.585430146119567e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007692307692307998,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002564102564102111,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            -10.799521270533987,
+            -5.091213067730355
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            -16.99271670276839,
+            -11.107902594401224
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1767-1734",
+      "removed": [
+        "1767.tif",
+        "1734.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002564102564102111,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002842878824187156,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015384615384615996,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018044572250179858,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003355699337007745,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015480469686077192,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005128205128204777,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003608914450035916,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007820113427590147,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002659956865564972,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007692307692307443,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025215672178288684,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0005224059429667083,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012884415688154127,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462562,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017589264318235709,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044452432302899414,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.292542002825588e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005128205128205332,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010288361690230508,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002564102564102111,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010256410256410664,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021087946321596274,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001372713475517262,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0028492691109514023,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002849269110951347,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012820512820512775,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -9.585430146230589e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028396836808051162,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 9.585430146175078e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007692307692307998,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            -17.14573778251693,
+            2.7765233994080725
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            -20.739122451621174,
+            -1.097739122104176
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "851-863",
+      "removed": [
+        "863.tif",
+        "851.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001536098310291889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018028817395716046,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002560163850486852,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033533361088380897,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015468653545229194,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005120327700972038,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003605763479143098,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.000526388829071911,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 1.0767044231030365e-05,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.000768049155145889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025203856037440686,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.001287259954730613,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.001758138689100408,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044491819439063107,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.371316275141872e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005120327700973148,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010276545549381955,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010240655401945742,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021127333457754416,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013723196041556807,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025924649831794433,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028484813682281285,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012800819252432039,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -1.0767044231085876e-05,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002837714323997098,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 0.0005227998143282342,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0005120327700973148,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002560163850486852,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            -6.284724192308955,
+            12.523315237199153
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            -8.265951602610336,
+            -4.107915536920747
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1239-1262",
+      "removed": [
+        "1239.tif",
+        "1262.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002844459164750679,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018060375655814531,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002568053415510363,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033580698478528626,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015492322240303058,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005136106831022391,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003612075131162795,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.000781616257618134,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026520551627468025,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007704160246533309,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012896268242379993,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017597166021053323,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004441292378881134,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.213524974649445e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005136106831022391,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010300214244455819,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002568053415512028,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010272213662044227,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021048437807519305,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013731085606580318,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.00259325393968185,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028500592812330527,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.00128402670775557,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -8.40017472364396e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028416591065094643,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 8.40017472358845e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007704160246533864,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002568053415510363,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            5.8650189000217665,
+            16.206017559176725
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            3.83744935717624,
+            17.057546211997487
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "310-324",
+      "removed": [
+        "324.tif",
+        "310.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028444591647506234,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015408320493066063,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003358069847852807,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015492322240302503,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005136106831021281,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036120751311627397,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007816162576181895,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026520551627473576,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025227524732513995,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017597166021052768,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004441292378881134,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 0.001389778907401218,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005136106831022391,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010300214244456374,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010272213662044227,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002104843780750265,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013731085606580873,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025932539396819054,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002593253939681961,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.00128402670775557,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -8.400174723699472e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002452251006820949,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 8.40017472364396e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007704160246533309,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            -6.287062967313095,
+            -18.297329474777637
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            4.397331146452608,
+            -0.974500249089584
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "222-234",
+      "removed": [
+        "234.tif",
+        "222.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028413033387408304,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015360983102918335,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.001802881739571549,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033533361088381453,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015468653545229194,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005120327700972593,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036057634791430426,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007824052141205962,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002667834292796045,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007680491551459445,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025203856037440686,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993770304,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.001287259954730613,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017581386891004636,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044491819439063107,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.371316275141872e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005120327700973148,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.001027654554938251,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010240655401945742,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021127333457754416,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013723196041555696,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025924649831794433,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028484813682281285,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012800819252432039,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -1.0767044231030365e-05,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028377143239971536,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.0767044230919343e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007680491551459445,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 14,
+          "margin": [
+            -16.29353511519795,
+            -2.3997515019467732
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 9,
+          "margin": [
+            -18.13209736866279,
+            -5.495977805627392
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1054-1012",
+      "removed": [
+        "1054.tif",
+        "1012.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002841303338740775,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001536098310291889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.001802881739571549,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002560163850486852,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033533361088380342,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015468653545229194,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005120327700972038,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036057634791430426,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007824052141206517,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026678342927966003,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007680491551459445,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025203856037440686,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012872599547305574,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017581386891003525,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044491819439063107,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.371316275147423e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005120327700973148,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0007901814127319051,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025601638504862967,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010240655401945742,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021127333457754416,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013723196041556252,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.002592464983179499,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002848481368228073,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012800819252432039,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -0.0005227998143283452,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028377143239970426,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.0767044231085876e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007680491551459445,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.00025601638504857416,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 14,
+          "margin": [
+            5.069196210277593,
+            8.541018717053138
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            19.111120367314204,
+            18.289679842098238
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1532-1501",
+      "removed": [
+        "1501.tif",
+        "1532.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.00284763450127673,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015455950540957386,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018092129021074488,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.00025759917568263235,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.001551613726424872,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005151983513653202,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003618425804214953,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.000780822423486649,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002636178480117102,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007727975270479526,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002525133975646021,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012920083266325655,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017613042703684134,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004433354037565729,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.054758148346886e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005151983513652092,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.001032402926840259,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010303967027305294,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00020969054394348596,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025940477738135015,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002851646949496134,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012879958784131618,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -6.018672328966801e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028456282771671115,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 6.018672329022312e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007727975270478971,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.00025759917568263235,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            -2.8481972814284884,
+            13.424132139001186
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            -2.4693080676470673,
+            11.370666620226544
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "654-606",
+      "removed": [
+        "654.tif",
+        "606.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002564102564102666,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002842878824187267,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001538461538461544,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018044572250179858,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002564102564102111,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003355699337007745,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005128205128204222,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036089144500359716,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007820113427589592,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026599568655638617,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007692307692308553,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002265156961418713,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769749,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002564102564102666,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012884415688154682,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985461452,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.001758926431823682,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044452432302899414,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.292542002814486e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005128205128205332,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010288361690230508,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.001025641025641011,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021087946321590723,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013727134755172066,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025928588545410802,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028492691109514023,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012820512820512775,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -9.585430146175078e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028396836808052273,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 9.585430146175078e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007692307692308553,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002564102564103221,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            0.6516387541941651,
+            16.709084231601636
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            2.884734467467602,
+            10.487144278280079
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1137-1146",
+      "removed": [
+        "1137.tif",
+        "1146.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002564102564102111,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028428788241872116,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015384615384614886,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018044572250178192,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033556993370076893,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015480469686076082,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003608914450035805,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007820113427590702,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0007788161993769749,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007692307692306888,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025215672178288684,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007820113427589592,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002564102564102111,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012884415688153017,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985463117,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017589264318235709,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044452432302904965,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.292542002820037e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010288361690231618,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002564102564102111,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010256410256410664,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021087946321585171,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001372713475517262,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025928588545411912,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002849269110951347,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.001282051282051222,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -9.585430146064056e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028396836808051162,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 9.585430146230589e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007692307692306888,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            2.12189781557066,
+            0.4736681173182768
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            -10.003514901529304,
+            -5.888349263647744
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "18-45",
+      "removed": [
+        "18.tif",
+        "45.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028397326860717387,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015337423312883347,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018013110869024573,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002556237218813706,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003350980129834591,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015456873650210867,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005112474437627412,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036026221738050257,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007827978772878552,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026756875561417814,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007668711656441118,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025192076142422914,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012860819652287248,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462562,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017573533627658344,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044531085755789013,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.449848908599234e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005112474437627967,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010264765654365293,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010224948875255935,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002116659977447477,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001371926940988366,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025920723200122398,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002847696041893555,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012781186094069086,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -1.1945033732696508e-05,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002835751008160803,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.194503373280753e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007668711656441674,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002556237218813706,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            -18.33965912388101,
+            -38.57182361454026
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            -21.634196277279152,
+            -40.4410761371182
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1604-1670",
+      "removed": [
+        "1670.tif",
+        "1604.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002564102564103221,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028428788241872116,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015384615384615996,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018044572250179303,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002564102564102111,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033556993370078003,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015480469686077192,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005128205128204777,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007820113427590147,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026599568655638617,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007692307692307998,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002521567217828924,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002564102564103221,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012884415688154127,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0007820113427590147,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.292542002820037e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005128205128205332,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010288361690230508,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002564102564103221,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010256410256409554,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.000775621055994935,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001372713475517151,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025928588545410247,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028492691109514023,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012820512820512775,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -9.585430146175078e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0028396836808052273,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 9.585430146175078e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007692307692307998,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002564102564102666,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            -1.8996967169430687,
+            6.161104799878381
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            4.361196895147609,
+            5.895680349475871
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "878-814",
+      "removed": [
+        "878.tif",
+        "814.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028460443829083637,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015432098765432167,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018076227837391379,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002572016460905546,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003360447675089362,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015504211376485277,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005144032921810537,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036152455674781647,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002644129071958101,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007716049382716084,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025239413868697325,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002572016460905546,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0009345794392522921,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012908157378562213,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985461452,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017605092111842024,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004437329333486506,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.134264066762432e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005144032921809982,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0009062151455713208,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010312103380638593,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002572016460905546,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010288065843621075,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002100880735356192,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.001373504865197439,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025936502442213683,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002850851890311923,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0015432098765432167,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -7.211261105366518e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002843640629206612,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 7.2112611053110065e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002572016460905546,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            18.291242700688674,
+            4.123259734855631
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            2.0205218059172956,
+            -10.178342550431159
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1424-1473",
+      "removed": [
+        "1424.tif",
+        "1473.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028397326860717387,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015337423312883902,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018013110869025128,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002556237218813706,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033509801298345354,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015456873650210312,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005112474437627412,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.00360262217380497,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007827978772879107,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007668711656441118,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025192076142422914,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012860819652287248,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462562,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.00175735336276589,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004453108575578346,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.449848908593683e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010264765654364738,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002556237218813706,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010224948875255935,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002116659977446922,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013719269409883106,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025920723200121842,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028476960418936104,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.001278118609406964,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -1.194503373275202e-05,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002835751008160803,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.194503373280753e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007668711656441118,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002556237218813706,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            -0.2888254985113914,
+            28.705055202895696
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            -2.669108505277634,
+            17.930122808248903
+          ],
+          "tool": [
+            false,
+            true
+          ],
+          "previous_tool": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "345-332",
+      "removed": [
+        "332.tif",
+        "345.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002844459164750679,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015408320493066618,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003358069847852918,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015492322240303613,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005136106831021281,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003612075131162795,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007816162576181895,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026520551627468025,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025227524732515105,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993770304,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0007435654661617219,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985461452,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017597166021053878,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004441292378881134,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005136106831022391,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010300214244455264,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002568053415511473,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010272213662043672,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021048437807513753,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013731085606580873,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025932539396819054,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002593253939681961,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.00128402670775557,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -8.400174723699472e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.0015548323405127351,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 8.40017472358845e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007704160246533309,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            -30.5806559324999,
+            -27.34721556467789
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            -18.483595451193402,
+            -15.087415797958021
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "874-833",
+      "removed": [
+        "874.tif",
+        "833.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025720164609061014,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028460443829083637,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015432098765432722,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018076227837390824,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002572016460904436,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033604476750894174,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015504211376485832,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005144032921809982,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036152455674781647,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0008331410330371658,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026441290719586563,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007716049382716639,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025239413868697325,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025720164609061014,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012908157378562768,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985461452,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017605092111842024,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004437329333487061,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.134264066767983e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005144032921811093,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0006490134994807661,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010312103380638593,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025720164609061014,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002100880735356192,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013735048651973836,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025936502442213127,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028508518903119784,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012860082304527731,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -7.211261105366518e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002843640629206612,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 7.211261105366518e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007716049382716639,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002572016460904991,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 14,
+          "margin": [
+            19.191060208266784,
+            -4.771761882425529
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            14.51233561441138,
+            -9.148162400888182
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1602-1639",
+      "removed": [
+        "1602.tif",
+        "1639.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028413033387408304,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001536098310291889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018028817395714936,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002560163850486852,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033533361088380897,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015468653545229194,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005120327700972038,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003605763479143098,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007824052141205962,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.0002667834292796045,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.000768049155145889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025203856037440686,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.001287259954730613,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985461452,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0018749611190069793,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.371316275141872e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005120327700973148,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010276545549381955,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002560163850486852,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010240655401945187,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013723196041555141,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025924649831794433,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028484813682281285,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012800819252432594,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -1.0767044231030365e-05,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002837714323997098,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.0767044231030365e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.000768049155145889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.00025601638504851865,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            5.109250696048218,
+            -5.698854533409202
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 10,
+          "margin": [
+            3.865268121081091,
+            -4.282347099045596
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "1069-1038",
+      "removed": [
+        "1069.tif",
+        "1038.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025601638504857416,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002841303338740775,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.001536098310291889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018028817395714936,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.00025601638504862967,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": -0.00012621368515242093,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033533361088380897,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015468653545228639,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005120327700973148,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003605763479142987,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007824052141206517,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026678342927971554,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.000768049155145889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002520385603744013,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769749,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025601638504857416,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.001287259954730502,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462562,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.001758138689100408,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.00044491819439063107,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.371316275152974e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005120327700972593,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846129,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025601638504857416,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010240655401946297,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00021127333457743314,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013723196041556252,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025924649831794433,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.0028484813682280175,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.0012800819252432039,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002837714323997098,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 1.0767044231030365e-05,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.000768049155145889,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.00025601638504862967,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 14,
+          "margin": [
+            4.8786164765082844,
+            -0.35114517532227385
+          ],
+          "tool": [
+            true,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 9,
+          "margin": [
+            -7.587321462564227,
+            -9.652667817252311
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "pair": "301-321",
+      "removed": [
+        "301.tif",
+        "321.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.002844459164750679,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015408320493066618,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0020628429071324894,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.003358069847852807,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015492322240302503,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005136106831022391,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.0036120751311627397,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0007816162576181895,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026520551627468025,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.002522752473251455,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769194,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0006029458746075189,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462007,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017597166021053323,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004441292378881134,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 0.0007788161993769194,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005136106831022391,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 0.0005192107995846684,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010300214244455819,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.0002568053415510918,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010272213662044227,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.0002104843780750265,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013731085606580873,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.002593253939681961,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "868.tif",
+          "mR_change": -0.00128402670775557,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -8.40017472358845e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "805.tif",
+          "mR_change": 8.40017472364396e-06,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007704160246533309,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.0002568053415510918,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 16,
+          "margin": [
+            -28.616322695340756,
+            -19.408852360815168
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            true,
+            true
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            -14.530575333173116,
+            -13.194897705379454
+          ],
+          "tool": [
+            false,
+            false
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "pair": "805-868",
+      "removed": [
+        "868.tif",
+        "805.tif"
+      ],
+      "labels": [
+        {
+          "image": "1733.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1767.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "863.tif",
+          "mR_change": -0.0028476345012767856,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1239.tif",
+          "mR_change": -0.0015455950540957941,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "324.tif",
+          "mR_change": -0.0018092129021074488,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "234.tif",
+          "mR_change": 0.00025759917568268786,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1054.tif",
+          "mR_change": 0.00019470404984422984,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1501.tif",
+          "mR_change": -0.0033628328526420503,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "654.tif",
+          "mR_change": -0.0015516137264249275,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1137.tif",
+          "mR_change": 0.0005151983513653202,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "18.tif",
+          "mR_change": 0.0,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1670.tif",
+          "mR_change": -0.003618425804214953,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "878.tif",
+          "mR_change": 0.0010384215991692258,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1424.tif",
+          "mR_change": 0.00026361784801165467,
+          "AB_change": -2,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "332.tif",
+          "mR_change": -0.0007727975270479526,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1262.tif",
+          "mR_change": -0.0025251339756460767,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1473.tif",
+          "mR_change": -0.0007788161993769749,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1734.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "874.tif",
+          "mR_change": 0.0009086188992730726,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "310.tif",
+          "mR_change": -0.0012920083266325655,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1012.tif",
+          "mR_change": 0.0018172377985462562,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "1604.tif",
+          "mR_change": -0.0017613042703684134,
+          "AB_change": 2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1602.tif",
+          "mR_change": 0.0004433354037566284,
+          "AB_change": 1,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "345.tif",
+          "mR_change": 9.054758148341335e-05,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1146.tif",
+          "mR_change": -0.0005151983513652092,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "851.tif",
+          "mR_change": 4.012448219348208e-06,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1069.tif",
+          "mR_change": 0.0010324029268402035,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "45.tif",
+          "mR_change": 0.0,
+          "AB_change": -2,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "606.tif",
+          "mR_change": -0.00025759917568263235,
+          "AB_change": 1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "833.tif",
+          "mR_change": 0.0010303967027305294,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1639.tif",
+          "mR_change": -0.00020969054394354147,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1532.tif",
+          "mR_change": 0.0013739023947895723,
+          "AB_change": 2,
+          "rank": true,
+          "joint": true
+        },
+        {
+          "image": "1719.tif",
+          "mR_change": 0.0025940477738135015,
+          "AB_change": -1,
+          "rank": true,
+          "joint": false
+        },
+        {
+          "image": "301.tif",
+          "mR_change": -0.002851646949496134,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "1038.tif",
+          "mR_change": -6.018672329022312e-06,
+          "AB_change": -1,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "321.tif",
+          "mR_change": -0.002845628277167167,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "814.tif",
+          "mR_change": -0.0007727975270478415,
+          "AB_change": 0,
+          "rank": false,
+          "joint": false
+        },
+        {
+          "image": "222.tif",
+          "mR_change": 0.00025759917568268786,
+          "AB_change": 0,
+          "rank": true,
+          "joint": true
+        }
+      ],
+      "fit": {
+        "rank": {
+          "positive": 15,
+          "margin": [
+            9.343346611785355,
+            5.259631759256013
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        },
+        "joint": {
+          "positive": 11,
+          "margin": [
+            5.161876776656692,
+            0.8970353967787926
+          ],
+          "tool": [
+            true,
+            true
+          ],
+          "previous_tool": [
+            false,
+            false
+          ]
+        }
+      }
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,92 @@
+{
+  "arm": "joint",
+  "tensor_decisions_for_all_training": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+  ],
+  "matched_real_episodes": [
+    {
+      "image": "1733.tif",
+      "route": {
+        "route_tool": false,
+        "margin": -29.589372016233362,
+        "natural_first": 151645,
+        "processed_eos": 22.0238094329834,
+        "processed_tool": 20.952381134033203,
+        "altered_first": false,
+        "actual_first": 151645
+      },
+      "exact_prompt_hidden": true,
+      "actions": [
+        [
+          151645
+        ]
+      ],
+      "exact_prior": true
+    },
+    {
+      "image": "1239.tif",
+      "route": {
+        "route_tool": true,
+        "margin": 5.341874103515757,
+        "natural_first": 151645,
+        "processed_eos": 21.785715103149414,
+        "processed_tool": 20.35714340209961,
+        "altered_first": true,
+        "actual_first": 151657
+      },
+      "exact_prompt_hidden": true,
+      "actions": [
+        [
+          151657,
+          22483,
+          4790,
+          1437,
+          151645
+        ],
+        [
+          151645
+        ]
+      ],
+      "exact_prior": true
+    }
+  ]
+}

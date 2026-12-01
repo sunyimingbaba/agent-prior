@@ -1,0 +1,75 @@
+{
+  "conditions": {
+    "direct": {
+      "mR": 0.4382249825063647,
+      "detail_loss": 1.0439279244706312,
+      "rank_loss": 0.9176542512929944,
+      "ab_correct": 45,
+      "pair_wordings_correct": 7
+    },
+    "inline": {
+      "mR": 0.42925219987730384,
+      "detail_loss": 1.0807527981275318,
+      "rank_loss": 0.9255247868686478,
+      "ab_correct": 41,
+      "pair_wordings_correct": 4
+    },
+    "chat_closed": {
+      "mR": 0.4220844291255223,
+      "detail_loss": 0.9659216085179031,
+      "rank_loss": 0.9792968247402648,
+      "ab_correct": 38,
+      "pair_wordings_correct": 4
+    }
+  },
+  "contrasts": {
+    "chat_closed_minus_direct": {
+      "mR_pp": -1.6140553380842415,
+      "AB": -7,
+      "gain": 8,
+      "loss": 15,
+      "simultaneous": -3
+    },
+    "chat_closed_minus_inline": {
+      "mR_pp": -0.7167770751781544,
+      "AB": -3,
+      "gain": 11,
+      "loss": 14,
+      "simultaneous": 0
+    }
+  },
+  "tool_continuation_quality": {
+    "inline": {
+      "immediate_eos": 40,
+      "complete_answer": 0,
+      "content_cjk": 0,
+      "content_latin": 0,
+      "cap64": 0,
+      "roles": 0,
+      "repeated_tool": 0,
+      "new_tokens_after_tool": 40,
+      "mixed_script": 0,
+      "only_cjk": 0,
+      "only_latin": 0
+    },
+    "chat_closed": {
+      "immediate_eos": 0,
+      "complete_answer": 34,
+      "content_cjk": 40,
+      "content_latin": 2,
+      "cap64": 5,
+      "roles": 0,
+      "repeated_tool": 0,
+      "new_tokens_after_tool": 1967,
+      "mixed_script": 2,
+      "only_cjk": 38,
+      "only_latin": 0
+    }
+  },
+  "human_language_proxy": "Presence of CJK ideographs/Latin letters after XML tags are removed. EOS excluded from accidental role symbols at the normal terminal position.",
+  "historical_inputs": {
+    "direct": "82cc97ea317beb9d5f075df6477b658135aa1b06f120a1731478585b5ecb14b8",
+    "inline": "edf97d5b7e3f6bdf10dbb89a02ef3bebab67862431fab0aa3780ec4b54be1c56",
+    "chat_closed": "d119ab44d57d35be4b08ee5f9519bda97870a8099b3470365d671e7beb007103"
+  }
+}

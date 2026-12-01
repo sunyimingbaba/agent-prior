@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/private/AGSE_E3_1_rebuild_20261112/strict_feedback40_20261201/code/resume.py", line 4, in <module>
+    import run
+  File "/private/AGSE_E3_1_rebuild_20261112/strict_feedback40_20261201/code/run.py", line 10, in <module>
+    import full
+  File "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/training/full.py", line 16, in <module>
+    from margin import FineReadout
+  File "/private/AGSE_E3_1_rebuild_20261112/paired_rank20_20261201/training/margin.py", line 9, in <module>
+    from common import QUERY, PromptCheck, tensor_sha
+ModuleNotFoundError: No module named 'common'

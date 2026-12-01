@@ -1,0 +1,146 @@
+{
+  "school_mount": "/private",
+  "experiments": {
+    "unique": {
+      "training": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201",
+      "manifest": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/training_artifacts.sha256",
+      "manifest_sha256": "c92b784471cc2a5e17cf9a0c0730f62632571a379e860000efbb2f7a9147c894",
+      "verified_training_files": 37,
+      "adapters": {
+        "rank": {
+          "accepted": true,
+          "file": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/batches/a/models/rank/adapter/adapter_model.safetensors",
+          "sha256": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca"
+        },
+        "joint": {
+          "accepted": false,
+          "file": "/private/AGSE_E3_1_rebuild_20261112/joint_extended40_20261130/models/strict/adapter/adapter_model.safetensors",
+          "sha256": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266"
+        }
+      },
+      "decode_archives": [
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_110.tar.gz",
+          "archive_sha256": "210f2ad6e6174620a3d79b23feffd28d2a9c40d6c23b3e2455dc2630373fbccb",
+          "images": 110,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca"
+        },
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_66.tar.gz",
+          "archive_sha256": "a27945ca19b39871989581b8370b54784bfd120337ff090c0671e48cdfce1efd",
+          "images": 66,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca"
+        },
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/decode/runs/rank/archives/rank_24.tar.gz",
+          "archive_sha256": "06d1b5287ff6111ea1be78e6fb3cec1c97bdfaca0ebc9c993c8e9216f7eb1c6a",
+          "images": 24,
+          "adapter": "ed6d7b375f034a5ba57ba28b6f84835317ca080e8868030d7dba905fbeafdaca"
+        }
+      ]
+    },
+    "owner": {
+      "training": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201",
+      "manifest": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201/training_artifacts.sha256",
+      "manifest_sha256": "515eaaf6cec6263f409181131d7c4d53d4c73c0810011fdad562d24f335ed2d9",
+      "verified_training_files": 49,
+      "adapters": {
+        "rank": {
+          "accepted": true,
+          "file": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201/batches/a/models/rank/adapter/adapter_model.safetensors",
+          "sha256": "41edf6ba015b40f0e7b4f258a4462a3455e0f5ea1704c5ce4ae3f3c1998350ba"
+        },
+        "joint": {
+          "accepted": false,
+          "file": "/private/AGSE_E3_1_rebuild_20261112/joint_extended40_20261130/models/strict/adapter/adapter_model.safetensors",
+          "sha256": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266"
+        }
+      },
+      "decode_archives": [
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201/decode/runs/rank/archives/rank_110.tar.gz",
+          "archive_sha256": "1b7b149a006a371dfaa5e2aaffa725b5ee2a1cc47c3b5f1cda058aa1745af53c",
+          "images": 110,
+          "adapter": "41edf6ba015b40f0e7b4f258a4462a3455e0f5ea1704c5ce4ae3f3c1998350ba"
+        },
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201/decode/runs/rank/archives/rank_66.tar.gz",
+          "archive_sha256": "60efcfc5497e05bc2b1967d1f7756d8fb2856259f8d1f8c9aba5f25fab099388",
+          "images": 66,
+          "adapter": "41edf6ba015b40f0e7b4f258a4462a3455e0f5ea1704c5ce4ae3f3c1998350ba"
+        },
+        {
+          "archive_path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_owner_20261201/decode/runs/rank/archives/rank_24.tar.gz",
+          "archive_sha256": "34b401d2b4fd1519d353be66ac7877898e2212233d3fd69d026735645024bd62",
+          "images": 24,
+          "adapter": "41edf6ba015b40f0e7b4f258a4462a3455e0f5ea1704c5ce4ae3f3c1998350ba"
+        }
+      ]
+    }
+  },
+  "formal": {
+    "unique": {
+      "heldout_gate": false
+    },
+    "owner": {
+      "heldout_gate": false
+    }
+  },
+  "restore": "训练轨迹/梯度按各目录 training_artifacts.sha256 核验。解码轨迹按 archive_path 和 archive_sha256 核验。起点回退的臂直接用已给出的原始严格 R3 权重。",
+  "strict_action_probe": {
+    "root": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_action_20261201",
+    "manifest_sha256": "5cfbea43fdcc4fc1bfe8466472d0563282dede8c00ea323aa756d4dc6b5f2a23",
+    "verified_files": 16
+  },
+  "strict40_centroid_holdout": {
+    "rules": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/feasibility/strict_centroids/holdout",
+    "policy_sha256": "9a9fbe8faf472d0091b14da48357daeebde07409a810b427eddf092a992fb266",
+    "models": {
+      "rank": [
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/rank/archives/rank_110.tar.gz",
+          "sha256": "f8431c673f21d583bbe278b04f349b05a97e9fc97e08f72a4fa3ca6222c8b9b1",
+          "images": 110
+        },
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/rank/archives/rank_66.tar.gz",
+          "sha256": "c808dc66e41a71fa13041267694a2381dbfdaf84066c735964e69bb683d6d5bd",
+          "images": 66
+        },
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/rank/archives/rank_24.tar.gz",
+          "sha256": "173b52a78b8387bbc450482a29094abfd1a3710563e75cb2d14e3d7aa25380e8",
+          "images": 24
+        }
+      ],
+      "joint": [
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/joint/archives/joint_110.tar.gz",
+          "sha256": "366e16616daaf315041df9b29d9ddd67d8af1825a8e1c21e128bd24fde2c84ed",
+          "images": 110
+        },
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/joint/archives/joint_66.tar.gz",
+          "sha256": "9395f5812c293b0680bb74ea6de1b8bc8bd5e9fd71eb544bb570a40d0a53f9a0",
+          "images": 66
+        },
+        {
+          "path": "/private/AGSE_E3_1_rebuild_20261112/strict_centroid40_20261201/decode/runs/joint/archives/joint_24.tar.gz",
+          "sha256": "027341ca4dba3ca89863b7d2c6df521dacbcd9af6fd50769c4dd8b877e57b676",
+          "images": 24
+        }
+      ]
+    }
+  },
+  "historical_step_replay": {
+    "file": "E3_成对更新的真实步效应_20261201/服务器索引.json",
+    "sha256": "3c3c807d11dd1499266a160660d5f12424b8793dbe9815c9aff211a27ba6c255"
+  },
+  "additional_verified_paths": 21,
+  "summary_package": {
+    "path": "/private/AGSE_E3_1_rebuild_20261112/strict_full40_20261201/report_archives/2c01a2f86d42ebe0ca11127ae4bb08039e22c3d24167c4e4cfb99dfd9cf9f1db.tar.gz",
+    "sha256": "2c01a2f86d42ebe0ca11127ae4bb08039e22c3d24167c4e4cfb99dfd9cf9f1db",
+    "members": 232,
+    "bytes": 673623
+  }
+}

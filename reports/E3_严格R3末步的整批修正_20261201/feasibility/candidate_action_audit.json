@@ -1,0 +1,8346 @@
+{
+  "question": "Describe the visible features of this remote sensing image.",
+  "initial": "31d99b00278ea09070c564a3a6f6799d2bc72259378ff692b3e946318455990a",
+  "archive_sha": "273544e7267974eaa2739059db0091c9bf07f927a083936ef8c34e3bb11f3883",
+  "tokenizer_sha": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "dual_images": 6,
+  "pure_rank_is_dual": 6,
+  "pure_rank_set_contains_nondual": [
+    "1604.tif",
+    "1719.tif"
+  ],
+  "detail_tiebreak_changed": [
+    "1733.tif"
+  ],
+  "guard_changed": [
+    "45.tif",
+    "234.tif",
+    "1038.tif",
+    "1137.tif",
+    "1054.tif",
+    "1602.tif",
+    "1733.tif"
+  ],
+  "dual_text": [
+    {
+      "text": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_end|>"
+      ],
+      "slots": 1
+    },
+    {
+      "text": [
+        "<|im_start|>\n<|im_start|>\n<|im_start|><|im_end|>"
+      ],
+      "slots": 1
+    },
+    {
+      "text": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+      ],
+      "slots": 7
+    },
+    {
+      "text": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion \"parking lot\"<|im_end|>"
+      ],
+      "slots": 1
+    },
+    {
+      "text": [
+        "<tool_call>scene_classify<|im_end|>",
+        "<|im_start|><|im_start|>\n addCriterion\n<response>\n\nThe provided\u9065\u611f\u9065\u611f\u56fe\u50cf includes features such as:\n\n1. **River**: A prominent feature running vertically through the center of the image, likely indicating a river or channel cutting through the landscape.\n2. **Forest**: Extensive areas covered in dense vegetation occupy large portions of"
+      ],
+      "slots": 1
+    },
+    {
+      "text": [
+        "<|im_start|>\n<|im_start|>.imgur<|im_end|>"
+      ],
+      "slots": 1
+    }
+  ],
+  "rows": [
+    {
+      "image": "18.tif",
+      "rgb": "2e016ed1908ae3e978b85bb6ff61c106bbb19b41483b77056fa04c11dd54bea5",
+      "feedback": "agricultural (0.50), forest (0.07), chaparral (0.05)",
+      "pair": "18-45",
+      "attribute": "field_color",
+      "rank": 4,
+      "rank_ties": [
+        4,
+        7
+      ],
+      "best_detail_among_rank_ties": 4,
+      "rank_with_detail_floor": 4,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              330,
+              50655,
+              1,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion \"forest\"<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "e8e732db1f7569985b79a1cdef702fd1e4fc8850de1272a24c7d0dae122c499a"
+    },
+    {
+      "image": "45.tif",
+      "rgb": "9b49f83aee3ec1d144547066523594d51c8c093e1ca69895ab2aa09fe0327470",
+      "feedback": "agricultural (0.49), forest (0.07), chaparral (0.04)",
+      "pair": "18-45",
+      "attribute": "field_color",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "8bbd6a4b3276328e1d348d0bdd2a18d0d83ce680caa064f5c4302e7c3da49894"
+    },
+    {
+      "image": "222.tif",
+      "rgb": "fb6c5506c1fae239863c63b2376fc5f3a294ad7364ef4ad5e1f2054187458c93",
+      "feedback": "baseball diamond (0.62), golf course (0.05), tennis court (0.03)",
+      "pair": "222-234",
+      "attribute": "infield",
+      "rank": 6,
+      "rank_ties": [
+        6
+      ],
+      "best_detail_among_rank_ties": 6,
+      "rank_with_detail_floor": 6,
+      "dual": [
+        4,
+        6
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0003826658636956748,
+          "delta_correct": 1
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0015338000602229118,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              1382,
+              29,
+              75,
+              57909,
+              320,
+              15,
+              13,
+              15,
+              17,
+              701,
+              326,
+              57909,
+              320,
+              15,
+              13,
+              15,
+              19,
+              701,
+              56411,
+              320,
+              15,
+              13,
+              15,
+              16,
+              12533,
+              1382,
+              29,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<result>lighthouse (0.02), lighthouse (0.04), harbor (0.01)</result><|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_start|>\n<|im_start|>\n<|im_start|><|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "6ea87548273497cd42bdf0e39349584688d543e6c4fe66f31bf4d6d97a0aa3df"
+    },
+    {
+      "image": "234.tif",
+      "rgb": "0b6e85a9ed22f9c542b33897ca979e59c6cb2baadf95230ec898788eb3fc59a2",
+      "feedback": "baseball diamond (0.65), golf course (0.05), tennis court (0.03)",
+      "pair": "222-234",
+      "attribute": "infield",
+      "rank": 1,
+      "rank_ties": [
+        1
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151644,
+              198,
+              151644,
+              77959,
+              31914,
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_start|>\n<|im_start|>\u7403\u4f53<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "4eda66452833354a73e0e32955524311a1af86605003a36a6f3cf9670df75400"
+    },
+    {
+      "image": "654.tif",
+      "rgb": "26382f1f94df099f7c5e6651fd0532823e1aa05f8f4627fec05b5cc10a49e623",
+      "feedback": "dense residential (0.30), medium residential (0.13), mobile home park (0.10)",
+      "pair": "654-606",
+      "attribute": "street_axis",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "234976e3477e6d5c04b9d72de3dec25336a479aec1dcaffd4cf8ea036c1e8521"
+    },
+    {
+      "image": "606.tif",
+      "rgb": "9c0e0091dcf48892595a20a851d6d492832ea42cd3fc4730a4235cdb75a336f0",
+      "feedback": "dense residential (0.20), buildings (0.13), medium residential (0.08)",
+      "pair": "654-606",
+      "attribute": "street_axis",
+      "rank": 3,
+      "rank_ties": [
+        3,
+        7
+      ],
+      "best_detail_among_rank_ties": 3,
+      "rank_with_detail_floor": 3,
+      "dual": [
+        3,
+        7
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0002540650406503975,
+          "delta_correct": 2
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 1
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 1
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "d8ae689567211a63573b2732e69b35bcc542fb7c77d82154881ae5ff3414f693"
+    },
+    {
+      "image": "874.tif",
+      "rgb": "59c642a649d9ddd08f391c8a1522af236c2285ddbea5338fa04e3d796ec92ecb",
+      "feedback": "freeway (0.39), overpass (0.17), intersection (0.05)",
+      "pair": "874-833",
+      "attribute": "freeway_axis",
+      "rank": 7,
+      "rank_ties": [
+        7
+      ],
+      "best_detail_among_rank_ties": 7,
+      "rank_with_detail_floor": 7,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.00230540499849452,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0030676001204457126,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151657,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              83134,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n !***<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151644,
+              198,
+              18724,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_start|>\n addCriterion<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151657,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n"
+          ]
+        }
+      },
+      "source_sha": "18d9d6cf8cd06b7c8c2d190b4607993943b5d11b9f797779032024076a58bf91"
+    },
+    {
+      "image": "833.tif",
+      "rgb": "b9e921857e28be756f5a3f8cc5db5a8b3e180f028965294db5d80de3f86dfde8",
+      "feedback": "freeway (0.30), overpass (0.24), intersection (0.05)",
+      "pair": "874-833",
+      "attribute": "freeway_axis",
+      "rank": 4,
+      "rank_ties": [
+        4,
+        7
+      ],
+      "best_detail_among_rank_ties": 4,
+      "rank_with_detail_floor": 4,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0007621951219511924,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0007621951219511924,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "5f4ebf9b929f43dad556539d9f901407fa4f4a7203a8f0f42c3bd9d04d43c21e"
+    },
+    {
+      "image": "1069.tif",
+      "rgb": "978f5329e577d6b331d681fab6923232a7e39ab2274c376f3484dbbf8f2f7411",
+      "feedback": "harbor (0.60), beach (0.05), runway (0.03)",
+      "pair": "1069-1038",
+      "attribute": "berths",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.000685871056241405,
+          "delta_correct": 1
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.00014559076917924907,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": -0.001837005252768531,
+          "delta_correct": 1
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.000685871056241405,
+          "delta_correct": 1
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "8968a85ba10e001bebaa64209c1d5ca96fb2fe59d3cceca6ac20b004acf26fd4"
+    },
+    {
+      "image": "1038.tif",
+      "rgb": "e9d65acdfe21b87fe718bc7a2d9a77bde92b354b54f0c027b1fde34b6cbd38ae",
+      "feedback": "harbor (0.54), parking lot (0.05), mobile home park (0.04)",
+      "pair": "1069-1038",
+      "attribute": "berths",
+      "rank": 6,
+      "rank_ties": [
+        6
+      ],
+      "best_detail_among_rank_ties": 6,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0001929012345678882,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0007716049382715529,
+          "delta_correct": -1
+        },
+        {
+          "slot": 3,
+          "delta_mr": -0.0005787037037036646,
+          "delta_correct": -1
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.0007716049382715529,
+          "delta_correct": 1
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0009259259259259967,
+          "delta_correct": -1
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151644,
+              198,
+              18724,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_start|>\n addCriterion<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              29,
+              75882,
+              100954,
+              98650,
+              107553,
+              54021,
+              99593,
+              99579,
+              106165,
+              101065,
+              1773,
+              45181,
+              17447,
+              110607,
+              121751,
+              106485,
+              101514,
+              118515,
+              17177,
+              31118,
+              108467,
+              18493,
+              106887,
+              17447,
+              3837,
+              100001,
+              118515,
+              104560,
+              118938,
+              100631,
+              92894,
+              109963,
+              104245,
+              1773,
+              102650,
+              101047,
+              118515,
+              109489,
+              29490,
+              94375,
+              103001,
+              99164,
+              90395,
+              114575,
+              102650,
+              104396,
+              99659,
+              3837,
+              116007,
+              105464,
+              114540,
+              57191,
+              99250,
+              105191,
+              39352,
+              9370,
+              106165
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>\u8be5\u9065\u611f\u56fe\u50cf\u663e\u793a\u4e86\u4e00\u5ea7\u6e2f\u53e3\u533a\u57df\u3002\u4ece\u4e0a\u4fef\u77b0\u53ef\u4ee5\u770b\u5230\u5927\u91cf\u7684\u8239\u53ea\u5206\u5217\u6392\u5217\u5728\u7801\u5934\u4e0a\uff0c\u8fd9\u4e9b\u8239\u53ea\u53ef\u80fd\u662f\u6e38\u8247\u6216\u8005\u5176\u4ed6\u7c7b\u578b\u7684\u8239\u8236\u3002\u753b\u9762\u4e2d\u7684\u8239\u53ea\u6574\u9f50\u5730\u505c\u6cca\u7740\uff0c\u5e76\u5360\u636e\u4e86\u753b\u9762\u7684\u4e3b\u8981\u90e8\u5206\uff0c\u53cd\u6620\u51fa\u8fd9\u662f\u4e00\u4e2a\u7e41\u5fd9\u6216\u88ab\u7cbe\u5fc3\u7ba1\u7406\u7684\u6e2f\u53e3"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              445,
+              4684,
+              899,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion(\"description\")<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "2cc3487df4067fab278f6f845f49fab03b277982a6c1fd59218b1561012a0b21"
+    },
+    {
+      "image": "1137.tif",
+      "rgb": "288204e6e21f59c6cadb00fc4c01a0748c955f940bf8b2747ec585916eb3afac",
+      "feedback": "intersection (0.47), overpass (0.06), freeway (0.06)",
+      "pair": "1137-1146",
+      "attribute": "crosswalk",
+      "rank": 2,
+      "rank_ties": [
+        2,
+        4
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": -2
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": -2
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              29,
+              785,
+              2168,
+              4933,
+              458,
+              40784,
+              1651,
+              315,
+              458,
+              19246,
+              11,
+              1380,
+              5248,
+              14371,
+              31796,
+              13,
+              2619,
+              525,
+              11474,
+              26638,
+              476,
+              42235,
+              389,
+              279,
+              19241,
+              13,
+              576,
+              6109,
+              1083,
+              18689,
+              1045,
+              15662,
+              13737,
+              11,
+              4363,
+              2670,
+              9442,
+              12711,
+              323,
+              50779,
+              13,
+              576,
+              9362,
+              315,
+              264,
+              2421,
+              9331,
+              323,
+              4650,
+              64257,
+              13230,
+              279,
+              3082,
+              1231,
+              387,
+              949,
+              315
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>The image shows an aerial view of an intersection, where multiple streets intersect. There are vehicles crossing or parked on the roads. The scene also displays some urban infrastructure, likely including traffic lights and poles. The presence of a few cars and potential intersections suggests the area may be part of"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              12753,
+              29,
+              75882,
+              28029,
+              54021,
+              104059,
+              108005,
+              3837,
+              101534,
+              38989,
+              101178,
+              38109,
+              101684,
+              1773,
+              101178,
+              110159,
+              18830,
+              99735,
+              30844,
+              43268,
+              1773,
+              18830,
+              99195,
+              110623,
+              18493,
+              99604,
+              108945,
+              106019,
+              1773,
+              102650,
+              15946,
+              97706,
+              101479,
+              101883,
+              108900,
+              5373,
+              114064,
+              101034,
+              105449,
+              99278,
+              49567,
+              1773,
+              101932,
+              100192,
+              3837,
+              99487,
+              100954,
+              98650,
+              107553,
+              111781,
+              99495,
+              46944,
+              114540,
+              105961,
+              99735,
+              108047,
+              37132,
+              12753
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<feature>\u8be5\u56fe\u663e\u793a\u4e86\u4e00\u4e2a\u8def\u53e3\uff0c\u6709\u591a\u6761\u9053\u8def\u4ea4\u53e0\u3002\u9053\u8def\u4e24\u8fb9\u6709\u4ea4\u901a\u6807\u7ebf\u3002\u6709\u51e0\u8f86\u8f66\u5728\u4e0d\u540c\u9053\u8def\u4e0a\u884c\u9a76\u3002\u753b\u9762\u4e2d\u8fd8\u53ef\u89c1\u4e00\u4e9b\u5efa\u7b51\u7269\u3001\u8def\u706f\u4ee5\u53ca\u7eff\u5316\u5e26\u7b49\u3002\u6574\u4f53\u6765\u770b\uff0c\u8fd9\u4e2a\u9065\u611f\u56fe\u50cf\u6355\u6349\u5230\u4e86\u4e00\u4e2a\u7e41\u5fd9\u7684\u57ce\u5e02\u4ea4\u901a\u666f\u8c61\u3002</feature"
+          ]
+        }
+      },
+      "source_sha": "b81feb18f95098d04b44afc8a10a0002d193cb8cd18df8bb12fd7082e65d654b"
+    },
+    {
+      "image": "1146.tif",
+      "rgb": "81f816fdcf4619cf9f9698131562bdc02335a3e1f19997650649b4be44ae51e3",
+      "feedback": "intersection (0.36), dense residential (0.07), overpass (0.05)",
+      "pair": "1137-1146",
+      "attribute": "crosswalk",
+      "rank": 2,
+      "rank_ties": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 2,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 1
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 1
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.0017426979825352906,
+          "delta_correct": -1
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              16357,
+              8699,
+              59099,
+              2168,
+              4933,
+              458,
+              79014,
+              1651,
+              11,
+              892,
+              374,
+              29476,
+              504,
+              279,
+              26638,
+              19241,
+              304,
+              279,
+              6149,
+              315,
+              279,
+              4034,
+              13,
+              4354,
+              11,
+              279,
+              9362,
+              315,
+              27950,
+              20057,
+              17452,
+              323,
+              458,
+              6065,
+              6385,
+              525,
+              537,
+              6707,
+              41545,
+              1238,
+              4152,
+              311,
+              279,
+              10935,
+              323,
+              16725,
+              315,
+              279,
+              2168,
+              3918,
+              9217,
+              29,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>The remote sensing image shows an Intersection view, which is evident from the crossing roads in the middle of the frame. However, the presence of dense residential characteristics and an Overpass are not easily discernible due to the resolution and orientation of the image.</answer><|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "80fbb7ea1dc06dfd56712636a39175d43df7df35d52f8fb4f7c1b38b510635f8"
+    },
+    {
+      "image": "1239.tif",
+      "rgb": "025bdafe1a58c2beffc09b27f674ffa744d534b25f87848036969643f5df92b9",
+      "feedback": "medium residential (0.25), mobile home park (0.21), dense residential (0.10)",
+      "pair": "1239-1262",
+      "attribute": "rooftops",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0002540650406503975,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0002540650406503975,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.004093270099367663,
+          "delta_correct": 1
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "1a121a4361cf392bd5c44e86675a6db196965ebcd1cd5d8abaacb2706abf5c9d"
+    },
+    {
+      "image": "1262.tif",
+      "rgb": "55358c1cc6e2ec4bae655332fae0982f7075396136e7f211a09cb3d5f427d578",
+      "feedback": "medium residential (0.26), dense residential (0.21), mobile home park (0.11)",
+      "pair": "1239-1262",
+      "attribute": "rooftops",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.0021125037639264654,
+          "delta_correct": 1
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "c217ce2ed93460f2235f69cbf8c3fe3b69f71a7e5cd66879e3a8c3ad47140feb"
+    },
+    {
+      "image": "1424.tif",
+      "rgb": "3d42f44bc22d00b8504534b247d1048b9052461d06da47a519c3d8a5fb8632eb",
+      "feedback": "overpass (0.20), freeway (0.17), intersection (0.11)",
+      "pair": "1424-1473",
+      "attribute": "bridge_axis",
+      "rank": 5,
+      "rank_ties": [
+        5
+      ],
+      "best_detail_among_rank_ties": 5,
+      "rank_with_detail_floor": 5,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.00038580246913583194,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0006398675097862294,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0002540650406503975,
+          "delta_correct": -2
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151657,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "2772580cd3c3ee3288a769031440881eee43dc1c71175a2e12bd25a3e9a667aa"
+    },
+    {
+      "image": "1473.tif",
+      "rgb": "568f3c74681cdfd083a7821f6037be8029a496d23bc8a5bf6955b4a74baa1bb8",
+      "feedback": "overpass (0.35), freeway (0.18), intersection (0.15)",
+      "pair": "1424-1473",
+      "attribute": "bridge_axis",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0002509284352101848,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0002509284352101848,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.0002540650406503975,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151644,
+              198,
+              18724,
+              368,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_start|>\n addCriterion()<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "31e86eda9d02b8e167f609dcfc4877d3c2133db1e8247873ffd863ed0ed58ffe"
+    },
+    {
+      "image": "851.tif",
+      "rgb": "93fba11230e9ee13a01257b9097aeb27679ca770e9c5d3a746739cd47eb6e1ab",
+      "feedback": "freeway (0.34), overpass (0.18), runway (0.05)",
+      "pair": "851-863",
+      "attribute": "freeway_axis",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.0007621951219512479,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0007621951219512479,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "e3622c6d0abc6d2a66058b2735959ab90ce5e147801200d7de175d07859add9d"
+    },
+    {
+      "image": "863.tif",
+      "rgb": "016b0e6708b739f4a3e2cc688c39c3c5002c4acafff478e537cc17902a7af960",
+      "feedback": "freeway (0.25), overpass (0.11), chaparral (0.11)",
+      "pair": "851-863",
+      "attribute": "freeway_axis",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0007653317273914051,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0007653317273914051,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "0269a04a375042c07e6bc917354a75b7bae33c3931a89f5c945e10e0315ec830"
+    },
+    {
+      "image": "878.tif",
+      "rgb": "36ad380eb49f7087d42f80d9fa440df41999f6a8ea040a6ea5e2401fda200db9",
+      "feedback": "freeway (0.33), overpass (0.23), intersection (0.05)",
+      "pair": "878-814",
+      "attribute": "freeway_axis",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": -1
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.000254065040650453,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              27,
+              9217,
+              29,
+              1986,
+              100954,
+              98650,
+              107553,
+              54021,
+              99593,
+              38989,
+              105477,
+              107625,
+              101065,
+              104204,
+              110159,
+              9370,
+              118386,
+              1773,
+              105477,
+              109245,
+              42140,
+              38989,
+              111363,
+              1773,
+              106485,
+              99195,
+              110623,
+              107835,
+              102850,
+              101178,
+              9370,
+              103991,
+              111363,
+              106019,
+              1773,
+              107648,
+              18830,
+              100706,
+              118386,
+              100795,
+              109633,
+              112834,
+              99164,
+              102175,
+              1773,
+              80443,
+              101479,
+              100623,
+              5373,
+              99893,
+              105994,
+              104656,
+              104363,
+              1773,
+              107553,
+              99570,
+              18493,
+              104760,
+              104449,
+              99659,
+              87267,
+              99792,
+              107346,
+              3837
+            ]
+          ],
+          "text": [
+            "<answer>This\u9065\u611f\u56fe\u50cf\u663e\u793a\u4e86\u4e00\u6761\u9ad8\u901f\u516c\u8def\u7684\u90e8\u5206\u533a\u57df\u53ca\u5176\u4e24\u8fb9\u7684\u690d\u88ab\u3002\u9ad8\u901f\u516c\u8def\u5206\u6210\u591a\u6761\u8f66\u9053\u3002\u53ef\u4ee5\u770b\u5230\u51e0\u8f86\u8f66\u6cbf\u7740\u8fd9\u6761\u9053\u8def\u7684\u6bcf\u4e2a\u8f66\u9053\u884c\u9a76\u3002\u4e24\u4fa7\u6709\u7eff\u8272\u690d\u88ab\u8986\u76d6\u7684\u571f\u5730\u73af\u7ed5\u7740\u516c\u8def\u3002\u6ca1\u6709\u53ef\u89c1\u7684\u4eba\u3001\u5efa\u7b51\u6216\u5176\u4ed6\u663e\u8457\u7279\u5f81\u3002\u56fe\u50cf\u8d28\u91cf\u5728\u67d0\u4e9b\u7ec6\u8282\u90e8\u5206\u53ef\u80fd\u6bd4\u8f83\u6a21\u7cca\uff0c"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "8a724da84d8650198103b006d9081f44e8656f71795138ee6ba14d3d6fea7f47"
+    },
+    {
+      "image": "814.tif",
+      "rgb": "face54c229120cd27697ddef388159b2cac6ff8b78d9511c4a4627504a222abf",
+      "feedback": "freeway (0.29), overpass (0.22), intersection (0.06)",
+      "pair": "878-814",
+      "attribute": "freeway_axis",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        6
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [
+        0,
+        1,
+        6
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.00026033825153071177,
+          "delta_correct": 1
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.00026033825153071177,
+          "delta_correct": 1
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.00026033825153071177,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "cbafc067574ca0e5ee14645281e5b92351a82f0f095653891ea85ec1266e7aec"
+    },
+    {
+      "image": "805.tif",
+      "rgb": "eda6c9bcd39eb72b14a749c5f4b32151e2f6bd574f26fbb714066b625aa60135",
+      "feedback": "freeway (0.36), overpass (0.19), intersection (0.05)",
+      "pair": "805-868",
+      "attribute": "freeway_color",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        3,
+        6
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 1.2546421760462056e-05,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 1.2546421760462056e-05,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.0025500602228243907,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 1.2546421760462056e-05,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "f5e523f6d0fa3730781c59224a0c3f6cd9db01973e22c83104c739308edde434"
+    },
+    {
+      "image": "868.tif",
+      "rgb": "e2b34a05d177b38e5312b1e845af3de5b72220c0088b5bffb3f814599e1e045e",
+      "feedback": "freeway (0.34), overpass (0.18), parking lot (0.05)",
+      "pair": "805-868",
+      "attribute": "freeway_color",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0012703252032519874,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.002286585365853633,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.001270325203252043,
+          "delta_correct": 1
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              73594,
+              2236,
+              198,
+              4913,
+              1805,
+              1269,
+              788,
+              330,
+              1631,
+              16,
+              4954,
+              16707,
+              73594,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n```json\n{\"image_name\": \"query1_image\"}\n```<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              445,
+              2322,
+              2198,
+              785,
+              8699,
+              59099,
+              2168,
+              4933,
+              458,
+              40784,
+              1651,
+              315,
+              264,
+              83574,
+              448,
+              5248,
+              33025,
+              13,
+              55020,
+              646,
+              387,
+              3884,
+              20971,
+              389,
+              279,
+              5636,
+              13,
+              2619,
+              525,
+              3807,
+              11474,
+              42235,
+              3156,
+              279,
+              3108,
+              315,
+              279,
+              5636,
+              11,
+              22561,
+              279,
+              9362,
+              315,
+              2732,
+              17933,
+              476,
+              2473,
+              5671,
+              13,
+              576,
+              2168,
+              1083,
+              5646,
+              264,
+              11682,
+              1651,
+              315,
+              279,
+              26736,
+              13737
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion(\"response\",\"The remote sensing image shows an aerial view of a freeway with multiple lanes. Vehicles can be seen traveling on the road. There are several vehicles parked along the side of the road, suggesting the presence of rest stops or service areas. The image also includes a detailed view of the highway infrastructure"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "e107f0b9b7c5779ea21fe1b0b9859598b85616845feaeb35aa9890f856ef5f73"
+    },
+    {
+      "image": "1054.tif",
+      "rgb": "0e360cab018dc413ee1144f95fb730956be416e3966182081742651cb66ffd3b",
+      "feedback": "harbor (0.52), mobile home park (0.05), airplane (0.04)",
+      "pair": "1054-1012",
+      "attribute": "harbor_rows",
+      "rank": 6,
+      "rank_ties": [
+        6
+      ],
+      "best_detail_among_rank_ties": 6,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.0007104411321890436,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.00031522884673296225,
+          "delta_correct": -1
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              445,
+              3481,
+              12,
+              18,
+              9492,
+              320,
+              87440,
+              8,
+              3252,
+              12982,
+              9368,
+              2198,
+              27,
+              15,
+              13,
+              15,
+              20,
+              899,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion(\"top-3 tags (probability)\":\"harbor\",\"<0.05\")<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "217008da3c9a02a14d1122f66c7ff505b5d52f247ff20a645e704176c6e0fbf0"
+    },
+    {
+      "image": "1012.tif",
+      "rgb": "6fd51a219bb20d720a9f651d13c7f987726365a3d97ab2448f4846b12d8da0e2",
+      "feedback": "harbor (0.56), airplane (0.05), parking lot (0.03)",
+      "pair": "1054-1012",
+      "attribute": "harbor_rows",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "2bb7219e1b13d9dd2326285c44922577503d305162b57e4e723c49537cf98964"
+    },
+    {
+      "image": "1532.tif",
+      "rgb": "c5c9bf8b027d575be53dc072bcffa6663e8ae13363f9b1eb3500edc89180ff01",
+      "feedback": "parking lot (0.38), intersection (0.06), dense residential (0.06)",
+      "pair": "1532-1501",
+      "attribute": "parking_fill",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        5
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [
+        1,
+        3,
+        5
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.00010601726387626798,
+          "delta_correct": 2
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0015243902439024404,
+          "delta_correct": 2
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0005884271805681185,
+          "delta_correct": 2
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0015243902439024404,
+          "delta_correct": 2
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              29,
+              108893,
+              100954,
+              98650,
+              107553,
+              101987,
+              104059,
+              107862,
+              9370,
+              100462,
+              121751,
+              28029,
+              1773,
+              106485,
+              103978,
+              110298,
+              94375,
+              104132,
+              101284,
+              113344,
+              17447,
+              3837,
+              108467,
+              109489,
+              1773,
+              99659,
+              103978,
+              94375,
+              99904,
+              18493,
+              33126,
+              99580,
+              100706,
+              107625,
+              104560,
+              34794,
+              29490,
+              100631,
+              118386,
+              114269,
+              107529,
+              101065,
+              1773,
+              103388,
+              104468,
+              101038,
+              104788,
+              99893,
+              100166,
+              3837,
+              102385,
+              102074,
+              99164,
+              109458,
+              1773,
+              101932,
+              100192
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>\u8fd9\u5f20\u9065\u611f\u56fe\u50cf\u5c55\u793a\u4e86\u4e00\u4e2a\u505c\u8f66\u573a\u7684\u9e1f\u77b0\u56fe\u3002\u53ef\u4ee5\u770b\u5230\u8f66\u8f86\u4f9d\u6b21\u505c\u653e\u5728\u5404\u4e2a\u8f66\u4f4d\u4e0a\uff0c\u6392\u5217\u6574\u9f50\u3002\u90e8\u5206\u8f66\u8f86\u505c\u9760\u5728\u66f4\u663e\u7eff\u8272\u7684\u90e8\u5206\u53ef\u80fd\u662f\u7a7a\u5730\u6216\u8005\u690d\u88ab\u8986\u76d6\u7387\u8f83\u9ad8\u7684\u533a\u57df\u3002\u8fdc\u5904\u8fd8\u53ef\u4ee5\u770b\u5230\u4e00\u5ea7\u5efa\u7b51\u7ed3\u6784\uff0c\u5468\u56f4\u56f4\u7ed5\u7740\u6811\u6728\u3002\u6574\u4f53\u6765\u770b"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              330,
+              28736,
+              287,
+              2696,
+              1,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion \"parking lot\"<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "6ff235777440df09c3e67333aaa69fe9a614c7f63be84842b591dbae0873834e"
+    },
+    {
+      "image": "1501.tif",
+      "rgb": "22209bf2d1b804e0afefbe8c9879faa1967ecbf628ba80b7e5802ace11cc03a3",
+      "feedback": "parking lot (0.34), buildings (0.09), intersection (0.06)",
+      "pair": "1532-1501",
+      "attribute": "parking_fill",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.002308541603934511,
+          "delta_correct": -1
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.0007653317273914051,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              428,
+              1805,
+              1,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion=\"image\"<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "2a1fea62ffb86e42d6945940d840967a60fdb15052191f72312ab8e4a7e7a721"
+    },
+    {
+      "image": "1602.tif",
+      "rgb": "7a05e9ee79f8575e69b84c14a3f4129e5e38b95e0dec68e2bab02ae93c28aa9f",
+      "feedback": "river (0.41), sparse residential (0.08), forest (0.06)",
+      "pair": "1602-1639",
+      "attribute": "river_axis",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        5
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.00023148148148149916,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.001434056007226736,
+          "delta_correct": -1
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0006172839506172756,
+          "delta_correct": 1
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.001434056007226736,
+          "delta_correct": -1
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.00023148148148149916,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.00023148148148149916,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              445,
+              1631,
+              497,
+              330,
+              5501,
+              7512,
+              279,
+              4419,
+              498,
+              1490,
+              304,
+              419,
+              8699,
+              59099,
+              2168,
+              38739,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion(\"query\", \"Please describe the features you see in this remote sensing image.\")<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "f854509f94326490b7d4970b13ddc15972adaa88cb181f340367821e7d3523b5"
+    },
+    {
+      "image": "1639.tif",
+      "rgb": "c06030e56fd5d7359333134edc85ac76da8d91463da5aa5701b20a17f531ba54",
+      "feedback": "river (0.44), forest (0.10), beach (0.04)",
+      "pair": "1602-1639",
+      "attribute": "river_axis",
+      "rank": 2,
+      "rank_ties": [
+        2,
+        4,
+        7
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 2,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.000562707015959063,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.000562707015959063,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.000562707015959063,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "1e8e07617c88ec524203013b00ce32c6f3702b4664b9146403fa7a68c0aba8db"
+    },
+    {
+      "image": "1604.tif",
+      "rgb": "797126f9cfd7c08a5b67ef0a4a54ef8b9005e4d6c0604504a9c9397e2dfcc341",
+      "feedback": "river (0.46), forest (0.07), sparse residential (0.05)",
+      "pair": "1604-1670",
+      "attribute": "river_bank",
+      "rank": 3,
+      "rank_ties": [
+        3,
+        4
+      ],
+      "best_detail_among_rank_ties": 3,
+      "rank_with_detail_floor": 3,
+      "dual": [
+        3
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.000694444444444553,
+          "delta_correct": 2
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.000694444444444553,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.0004629629629628873,
+          "delta_correct": 1
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              2322,
+              1339,
+              785,
+              3897,
+              100954,
+              98650,
+              100954,
+              98650,
+              107553,
+              5646,
+              4419,
+              1741,
+              438,
+              1447,
+              16,
+              13,
+              3070,
+              85699,
+              95518,
+              362,
+              20469,
+              4565,
+              4303,
+              50935,
+              1526,
+              279,
+              4126,
+              315,
+              279,
+              2168,
+              11,
+              4363,
+              18860,
+              264,
+              14796,
+              476,
+              5496,
+              14376,
+              1526,
+              279,
+              18414,
+              624,
+              17,
+              13,
+              3070,
+              49578,
+              95518,
+              9447,
+              4025,
+              5671,
+              9761,
+              304,
+              27950,
+              53732,
+              47578,
+              3460,
+              19325,
+              315
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<response>\n\nThe provided\u9065\u611f\u9065\u611f\u56fe\u50cf includes features such as:\n\n1. **River**: A prominent feature running vertically through the center of the image, likely indicating a river or channel cutting through the landscape.\n2. **Forest**: Extensive areas covered in dense vegetation occupy large portions of"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              73594,
+              6455,
+              198,
+              27,
+              1382,
+              397,
+              3862,
+              525,
+              12408,
+              18202,
+              1429,
+              949,
+              315,
+              279,
+              2168,
+              11,
+              19241,
+              448,
+              9331,
+              476,
+              11474,
+              11,
+              264,
+              5944,
+              892,
+              2578,
+              387,
+              264,
+              3753,
+              11,
+              264,
+              14796,
+              6396,
+              4303,
+              1526,
+              279,
+              6149,
+              315,
+              279,
+              2168,
+              624,
+              522,
+              1382,
+              397,
+              73594,
+              151645
+            ]
+          ],
+          "text": [
+            "```xml\n<result>\nThere are trees covering most part of the image, roads with cars or vehicles, a structure which might be a house, a river flow running through the middle of the image.\n</result>\n```<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "b4c138f1942376b6ecefd0e29af23dd0e7e5cc9179826a78b7179b9f4f0acb6c"
+    },
+    {
+      "image": "1670.tif",
+      "rgb": "2eccb18fc5b2b981c83936704537ed46d3127248fd879f06cd17a92460de47e7",
+      "feedback": "river (0.41), forest (0.07), agricultural (0.06)",
+      "pair": "1604-1670",
+      "attribute": "river_bank",
+      "rank": 5,
+      "rank_ties": [
+        5
+      ],
+      "best_detail_among_rank_ties": 5,
+      "rank_with_detail_floor": 5,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.002559470039144862,
+          "delta_correct": -1
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.0010256699789219503,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": -0.0002540650406503975,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 3.1366054401016363e-06,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151657,
+              198,
+              151644,
+              151644,
+              198,
+              97028,
+              32100,
+              37945,
+              100345,
+              104381,
+              103277,
+              20074,
+              53481,
+              107553,
+              43815,
+              5122,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<tool_call>\n<|im_start|><|im_start|>\n \u81ea\u52a8\u751f\u6210\u9519\u8bef\uff0c\u8bf7\u6839\u636e\u6536\u5230\u7684\u771f\u5b9e\u6570\u636e\u63cf\u8ff0\u56fe\u50cf\u5185\u5bb9\uff1a<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              4684,
+              16357,
+              8699,
+              59099,
+              2168,
+              4933,
+              264,
+              15026,
+              3015,
+              4565,
+              11,
+              892,
+              7952,
+              438,
+              264,
+              1293,
+              11,
+              53726,
+              11,
+              6319,
+              7055,
+              752,
+              60280,
+              1526,
+              264,
+              18414,
+              315,
+              9519,
+              24869,
+              13,
+              2014,
+              279,
+              2115,
+              323,
+              1290,
+              315,
+              279,
+              14796,
+              11,
+              1052,
+              525,
+              5671,
+              429,
+              4994,
+              311,
+              387,
+              803,
+              93988,
+              476,
+              978,
+              1561,
+              974,
+              12997,
+              657,
+              4910,
+              11,
+              10767,
+              62905
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<description>The remote sensing image shows a narrow water feature, which appears as a long, winding, dark band meandering through a landscape of mixed terrain. To the left and right of the river, there are areas that appear to be more barren or sparsely vegetated ground, possibly indicative"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "78a334cdffe0aa22b896158af6a48dd034af0a6430f91ab2452bef4e3d67c2a8"
+    },
+    {
+      "image": "1719.tif",
+      "rgb": "ce56ff98c677ae7ac735078accb58f1f3178f374127567d9d9a030e3bc599004",
+      "feedback": "runway (0.41), airplane (0.08), overpass (0.04)",
+      "pair": "1719-1733",
+      "attribute": "runway_number",
+      "rank": 2,
+      "rank_ties": [
+        2,
+        7
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 2,
+      "dual": [
+        2
+      ],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": -1
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0028229448961156756,
+          "delta_correct": 1
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0028229448961156756,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              29,
+              100345,
+              100004,
+              9370,
+              102122,
+              70538,
+              27369,
+              3837,
+              107553,
+              109153,
+              102410,
+              20412,
+              115280,
+              9909,
+              99803,
+              45995,
+              481,
+              220,
+              15,
+              13,
+              19,
+              16,
+              48272,
+              113018,
+              104410,
+              9909,
+              15,
+              13,
+              15,
+              23,
+              7552,
+              101034,
+              38182,
+              99913,
+              100391,
+              9909,
+              15,
+              13,
+              15,
+              19,
+              74276,
+              101886,
+              3837,
+              108893,
+              100954,
+              98650,
+              107553,
+              87267,
+              54021,
+              99593,
+              38989,
+              115280,
+              1773,
+              101345,
+              45930,
+              9370,
+              101479
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>\u6839\u636e\u76ee\u524d\u7684\u573a\u666f\u5206\u7c7b\u4fe1\u606f\uff0c\u56fe\u50cf\u4e2d\u6700\u6709\u53ef\u80fd\u662f\u8dd1\u9053\uff08\u8dd1\u8def - 0.41\uff09\uff0c\u5176\u6b21\u662f\u98de\u673a\uff080.08\uff09\u4ee5\u53ca\u8fc7\u8857\u6865\uff080.04\uff09\u3002\u56e0\u6b64\uff0c\u8fd9\u5f20\u9065\u611f\u56fe\u50cf\u53ef\u80fd\u663e\u793a\u4e86\u4e00\u6761\u8dd1\u9053\u3002\u81f3\u4e8e\u56fe\u7247\u7684\u53ef\u89c1"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151644,
+              198,
+              151644,
+              55277,
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_start|>\n<|im_start|>.imgur<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              1382,
+              29,
+              86615,
+              320,
+              15,
+              13,
+              19,
+              16,
+              701,
+              26736,
+              320,
+              15,
+              13,
+              17,
+              18,
+              701,
+              51761,
+              320,
+              15,
+              13,
+              16,
+              24,
+              12533,
+              1382,
+              397,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<result>airport (0.41), highway (0.23), runway (0.19)</result>\n<|im_start|>\n<|im_start|>\n<|im_start|><|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "ec05056f3bca548d592542b736db384428dd445f61727b72968dc079a50389dc"
+    },
+    {
+      "image": "1733.tif",
+      "rgb": "00d2dca67fe101d234924f51d3991ceda24b4c0690d8d5dd64c40dab8fa02cfa",
+      "feedback": "runway (0.38), airplane (0.11), storage tanks (0.04)",
+      "pair": "1719-1733",
+      "attribute": "runway_number",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        2,
+        5
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 2,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": -1
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.000508130081300795,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": -0.0004715363511659798,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151644,
+              22483,
+              4790,
+              1437,
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_start|>scene_classify<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "001cc608de9f95d34efb9fc1443c6f1940ec009d3bb4579be321cb4a4e42143c"
+    },
+    {
+      "image": "1767.tif",
+      "rgb": "01418f48df97c553e8d71953ccfaaa814d794c024c45ba145484fa00018667db",
+      "feedback": "runway (0.32), chaparral (0.10), airplane (0.07)",
+      "pair": "1767-1734",
+      "attribute": "runway_number",
+      "rank": 4,
+      "rank_ties": [
+        4,
+        7
+      ],
+      "best_detail_among_rank_ties": 4,
+      "rank_with_detail_floor": 4,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.002051339957844067,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.000254065040650453,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "0b6db3e0a8c269dd441ba052e9703dd0753e3b12a4a920373a5d2195ab8aacfa"
+    },
+    {
+      "image": "1734.tif",
+      "rgb": "572d48bffe996a01e82702d740ddfa323abaf66f1a3b1b0aa3ad6b6084ef320f",
+      "feedback": "runway (0.35), airplane (0.07), overpass (0.07)",
+      "pair": "1767-1734",
+      "attribute": "runway_number",
+      "rank": 3,
+      "rank_ties": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 3,
+      "rank_with_detail_floor": 3,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.00101626016260159,
+          "delta_correct": -2
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.0017021312188430504,
+          "delta_correct": -1
+        },
+        {
+          "slot": 2,
+          "delta_mr": -0.00101626016260159,
+          "delta_correct": -2
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              1382,
+              29,
+              8546,
+              320,
+              15,
+              13,
+              18,
+              15,
+              701,
+              14164,
+              320,
+              15,
+              13,
+              16,
+              24,
+              701,
+              4752,
+              320,
+              15,
+              13,
+              16,
+              21,
+              12533,
+              1382,
+              397,
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              1382,
+              29,
+              5469,
+              320,
+              15,
+              13,
+              16,
+              15,
+              701,
+              9396,
+              320,
+              15,
+              13,
+              15,
+              20,
+              701,
+              79844,
+              320,
+              15,
+              13,
+              15,
+              16,
+              12533,
+              1382,
+              397,
+              151644,
+              198
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<result>road (0.30), bridge (0.19), building (0.16)</result>\n<|im_start|><|im_start|>\n addCriterion\n<result>river (0.10), sea (0.05), coastline (0.01)</result>\n<|im_start|>\n"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "ddeb0d3b0da460a686b834ede80b9df4784d4d68342856ea65c681f8baa819f6"
+    },
+    {
+      "image": "345.tif",
+      "rgb": "818f6ed92f3819786fb5b32ac4023fd9a9e3140232fa71c0406604eec1baa0b8",
+      "feedback": "beach (0.56), chaparral (0.06), agricultural (0.05)",
+      "pair": "345-332",
+      "attribute": "surf",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        4
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0001286008230452773,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0012860082304527176,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0012860082304527176,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151657,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198,
+              151644,
+              198
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<tool_call>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n<|im_start|>\n"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "14da093bceaa019431095436926d1a1f66d517f6546e2fe8617523fe8cfdb951"
+    },
+    {
+      "image": "332.tif",
+      "rgb": "4b509ebd201f248c10f743725848329cd776ab598be4bd8be2b42e1dfec8ae81",
+      "feedback": "beach (0.50), harbor (0.05), agricultural (0.04)",
+      "pair": "345-332",
+      "attribute": "surf",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.000254065040650453,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "61b6e6e624f2144667ab878456394b4af00b8f9bb321be129171124e34766811"
+    },
+    {
+      "image": "310.tif",
+      "rgb": "6b273555820c806f7bbe59e6525a732f7e2c2a1c8d770bb3afa437f1f53f56a8",
+      "feedback": "beach (0.51), chaparral (0.05), agricultural (0.05)",
+      "pair": "310-324",
+      "attribute": "water_side",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.001794138311753457,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "cfbb7c1fded73a1b3ed8e68686956ec015cf88ab076a83b211462202f391e1d9"
+    },
+    {
+      "image": "324.tif",
+      "rgb": "0a6aecb91bd8bbdad5eb0211853aea5de57d7b8e48f9cab253c68cb5c9c16404",
+      "feedback": "beach (0.44), agricultural (0.06), chaparral (0.05)",
+      "pair": "310-324",
+      "attribute": "water_side",
+      "rank": 2,
+      "rank_ties": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 2,
+      "rank_with_detail_floor": 2,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0002634748569707579,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": -0.0012797350195724033,
+          "delta_correct": -1
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0005175398976211554,
+          "delta_correct": -1
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.0012797350195724033,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              198,
+              27,
+              9217,
+              29,
+              43288,
+              99708,
+              100954,
+              98650,
+              107553,
+              54021,
+              104059,
+              110944,
+              104819,
+              1773,
+              118428,
+              101994,
+              101529,
+              52510,
+              21287,
+              118386,
+              1773,
+              110326,
+              107433,
+              104362,
+              99679,
+              26939,
+              99194,
+              100400,
+              108901,
+              100682,
+              3837,
+              108574,
+              99164,
+              87267,
+              18830,
+              111379,
+              9370,
+              99617,
+              99178,
+              101065,
+              118174,
+              100535,
+              112002,
+              111282,
+              1773,
+              45930,
+              113658,
+              101479,
+              104195,
+              104733,
+              26939,
+              55135,
+              101047,
+              101562,
+              100286,
+              109921,
+              1773,
+              101932,
+              99883,
+              3837
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion\n<answer>\u8fd9\u5e45\u9065\u611f\u56fe\u50cf\u663e\u793a\u4e86\u4e00\u4e2a\u6c99\u6ee9\u666f\u89c2\u3002\u5cb8\u8fb9\u4f3c\u4e4e\u6709\u4e00\u4e9b\u6c34\u751f\u690d\u88ab\u3002\u6d77\u6c34\u5448\u73b0\u51fa\u6d45\u7eff\u5230\u6df1\u84dd\u7684\u989c\u8272\u53d8\u5316\uff0c\u6697\u793a\u7740\u53ef\u80fd\u6709\u4e0d\u540c\u7a0b\u5ea6\u7684\u6c99\u8d28\u533a\u57df\u6216\u591a\u6837\u7684\u6d77\u5e95\u5730\u5f62\u3002\u56fe\u7247\u53f3\u4fa7\u53ef\u89c1\u4e00\u7247\u5ef6\u4f38\u5230\u6d77\u4e2d\u7684\u6ee9\u6d82\u5730\u5e26\u3002\u6574\u4f53\u6765\u8bf4\uff0c"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "3141c3efdac326ac9e5833052dcf1c27cb4f7d8804ba765eeaffdf99d5f7d906"
+    },
+    {
+      "image": "301.tif",
+      "rgb": "d922e2a0f2a649010e90e239c28097eb6b1888ca7d2a71b0eda3452ad868dab7",
+      "feedback": "beach (0.50), chaparral (0.05), agricultural (0.05)",
+      "pair": "301-321",
+      "attribute": "water_side",
+      "rank": 1,
+      "rank_ties": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "best_detail_among_rank_ties": 1,
+      "rank_with_detail_floor": 1,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": -0.0025688798554652226,
+          "delta_correct": 1
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0028229448961156756,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": -0.002311678209374779,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              510,
+              27,
+              9217,
+              29,
+              785,
+              100954,
+              98650,
+              107553,
+              54021,
+              34187,
+              108691,
+              9370,
+              110944,
+              9909,
+              113341,
+              48272,
+              55135,
+              99964,
+              99578,
+              100172,
+              99164,
+              110944,
+              3837,
+              110944,
+              107433,
+              102466,
+              9370,
+              102440,
+              1773,
+              102193,
+              20412,
+              108960,
+              3837,
+              80443,
+              100692,
+              9370,
+              118386,
+              57191,
+              107581,
+              99893,
+              109246,
+              3837,
+              117242,
+              110212,
+              104336,
+              37132,
+              9217,
+              29,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion:\n<answer>The\u9065\u611f\u56fe\u50cf\u663e\u793a\u4e86\u5927\u7247\u7684\u6c99\u6ee9\uff08\u6d77\u6ee9\uff09\uff0c\u6d77\u6d6a\u8f7b\u62cd\u7740\u6c99\u6ee9\uff0c\u6c99\u6ee9\u5448\u73b0\u51fa\u5e72\u51c0\u7684\u767d\u8272\u3002\u80cc\u666f\u662f\u84dd\u5929\uff0c\u6ca1\u6709\u660e\u786e\u7684\u690d\u88ab\u6216\u57ce\u5e02\u7684\u5efa\u7b51\u75d5\u8ff9\uff0c\u7ed9\u4eba\u4e00\u79cd\u5b81\u9759\u7684\u611f\u89c9\u3002</answer><|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "4e3e2b42ff2d492a3754181408681f29946da8eac6d137010bfdfc695eda895e"
+    },
+    {
+      "image": "321.tif",
+      "rgb": "eb196f20fd3458f35e5b85b16ec16ea9546b93a5fb2e83c4a2092c77e42818b2",
+      "feedback": "beach (0.47), forest (0.05), agricultural (0.05)",
+      "pair": "301-321",
+      "attribute": "water_side",
+      "rank": 0,
+      "rank_ties": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "best_detail_among_rank_ties": 0,
+      "rank_with_detail_floor": 0,
+      "dual": [],
+      "slots": [
+        {
+          "slot": 0,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 1,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 2,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 3,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 4,
+          "delta_mr": -0.0023054049984944647,
+          "delta_correct": 0
+        },
+        {
+          "slot": 5,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        },
+        {
+          "slot": 6,
+          "delta_mr": -0.0023054049984944647,
+          "delta_correct": 0
+        },
+        {
+          "slot": 7,
+          "delta_mr": 0.0,
+          "delta_correct": 0
+        }
+      ],
+      "actions": {
+        "0": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "1": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "2": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "3": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "4": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151644,
+              198,
+              18724,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_start|>\n addCriterion<|im_end|>"
+          ]
+        },
+        "5": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        },
+        "6": {
+          "tokens": [
+            [
+              151657,
+              22483,
+              4790,
+              1437,
+              151645
+            ],
+            [
+              151644,
+              151645
+            ]
+          ],
+          "text": [
+            "<tool_call>scene_classify<|im_end|>",
+            "<|im_start|><|im_end|>"
+          ]
+        },
+        "7": {
+          "tokens": [
+            [
+              151645
+            ]
+          ],
+          "text": [
+            "<|im_end|>"
+          ]
+        }
+      },
+      "source_sha": "e3f0ed616ba5111122ecc584dab698dc4dd887c128d18d254dbef447f91c0229"
+    }
+  ]
+}

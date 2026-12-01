@@ -1,0 +1,93 @@
+{
+  "configured_eos": [
+    151645,
+    151643
+  ],
+  "assistant_generation_prompt": [
+    151644,
+    77091,
+    198
+  ],
+  "counters": {
+    "all216": {
+      "images": 216,
+      "first_input_ends_in_assistant": 216,
+      "first_actions": 1728,
+      "first_action_direct_eos": 935,
+      "post_feedback_actions": 768,
+      "prior_round_final_configured_eos": 766,
+      "post_action_starts_im_start": 325,
+      "post_action_immediate_eos": 413,
+      "post_action_contains_addCriterion": 255,
+      "post_feedback_distinct_inputs": 232,
+      "post_inputs_match_inline_without_new_assistant": 232,
+      "images_with_post_input": 215
+    },
+    "train40": {
+      "images": 40,
+      "first_input_ends_in_assistant": 40,
+      "first_actions": 320,
+      "first_action_direct_eos": 166,
+      "post_feedback_actions": 147,
+      "prior_round_final_configured_eos": 147,
+      "post_action_starts_im_start": 72,
+      "post_action_immediate_eos": 71,
+      "post_action_contains_addCriterion": 58,
+      "post_feedback_distinct_inputs": 44,
+      "post_inputs_match_inline_without_new_assistant": 44,
+      "images_with_post_input": 40
+    }
+  },
+  "first_prompt_sha": "3b1ecc1a5ee18fada0f7d2096be28a76894d26962418432fb4a43a4e7a8a601e",
+  "examples": [
+    {
+      "image": "1455.tif",
+      "first_tail": "d|><|vision_end|>\u67e5\u8be2\u6587\u672c: Describe the visible features of this remote sensing image.<|im_end|>\n<|im_start|>assistant\n",
+      "appended": "<tool_call>scene_classify\n<result>overpass (0.37), freeway (0.18), intersection (0.14)</result>\n",
+      "appended_ids": [
+        151657,
+        22483,
+        4790,
+        1437,
+        198,
+        27,
+        1382,
+        29,
+        1975,
+        6385,
+        320,
+        15,
+        13,
+        18,
+        22,
+        701,
+        83574,
+        320,
+        15,
+        13,
+        16,
+        23,
+        701,
+        19246,
+        320,
+        15,
+        13,
+        16,
+        19,
+        12533,
+        1382,
+        397
+      ],
+      "actual_previous_ids": [
+        151657,
+        22483,
+        4790,
+        1437,
+        151645
+      ]
+    }
+  ],
+  "generation_config_sha": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+  "tokenizer_sha": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "sampler": "c050bc939660e92ea595392ed25ec0a50de3f5f7dbea2723f4710787d5702f8b"
+}
